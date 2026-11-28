@@ -29,12 +29,15 @@ How we get our first signups. Every link we post has a lowercase UTM so we can s
 - **Link:** `https://www.gable.fit/?utm_source=reddit&utm_medium=paid&utm_campaign=aditya_adtest_nov2026`
 - **Result:** FAIL. 68 clicks, 0 signups, $81.27 spent (Nov 22 to Nov 28 on the dashboard). See section 9 of the card. Ad is off.
 
-## Outreach (new)
+## Outreach: Facebook groups and personal messages (new)
 
-- **Who we ask:** Columbia and Barnard students who are away this semester or this summer and might sublet, and students looking for a sublet.
-- **What we ask:** post your place on Gable (List your room), or join the waitlist.
-- **Owner:** [Michelle: who owns this, what you'll say and where, how many touches, and the bar for success written before you start. Then add what happened by Friday and whether you keep it, change the message, or stop.]
-- **How we track it:** a UTM on every link we send, for example `utm_source=outreach&utm_medium=dm&utm_campaign=list_your_room`.
+- **Channel:** different Columbia Facebook groups, plus personal (one-to-one) messages to people.
+- **Who owns it:** [Michelle: who is sending the messages, for example Sam for Facebook and Michelle for direct messages.]
+- **What we say and where:** in Columbia Facebook groups, and by direct message to students looking for or offering a sublet: we are Columbia students building Gable, and we can help you find a place or post yours.
+- **How many touches:** [Michelle: how many messages and groups this week.]
+- **Bar for success (set before we start):** [Michelle: for example, 10 replies and 3 accounts from 30 messages.]
+- **How we track it:** a UTM on every link, for example `utm_source=facebook&utm_medium=dm&utm_campaign=list_your_room`.
+- **What happened:** [Michelle: numbers from Google Analytics or Supabase by UTM.] **Keep, change the message, or stop:** we are keeping this and making it more personal, because asking people to post a listing on their own was too daunting and the Reddit ad got 0 signups.
 
 ## Traffic owners
 
