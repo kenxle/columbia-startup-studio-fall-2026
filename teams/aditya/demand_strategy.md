@@ -6,9 +6,10 @@ How we get our first signups. Every link we post has a lowercase UTM so we can s
 
 ### Week of Nov 20 (update)
 
-- **What we did:** published our first paid ad on Reddit (see "Paid ad" below). Added campaign tracking so every new account saves which link brought it. Turned off email confirmation so signups are not capped at 2 an hour.
-- **What worked (numbers):** nothing to report yet; the ad was just published and we have no signups from it.
-- **What we're changing:** we read results from Supabase by campaign tag (`aditya_adtest_nov2026`), not only Google Analytics, because we do not have Analytics access yet.
+- **What we did:** published our first paid ad on Reddit and ran it for 7 days. Added campaign tracking so every new account saves which link brought it. Turned off email confirmation so signups are not capped at 2 an hour. Michelle built chat (group and individual), clearer picture buttons and a more intuitive UI.
+- **What worked (numbers):** the ad delivered clicks as planned: 8,676 impressions, 68 clicks (about 60 expected), $81.27 spent. **0 signups**: the only two tagged accounts were our own tests. Ad = FAIL against our bar (2 or fewer).
+- **What didn't:** the ad. People clicked and none made an account. Our usability testers had the same trouble: all 3 tried to sign in before they had an account.
+- **What we're changing:** stop paid ads (campaign off). Fix the sign-up path and first page before spending again (backlog #1). Go back to outreach for supply, as in `hw9-ad-result-and-cold-start/cold-start-strategy.md`. We read results from Supabase by campaign tag (`aditya_adtest_nov2026`) because it is more reliable than Google Analytics, which counted 1 key event from the ad where Supabase counted 0 real signups.
 
 ### Week of Nov 13 to Nov 19
 
@@ -26,13 +27,13 @@ How we get our first signups. Every link we post has a lowercase UTM so we can s
 - **Audience:** students and recent grads, about 18 to 30, through r/columbia, r/nyc_sublets and r/nycollegestudents (not r/NYCapartments: mostly non-students).
 - **Budget and length:** $100 lifetime, 7 days, start Nov 20, end Nov 27.
 - **Link:** `https://www.gable.fit/?utm_source=reddit&utm_medium=paid&utm_campaign=aditya_adtest_nov2026`
-- **Result:** filled in for homework 9.
+- **Result:** FAIL. 68 clicks, 0 signups, $81.27 spent (Nov 22 to Nov 28 on the dashboard). See section 9 of the card. Ad is off.
 
 ## Outreach (new)
 
 - **Who we ask:** Columbia and Barnard students who are away this semester or this summer and might sublet, and students looking for a sublet.
 - **What we ask:** post your place on Gable (List your room), or join the waitlist.
-- **Owner:** [fill in]
+- **Owner:** [Michelle: who owns this, what you'll say and where, how many touches, and the bar for success written before you start. Then add what happened by Friday and whether you keep it, change the message, or stop.]
 - **How we track it:** a UTM on every link we send, for example `utm_source=outreach&utm_medium=dm&utm_campaign=list_your_room`.
 
 ## Traffic owners

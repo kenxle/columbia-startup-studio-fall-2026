@@ -80,10 +80,12 @@ The only reasons to touch the ads mid-test: tracking is broken, the ad is disapp
 
 ## 9. Result
 
-Filled in for homework 9, after the end date.
+Filled in for homework 9, after the end date. Sections 1 to 8 above are unchanged from the version committed before launch.
 
-- **Impressions:** ___ **Clicks:** ___ **Click rate:** ___%
-- **Signups:** ___ **Signup rate:** ___%
-- **Spend:** $___ **Cost per signup:** $___
-- **Call:** PASS / FAIL / UNCLEAR
-- **Did we do what section 7 said?**
+- **Impressions:** 8,676 **Clicks:** 68 **Click rate:** 0.78% (Reddit dashboard, Nov 22 to Nov 28)
+- **Signups:** 0 **Signup rate:** 0%. The only two accounts carrying our campaign tag (`aditya_adtest_nov2026`) were our own test accounts, made on Nov 20 (Michelle at 12:20 PM, Sam at 1:37 PM), before the ad delivered. We exclude them, as the card says. No one else created an account during the 7 days (Supabase Authentication).
+- **Spend:** $81.27 of the $100 budget (cost per click $1.20) **Cost per signup:** not defined, because there were 0 signups. About $81 bought 68 visits and no accounts.
+- **Google Analytics (Nov 19 to Nov 28):** 86 sessions from Paid Social, with 1 key event. That is more sessions than Reddit's 68 clicks, and it includes our own test visits, so we treat GA as a rough cross-check and Supabase as the signup count.
+- **Call: FAIL.** 0 signups is below the FAIL line of 2 or fewer, and below our prediction of 3.
+- **What the numbers say:** we expected about 60 clicks and got 68, so people did click. None of them made an account. Per section 7, clicks but no signups means the homepage or the sign-up step is the problem. That matches our three usability sessions: all 3 testers tried to sign in before they had an account, and 2 of 3 missed the search box. We can't tell from one ad whether the message was weak too, because the page failed first.
+- **Did we do what section 7 said?** Yes. We did not spend more on this ad, and the campaign is off. We are fixing the first page and the sign-up path first (backlog #1), and then re-running. If we then get clicks and signups still don't move, the next test is a different promise, such as skipping the back-and-forth of messaging many people.
