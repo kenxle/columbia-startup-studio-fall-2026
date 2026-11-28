@@ -1,6 +1,6 @@
 # Gable backlog (ranked, Nov 20, 2026)
 
-Ranked by one question: **what stands between a new visitor and the moment Gable is worth it to them** (typing what they want and seeing a short list of sublets that fit)? Our evidence is the three usability sessions (Nov 6, 10, 11), the changes we said we would make in `hw7-usability-testing/usability_synthesis.md`, and the first week of the Reddit ad test. Ad results are not in yet, so this ranking will be revisited when section 9 of the experiment card is filled in.
+Ranked by one question: **what stands between a new visitor and the moment Gable is worth it to them** (typing what they want and seeing a short list of sublets that fit)? Our evidence is the three usability sessions (Nov 6, 10, 11), the changes we said we would make in `hw7-usability-testing/usability_synthesis.md`, and the Reddit ad test. The ad result is in (`experiment_card.md`, section 9): FAIL. 68 clicks and 0 signups, so people clicked and then did not make an account. That supports the ranking below: #1 is the sign-up path and the first page, and we fix it before spending again.
 
 AI = a place where AI could help.
 
