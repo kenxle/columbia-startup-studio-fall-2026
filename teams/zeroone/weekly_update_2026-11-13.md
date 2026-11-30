@@ -20,3 +20,7 @@ CallIt lets friends make predictions in a private group and see who called it af
 
 - We still need to watch first-time users try to make a call on the redesign.
 - The proposed $100 paid test for November 18 to 25 depends on confirming funding, platform eligibility, and sign-up tracking.
+
+## Follow-up on November 19
+
+We added a seven-day Instagram Reels test to the demand strategy to find out whether visitors from the ad create CallIt accounts. GA4 recorded one test signup from the tagged visit before launch. We will exclude that signup from the campaign totals.
