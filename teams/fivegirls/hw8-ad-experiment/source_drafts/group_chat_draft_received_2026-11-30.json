@@ -1,0 +1,26 @@
+{
+  "source": "Team group-chat draft pasted by Zheli Chen",
+  "receivedDatePacific": "2026-11-30",
+  "originalMessageTimestamp": null,
+  "prelaunchGitCommit": null,
+  "file": "group_chat_draft_received_2026-11-30.md",
+  "sha256": "a75c41d2490ba6a7d67f39b33e17e8601942bbeaea944bc94ec03ecb9824b0ea",
+  "originalDraftValues": {
+    "hypothesisMinimumSignupRatePercent": 10,
+    "expectedClicks": 12,
+    "passAtOrAboveSignups": 10,
+    "failAtOrBelowSignups": 5,
+    "unclearSignupRange": [
+      6,
+      9
+    ],
+    "predictedSignups": 10,
+    "trackingCheck": false
+  },
+  "editingScope": "Grammar, Chinese-to-English translation, precise definitions, screenshot-supported setup and Section 9 results. Original numerical hypothesis and bars retained.",
+  "limitations": [
+    "Original message date and pre-launch Git commit were not included in the supplied text.",
+    "Expected-click figure is from the team draft, without the original platform-estimate screenshot.",
+    "Campaign-attributed signups are unavailable. The all-source GA signup count is not substituted."
+  ]
+}
