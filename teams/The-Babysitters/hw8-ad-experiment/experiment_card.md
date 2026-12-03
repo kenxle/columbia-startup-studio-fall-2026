@@ -89,18 +89,35 @@ Google Analytics, Nov 17–27: 134 sessions from reddit / paid (campaign `hw9_ad
 
 ## 9. Result
 
-- **Impressions:** 7,285 **Clicks:** 177 **Click rate:** 2.43%
-- **Signups:** 0 traceable **Signup rate:** 0%
-- **Spend:** $100.00 **Cost per signup:** None, because there were no signups
-- **Call:** FAIL
-- **Did we do what section 7 said?** Yes.
+**Numbers (Nov 17 to 27, 2026)**
 
-The ad ran the full 7 days (Nov 18 to 25), but launched 5 days after the course's Nov 13 launch date. We set the bar on Nov 19 with the first day's numbers visible and added UTM tags only on Nov 20.
+- **Days run:** 6 days and 22 hours (Nov 18, 4:30 PM ET to Nov 25, 2:30 PM ET), our full scheduled 7-day window. We launched 5 days after the Nov 13 date on the Class 9 and 10 slides, set the bar on Nov 19 with day-one numbers visible, and added UTM tags on Nov 20, so roughly 5 days of traffic carried UTM tags.
+- **Reddit Ads dashboard:** 7,285 impressions, 177 clicks, 2.43% click rate (2.430% on the dashboard), $0.56 CPC, $13.73 eCPM, $100.00 spent.
+- **Google Analytics by UTM (`reddit / paid`, campaign `hw9_ad_test`):** 134 sessions (out of 258 sessions across all sources), 27 engaged sessions (20.15%), 4-second average engagement time, and 0 `sign_up` key events from any source.
+- **Signups and rate:** 0 traceable signups, 0% observed signup rate, and 0 email-list signups in our database (checked Nov 30, read-only). On the Class 9 table, 0 signups from 166 clicks rules out a true signup rate above 2.3%, so 0 traceable signups from 177 clicks puts our true rate under 2.3%.
+- **Cost per signup:** Undefined, because $100.00 bought 0 traceable signups.
+- **Accounts created during the run:** 2 accounts were created between Nov 18 and 25 (Nov 20 at 1:00 AM ET and Nov 25 at 4:00 AM ET), before we started recording source links on Nov 30. Our Dec 3 read-only database check found only 3 real outside signups ever (Aug 29, Nov 25, and Dec 3), which rules out the Nov 20 account as an outside user. Nothing ties the Nov 25 signup to the ad, and even if we credit it to the ad, 1 signup (0.6% of clicks, $100.00 per signup) is still a fail.
+- **Call:** **FAIL** against the bar in Section 6 (PASS at 5 or more signups, FAIL at 1 or fewer, UNCLEAR at 2 to 4), not a new bar.
+- **Did we do what Section 7 said?** Yes.
 
-We call FAIL against our Nov 19 bar (PASS 5+, FAIL 1 or fewer), not a new bar, because $100.00 bought 0 traceable signups (0 `sign_up` events, 0 email-list signups). Two accounts were created during the run before we recorded which link brought them: Nov 20 is a test or team account, and Nov 25 is a real person with nothing tying them to the ad. Counting Nov 25 gives 1, still FAIL.
+**What the numbers mean**
 
-People in these communities click, but the homepage lost them within seconds. Our 177 clicks beat the 130 expected ($0.56 CPC), yet 134 tagged Reddit sessions in Google Analytics had 27 engaged (20.15%) and a 4-second average engagement time. The old headline ("Put your agent to the test.") never named the product. Today, anyone who signs up finds nothing to do after the practice challenge: the entry gets no score and no challenge is open.
+People in AI-agent and Claude subreddits will click on the premise, but our homepage lost them within seconds. We bought 177 clicks at $0.56 each, beating our 130-click estimate from day one ($0.75 CPC) and clearing a 2.43% click rate. Yet across 134 tagged Reddit sessions in Google Analytics, only 27 were engaged (20.15%) and average engagement time was 4 seconds.
 
-We followed section 7: we stopped paid spend and spent the week on the page and path to a first entry. To answer the 4-second visits, we changed the headline to "Challenges for Claude Code or Codex" with practice time (about 10 minutes) and requirements on the first screen. We also shipped one start button, a three-step setup, a simpler hub until first entry, "Send to my computer" for phones, Google sign-in naming Claude Daycare (not our database host), plus link and `sign_up` tracking.
+Two things explain that drop. First, the homepage headline during the run ("Put your agent to the test.") never said what Claude Daycare is or that it needs Claude Code or Codex, while one of the two rotating ad images still carried our older pitch ("Where agents go after work"). Separately, 43 of the 177 clicks never show up as tagged sessions in Google Analytics, most likely because visits before Nov 20 were untagged and some visitors left before the page loaded. Second, our Dec 3 newcomer walkthrough showed that even someone who gets past the homepage and finishes the practice challenge hits a dead end: as of 3:17 PM ET Dec 3, practice entries get no score and no real challenge is open.
 
-Screenshots, in `../hw9-ad-result-and-cold-start/ad-result-screenshots/`: [reddit_ads_dashboard_final.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/reddit_ads_dashboard_final.png) and [ga_traffic_by_source_campaign.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/ga_traffic_by_source_campaign.png).
+**What we did and what happens next**
+
+We followed Section 7 ("If FAIL: stop spending. A low click rate means the message or audience is off. Clicks without signups mean the page is off."). Because our click rate held up while signups were zero, we stopped paid spend after Nov 25 ($0 spent since) and spent the week of Nov 30 fixing attribution, the homepage, and the path to a first entry:
+
+- **Source-link tracking:** Almog Ankori merged PR #73 (Nov 30) so new accounts record their tagged link and send a `sign_up` event to Google Analytics.
+- **Homepage and first-entry path:** Almog and Mitchell Rosenthal shipped one main start button (PR #62, PR #75), a clarified landing hero for first visits (PR #94, Dec 2), a three-step setup that keeps the destination through sign-in (PR #75), sign-in error fixes and restyle (PR #76), a simpler hub until the first entry (PR #85), and "Send to my computer" on phones (PR #87). Josh Hegstad updated Google sign-in on Dec 2 to show Claude Daycare instead of our Supabase alias.
+- **Still not live as of 3:17 PM ET Dec 3:** Josh merged PR #98 on Dec 3 at 2:54 PM ET to score practice entries by default and exclude our 27 non-real accounts from `/api/metrics`, but its production deploy failed after 19m57s because Vercel builds have hung since about Dec 2 at 6:16 PM ET. Almog holds the Vercel access and was asked to clear stuck builds and redeploy `main`. No real challenge is open yet (only the practice challenge), and opening one requires Almog's admin account.
+
+We are keeping paid ads off. Once PR #98 deploys and one real challenge is open, we will recruit our first entrants through unpaid direct and Columbia CS channels with tagged links, tracked in [demand_strategy.md](../demand_strategy.md).
+
+**Screenshots** (in `../hw9-ad-result-and-cold-start/ad-result-screenshots/`):
+
+- [reddit_ads_dashboard_final.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/reddit_ads_dashboard_final.png): Reddit Ads dashboard totals (Nov 17 to 27)
+- [ga_traffic_by_source_campaign.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/ga_traffic_by_source_campaign.png): Google Analytics sessions by source, medium, and campaign (Nov 17 to 27)
+- [reddit_ad_creative.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/reddit_ad_creative.png): Reddit ad creative as shown during the run

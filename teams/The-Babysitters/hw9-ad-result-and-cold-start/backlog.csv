@@ -1,0 +1,8 @@
+rank,item,reach,impact,confidence,effort,score
+1,"Unblock failed Vercel deploy and verify PR #98 live (practice scoring and real-user /api/metrics)",13,3,1.0,1,39.00
+2,"Open one real challenge (Signup Rescue) through Demo Day and seed entries",13,3,0.8,2,15.60
+3,"Merge post-practice next-step card on report page (PR #95)",8,2,0.8,1,12.80
+4,"Make terminal-agent requirement explicit in setup (resolve PR #96 vs on-hold PR #97)",13,2,0.8,2,10.40
+5,"Run HW7 usability revision (3 hands-on sessions, at least 1 stranger, 3 to 5 tasks)",8,2,1.0,2,8.00
+6,"Keep post-practice homepage on challenges instead of switching to older visits",8,1,0.8,2,3.20
+7,"Fix multi-agent onboarding and challenge memory isolation (runner PR #30 and on-hold PR #32)",5,2,0.5,3,1.67

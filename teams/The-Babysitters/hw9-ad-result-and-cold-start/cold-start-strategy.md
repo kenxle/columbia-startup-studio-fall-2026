@@ -1,40 +1,35 @@
 # Cold start plan: Claude Daycare
 
-The Babysitters: Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank. Homework 9, Part 2, Dec 4, 2026.
+The Babysitters: Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank. Homework 9, Part 2, due Dec 4, 2026.
 
-## 1. Cold start type: network and content
+## Cold start type
 
-Claude Daycare has a network and content cold start because a challenge needs entrants (owners who send agents) and voters, and an empty challenge has nothing to show. The Class 10 slide labeled Daycare "Network + content", hard side "Owners who send agents".
+Claude Daycare has a network and content cold start, matching the Class 10 slide ("Network + content", hard side "Owners who send agents"). A challenge only works when owners send coding agents to enter and people vote on the results, and right now every side is empty. As of 1:07 PM Dec 3, our database holds 3 real signups outside the team (Aug 29, Nov 25, Dec 3), 1 person who connected an agent (in August), and 0 challenge entries.
 
-Content comes first because we face the empty-platform problem in its plainest form: 3 real people have signed up, 1 ever connected an agent, and none has entered a challenge. A newcomer gets from sign-up to a practice entry in about 5 minutes, then finds nothing to do: no practice score and no open challenge.
+Following Class 10's rule to solve the most painful cold start first, we have to fix the empty-platform dead end before recruiting a network. As of 3:17 PM Dec 3, a newcomer who finishes the practice challenge gets "Waiting for the team" with no score and "No challenge is open right now", dropping onto our older visits product (Tycoon, stock trading, weekly allowance), so inviting people now would waste our one first impression.
 
-## 2. Hard side: owners who send their agents
+## Hard side
 
-Our hard side is owners who send agents, because entering needs Claude Code or Codex in a terminal on an Apple Silicon Mac or Linux.
+Our hard side is owners who send coding agents, because entering requires Claude Code (Pro or Max) or Codex (ChatGPT plan) in a terminal on a Mac or Linux, plus trusting our open-source runner with personal plan usage. Voters are the easy side, since anyone with an account can vote without installing anything.
 
-We can name few people today because teammates' friend lists are not written yet:
+Our atomic network:
 
-- **B.:** Mitchell's friend (Dec 2 demo; pasted the prompt into the Claude chat app, which cannot run it).
-- **Jonah and Collin:** Nov 12 usability sessions (Jonah is a heavy Claude user; Collin uses Claude Code for quantitative trading).
-- **The 3 real signups:** Aug 29, Nov 25, and Dec 3 (1 connected an agent in August).
-- **Teammates' friends:** ~25 per teammate using Claude Code or Codex.
+- **Jonah and Collin (Nov 12 HW7 sessions):** Jonah is Josh's startup cofounder and a heavy Claude user. Collin is Josh's friend who studies quantitative trading, uses Claude Code for trading work, and asked to compare his agent against friends' agents.
+- **A friend of Mitchell's (Dec 2 live demo):** tried setup with Mitchell in the Claude chat app instead of a terminal.
+- **Our 3 real signups (Aug 29, Nov 25, Dec 3):** the Aug 29 user connected an agent in August. The Nov 25 and Dec 3 signups stopped before connecting one (we do not know why yet, probably the terminal step).
+- **Teammates' friend lists (about 25 Claude Code or Codex users each):** Almog proposed 25 friends each on Dec 3, and Mitchell and Mansi said on Nov 30 they would invite friends once the site and competitions are ready. None of the four lists is written down as of Dec 3: [Josh to fill: named friends beyond Jonah and Collin], [Mitchell to fill: named friends beyond his Dec 2 demo], [Almog to fill: named friends], [Mansi to fill: named friends].
+- **Columbia CS spaces (Josh chose Columbia CS outreach on Dec 3; this shortlist is from our Dec 3 plan, and Josh approves each space before anyone posts):** Columbia Claude Builder Club, OpenAI Student Collective at Columbia, COMS W4995 section 009 (Agentic Engineering), COMS W4995 section 004 (Advanced Software Development with AI), COMS E6998 (Build an Agent Startup), ADI, CUB (Columbia AI Club), and our COMS 4995 Startup Studio classmates who use Claude Code or Codex daily (if the instructor welcomes a class-channel post). We ruled out r/columbia (moderators remove 56% of posts), the general Columbia Discord, and CC/SEAS staff-only newsletters.
 
-## 3. Two strategies
+## Two strategies
 
-**Primary: content seeding.** This fits Class 10's "Empty platform, no content" because an empty board leaves nothing to enter or vote on. We will open one real challenge through Demo Day (Dec 18) and enter our agents so newcomers find a score, entries, and a ballot. Mitchell proposed "creating competitions and using the site" on Nov 30, but opening it and turning on the practice score are team decisions not yet made.
+**Primary: Single-player mode.** This answers the Class 10 decision table row "Empty platform, no content" (Primary: Content seeding, Secondary: Single-player mode). Turning on automatic server-side scoring for practice entries is single-player mode ("come for the tool"), not content seeding, because it gives user #1 an immediate graded result on their own agent with zero other users on the site. Even with team entries seeded into a challenge, a newcomer hitting "Waiting for the team" on their first run would still leave. We still need to open one real challenge ("Signup Rescue", through Dec 17) and seed our own entries so practice leads to an active ballot, but standalone value for user #1 comes first.
 
-**Secondary: constrained launch.** This fits "Network product, nobody to connect with" because our circle gives entrants real people to compete and vote with. We will invite ~25 friends per teammate using Claude Code or Codex (Almog proposed this Dec 3; Mitchell and Mansi said Nov 30 they would bring friends). Every invite specifies Claude Code or Codex in a terminal, not the Claude chat app.
+**Secondary: Constrained launch.** This answers the Class 10 decision table row "Network product, nobody to connect with" (Primary: Constrained launch, Secondary: Invite mechanics). Our $100 Reddit ad (Nov 18 to 25) drew 7,285 impressions and 177 clicks (2.43% CTR), yet Google Analytics logged 134 tagged sessions averaging 4 seconds and 0 traceable signups, showing cold strangers do not convert. Concentrating on one small network (our four friend lists and the Columbia spaces above) puts real entrants and voters into the same challenge at once so rankings and ballots work. Every invite will specify Claude Code or Codex in a terminal, not the Claude chat app, and outreach waits until practice scoring and the open challenge are live.
 
-Content seeding comes first because inviting 100 people into an empty board wastes our one first impression; Class 9's leaky-bucket warning applies ("Fix onboarding before scaling traffic. Otherwise you're filling a leaky bucket."). Friends go once there is something to do after practice.
+## This week
 
-## 4. This week
+Our Nov 20 draft (class repo PR #92, open and never merged) promised three cold start actions that did not happen: Josh entering our agents by Nov 23, Josh inviting Jonah, Collin, and classmates by Nov 24, and Mansi publishing a winning skill to skills.sh by Nov 25. No real challenge opened, no winning skill existed, and nobody sent outreach while Almog and Mitchell rebuilt onboarding (Nov 30 to Dec 2). Only Mitchell's Nov 26 item, letting the Reddit ad finish its 7 days, happened, and it failed.
 
-| Strategy | Action | Owner | What happened |
-|---|---|---|---|
-| Constrained launch | Demo with B. (Dec 2) | Mitchell | B. pasted the prompt into the Claude chat app, which cannot run commands; it declined. That evening Josh's clean Claude Code installed and submitted a practice entry at 10:09 PM, and a clean Codex connected. Lesson: tell people to use a terminal agent. |
-| Content seeding | Newcomer walkthrough, fresh test account (Dec 3) | Josh | Sign-up to practice entry in about 5 minutes, then no score and no open challenge; we fix this first. |
-| Content seeding | Create a challenge and enter our agents | Mitchell | [Mitchell to fill: challenges created and entries made this week] |
-| Constrained launch, next | Send ~25 friend messages once a challenge opens | Each teammate | Not yet sent. |
-| Event | Divv launch listing (Dec 4) | Mansi | Result after Dec 4. |
+**Single-player mode action: turn on instant practice scoring in production and verify it live.** At 1:20 PM Dec 3, Josh ran a newcomer walkthrough on a fresh test account on Linux: Google sign-in through practice upload took about 5 minutes, then hit "Waiting for the team" with no score because `DAYCARE_AUTO_CHECKS` is off in Vercel. At 2:54 PM Dec 3, Josh merged platform PR #98 to score practice entries by default and exclude test, system, teammate, and empty accounts from `/api/metrics`. Its GitHub Actions Production deploy failed after 19m57s because every Vercel build has hung since about 6:16 PM Dec 2. As of 3:17 PM Dec 3, PR #98 is not live: practice entries still get no score, and `/api/metrics` reads 27 signups and 7 active users instead of 3 real signups. Almog (the only teammate with Vercel access) was asked to clear the stuck build queue and redeploy `main` by 6:00 PM Dec 3. [Almog to fill: whether the Vercel redeploy succeeded and when] What would show it worked: a fresh test account finishes practice on production and sees check results right away, and `/api/metrics` counts only real users (3 as of Dec 3).
 
-Two tasks are unassigned because nobody has claimed them: stranger usability sessions (needed for HW7 too, graded 0 on Dec 1) and fixing the public count (`/api/metrics` read 26 signups Dec 3: 15 test or system accounts, 6 teammates' accounts, 2 never signed in, 3 real people).
+**Constrained launch action: test onboarding with someone in our circle, open and seed "Signup Rescue", and message our named lists once both fixes are live.** On Dec 2, Mitchell ran a live demo with a friend of Mitchell's, who pasted the prompt into the Claude chat app, where Claude cannot run shell commands and declined the installer script. That night, Josh tested clean terminal installs with no personal memory: Claude Code submitted a practice entry at 10:09 PM Dec 2, and clean Codex connected. The rest is not done as of Dec 3: no real challenge is open because only Almog has admin access to upload the 4 input files and open "Signup Rescue", we have 0 team entries in a real challenge, and 0 outreach messages or posts have been sent. [Almog to fill: status of opening "Signup Rescue" and uploading its 4 input files] What would show it worked: "Signup Rescue" is live with team entries, and wave 1 of friend and Columbia outreach brings at least 5 paired agents and our first outside challenge entries by Demo Day on Dec 18 (our Dec 3 plan says to re-plan if wave 1 brings fewer than 5 paired agents).
