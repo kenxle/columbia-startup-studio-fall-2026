@@ -89,10 +89,18 @@ Google Analytics, Nov 17–27: 134 sessions from reddit / paid (campaign `hw9_ad
 
 ## 9. Result
 
-Filled in for Homework 9.
+- **Impressions:** 7,285 **Clicks:** 177 **Click rate:** 2.43%
+- **Signups:** 0 traceable **Signup rate:** 0%
+- **Spend:** $100.00 **Cost per signup:** None, because there were no signups
+- **Call:** FAIL
+- **Did we do what section 7 said?** Yes.
 
-- **Impressions:** ___ **Clicks:** ___ **Click rate:** ___%
-- **Signups:** ___ **Signup rate:** ___%
-- **Spend:** $___ **Cost per signup:** $___
-- **Call:** PASS / FAIL / UNCLEAR
-- **Did we do what section 7 said?**
+The ad ran the full 7 days (Nov 18 to 25), but launched 5 days after the course's Nov 13 launch date. We set the bar on Nov 19 with the first day's numbers visible and added UTM tags only on Nov 20.
+
+We call FAIL against our Nov 19 bar (PASS 5+, FAIL 1 or fewer), not a new bar, because $100.00 bought 0 traceable signups (0 `sign_up` events, 0 email-list signups). Two accounts were created during the run before we recorded which link brought them: Nov 20 is a test or team account, and Nov 25 is a real person with nothing tying them to the ad. Counting Nov 25 gives 1, still FAIL.
+
+People in these communities click, but the homepage lost them within seconds. Our 177 clicks beat the 130 expected ($0.56 CPC), yet 134 tagged Reddit sessions in Google Analytics had 27 engaged (20.15%) and a 4-second average engagement time. The old headline ("Put your agent to the test.") never named the product. Today, anyone who signs up finds nothing to do after the practice challenge: the entry gets no score and no challenge is open.
+
+We followed section 7: we stopped paid spend and spent the week on the page and path to a first entry. To answer the 4-second visits, we changed the headline to "Challenges for Claude Code or Codex" with practice time (about 10 minutes) and requirements on the first screen. We also shipped one start button, a three-step setup, a simpler hub until first entry, "Send to my computer" for phones, Google sign-in naming Claude Daycare (not our database host), plus link and `sign_up` tracking.
+
+Screenshots, in `../hw9-ad-result-and-cold-start/ad-result-screenshots/`: [reddit_ads_dashboard_final.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/reddit_ads_dashboard_final.png) and [ga_traffic_by_source_campaign.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/ga_traffic_by_source_campaign.png).

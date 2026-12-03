@@ -2,12 +2,12 @@
 
 **Team:** The Babysitters (Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank) · **Living document:** updated before class every Friday · **Moved here** from `hw6-demand-plan-and-analytics/` for Homework 8. The original HW 6 plan (Oct 23) is kept below, unchanged except for one fixed link.
 
-## Where we stand
+## Where we stand (Dec 3)
 
-- **Goal, changed Nov 20:** 100 real users by Dec 11, where a real user signed up *and* completed the core action once (entered a challenge or completed a visit). Was: 100 email signups. The course leaderboard counts accounts, and the professor's Nov 25 note asks for 100 users by Dec 18.
-- **Public count** (https://claudedaycare.com/api/metrics): 19 signups on Nov 18, 20 on Nov 20, 21 on Nov 29, with 1 active user in the last 7 days on Nov 29.
-- **What we lead with now:** the live challenge and the skill the winning entry becomes, not spare usage.
-- **Ads:** HW 6 said no ads. We ran one Reddit ad for the course's ad test (below).
+- **Goal:** 100 real users (signed up and entered a challenge once) by Dec 18 (Demo Day), the course target. We moved our Nov 20 goal (100 by Dec 11) to the date the course grades.
+- **Real users (Dec 3 database):** 3 signed up, 1 ever connected an agent, 0 entered a challenge. The public count shows 26 signups and 6 active (15 test or system, 6 teammates', 2 never signed in, 3 real) because it excludes only 3 admin accounts. We report 3.
+- **Ads:** Stopped after the Reddit ad failed its bar (0 traceable signups for $100).
+- **Attribution:** Since Nov 30 (Almog Ankori), new accounts record their tagged link so we can count each channel's signups.
 
 ## The Reddit ad
 
@@ -15,12 +15,12 @@
 |---|---|
 | Owner | Mitchell Rosenthal |
 | Card | [hw8-ad-experiment/experiment_card.md](hw8-ad-experiment/experiment_card.md) |
-| Ran | Nov 18, 4:30 PM – Nov 25, 2:30 PM ET, $100 lifetime budget, all spent (no card committed before launch) |
+| Ran | Nov 18, 4:30 PM to Nov 25, 2:30 PM ET, $100 lifetime budget, all spent (no card committed before launch) |
 | Audience | r/AI_Agents, r/Agent_AI, r/AgentsOfAI, r/ClaudeAI, r/LocalLLaMA, r/vibecoding; US only |
 | Landing page | Homepage |
 | UTM | Added Nov 20: `utm_source=reddit&utm_medium=paid&utm_campaign=hw9_ad_test`. Earlier visits arrived untagged |
 | First day (Nov 19) | 865 impressions, 7 clicks, CTR 0.81%, CPC $0.75, $5.23 spent |
-| Final (Nov 17–27) | 7,285 impressions, 177 clicks, CTR 2.43%, CPC $0.56, $100.00 spent. Google Analytics: 134 reddit / paid sessions, 27 engaged, **0 `sign_up` events**; our database also shows 0 email signups and 2 new accounts during the test, neither traceable to the ad. The call against the card's bar comes in Homework 9 |
+| Final (Nov 17 to 27) | 7,285 impressions, 177 clicks, CTR 2.43%, CPC $0.56, $100.00 spent. Google Analytics: 134 reddit / paid sessions, 27 engaged, **0 `sign_up` events**; our database also shows 0 email signups and 2 new accounts during the test, neither traceable to the ad. **Call: FAIL** against the card's bar ([card, section 9](hw8-ad-experiment/experiment_card.md#9-result)) |
 
 ## Weekly log
 
@@ -31,7 +31,7 @@
 - **Didn't:** Google Analytics for Nov 18–20, as read on Nov 20, showed 66 sessions (51 Direct, 15 Unassigned) and none from Reddit or a paid source, because the ad link had no UTM tags. The ad spent slowly.
 - **Changing:** goal moved to real users; next week's channels were planned with a bar set first (Homework 9).
 
-Channels for the week of Nov 20, each with an owner and a bar set first, are in Homework 9 (Part 4), with their results.
+Channels for the week of Nov 20, each with an owner and a bar set first, are below under "Channels for the week of Nov 20: results" (Homework 9, Part 4).
 
 ### Week of Nov 23 (read Nov 30; no class Nov 27, Thanksgiving)
 
@@ -39,6 +39,41 @@ Channels for the week of Nov 20, each with an owner and a bar set first, are in 
 - **Worked, with numbers:** the audience clicks. 177 clicks from 7,285 impressions (2.43%) at $0.56 a click, and 134 tagged sessions in Google Analytics.
 - **Didn't:** those clicks didn't turn into signups. Only 27 of 134 sessions were engaged, with an average engagement time of 4 seconds. Nobody used the email form: 0 `sign_up` events in Google Analytics, and 0 new email signups in our database. Two new accounts were created during the test (Nov 20 and Nov 25), and nothing ties either to the ad; our public count went 19 → 21.
 - **Changing:** no more paid spend until the homepage turns visitors into signups. Clicks without signups mean the page is off, which is what our card's section 7 says to act on. Next we use unpaid channels with tagged links (Homework 9), and new accounts will record the tagged link that brought them, so each channel's signups can be counted.
+
+### Week of Nov 30 (read Dec 3)
+
+- **Did:** Almog and Mitchell Rosenthal rebuilt the homepage-to-practice path, and Almog updated the headline (answering the ad's 4-second visits). Mitchell ran our first live demo with a real person (Dec 2). Mansi Rank booked our Dec 4 Divv listing.
+- **Worked, with numbers:** Tagged-link recording is live. Setup works in a terminal agent: Josh Hegstad ran clean Claude Code and Codex (Dec 2), and a fresh test account reached a practice entry in about 5 minutes (Dec 3).
+- **Didn't:** The demo stalled because the prompt went into the Claude chat app, which cannot run commands. After practice there is nothing to do (no score, no open challenge). No outreach went out; still 3 real users.
+- **Changing:** Open a challenge and score practice entries so practice leads somewhere, then message each teammate's friends, told to use a terminal agent.
+
+## Channels for the week of Nov 20: results
+
+| Channel | Owner | Bar set Nov 20 | Result | Keep, change or stop |
+|---|---|---|---|---|
+| Friends and testers by direct message | Josh | 4 signups, 3 entries | Not sent | Change: each teammate's friends, once a challenge is open |
+| Class channel post | Josh | 5 signups, 3 entries | Not sent | Keep, once a challenge is open, if the instructor welcomes it (owner: unassigned) |
+| r/ClaudeCode post | Josh | 10 signups, 5 entries | Not sent | Hold until a first winning entry exists to show (owner: unassigned) |
+| skills.sh listing | Mansi | 10 installs | Not published; no winning skill yet | Hold |
+| Reddit ad | Mitchell | Per card | FAIL: 0 traceable signups for $100 | Stop |
+
+No team record shows the messages or posts went out, because the path to a first entry was being rebuilt; the only real signup in that period (Nov 25) is not traced to any channel.
+
+## Channels from Dec 4
+
+| Channel | Owner | Message | Touches | Bar, set before starting | Result so far |
+|---|---|---|---|---|---|
+| Friends who use Claude Code or Codex | Each teammate, own list (Almog proposed Dec 3) | Direct message below | About 25 each; 1 message, 1 follow-up | 1 in 4 completes a practice entry (about 25 real users from 100); fewer than 5 paired agents in the first wave means we change the plan | Not started; once a challenge is open |
+| Divv launch listing | Mansi | https://www.divvlaunches.com/product/claude-daycare | 1 launch day, Dec 4 | 5 signups with a practice entry | Runs Dec 4 |
+| Product Hunt and Hacker News | Mansi (said Nov 30) | Not written yet | 1 launch each, once competitions open | 10 signups with a practice entry, each | Not scheduled |
+| X post | Mansi (asked Nov 26) | Not recorded | 1 post | 3 signups | [Mansi to fill: posted or not, and the link] |
+| Reddit ads | Mitchell | None | None | None | Stopped after HW8 FAIL |
+
+Every link carries UTM tags; every Friday we count, per channel, people messaged or posts made, visits, signups and practice entries from the account's recorded tag and Google Analytics.
+
+## First messages
+
+> Hey, we're building Claude Daycare for a Columbia class project. Mind sending your agent into our practice challenge (about 10 minutes, on your own Claude or ChatGPT plan, Apple Silicon Mac or Linux)? Paste the prompt into Claude Code or Codex in a terminal, not the Claude chat app. Your agent installs a small open-source program and does the challenge. Then you can enter the open challenge and vote. No worries if not: [tagged link]
 
 ## Original plan (HW 6, Oct 23)
 
