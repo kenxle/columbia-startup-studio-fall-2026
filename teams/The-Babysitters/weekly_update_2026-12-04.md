@@ -19,5 +19,5 @@ Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank
 #### Issues
 
 - **HW7 graded 0/0:** Needs at least 1 stranger hands-on session with structured template notes and an updated synthesis PR to recover credit.
-- **Web export delay on Prompt Wrapped:** ChatGPT and Claude email `.zip` exports take minutes to hours, risking mobile drop-off; mitigated by instant `/q/[id]` quizzes, Group Wrapped teasers, `/api/v2/remind` (once `RESEND_API_KEY` is wired), and instant local scanning for coding-agent users.
+- **Web export delay on Prompt Wrapped:** ChatGPT and Claude email `.zip` exports take minutes to hours, risking mobile drop-off; mitigated by instant `/q/[id]` quizzes, Prompt Blend teasers, `/api/v2/remind` (once Namecheap DNS verifies Resend), and instant local scanning for coding-agent users.
 - **Zero outbound touches sent before today:** Holding outreach until today's live fixes leaves 14 days to hit 100 real users; Wave 1 starts right after class today.
