@@ -1,77 +1,80 @@
-# SettleWise: Cold Start Plan (HW 9, Part 2)
+# SettleWise: Cold Start Strategy (Homework 9, Part 2)
 
-**Week of:** Friday, November 20 to Thursday, November 26, 2026 (Thanksgiving week)
-**Inputs:** Class 10 cold start framework, HW8 usability tests (5 sessions, Nov 5–6), GA4 snapshot in `growth-strategy.md`, 17 signups and 6 active users as of Nov 20 (`/api/metrics`, team excluded), almost all people we know.
+**Covers:** Friday, November 20 to Friday, December 4, 2026 (no class on Nov 27)
+**Owners:** every teammate sent one DM (section 2). Reddit posts: the team.
+**Where we started:** 17 signups and 6 active users as of Nov 20 (`/api/metrics`, team accounts excluded), almost all people we know. Our $100 Meta ad then brought 370 clicks but only 1 signup, so we turned to people and places where renters already are.
 
-## 1. Cold start type: none (single-player), with a distribution and timing problem
+## 1. Cold start type: none. SettleWise is a utility, so our challenge is distribution.
 
-We ran the slide 73 diagnostic:
+We ran the class diagnostic (Class 10, slide 73):
 
 | Question | Our answer |
 |---|---|
-| Two distinct user groups? | **No.** Renters are the only users. The apartments come from StreetEasy and other listing sites, which renters save into SettleWise with the Saving shortcut. We don't need landlords or brokers to join. |
-| Empty without content? | **No.** A new renter fills their own workspace in minutes with listings they've already found. A comparison of 3 apartments is useful to one person with no one else on the product. |
-| Needs a whole group at once? | **No.** Search groups are one renter's folders. Roommates can't share a group yet. |
-| Needs our users' data to work? | **No.** Ranking is rule-based. Analyze uses an LLM on the renter's own comparison, not data from other users. |
+| Two distinct user groups? | **No.** Renters are our only users. The apartments come from StreetEasy and other listing sites, and renters save them into SettleWise themselves with the Saving shortcut. We don't need landlords or brokers to join. |
+| Empty without content? | **No.** A new renter fills their own workspace in minutes with listings they've already found. A comparison of 3 apartments is useful to one person, even with nobody else on the product. |
+| Needs a whole group at once? | **No.** A search group is one renter's folder. Roommates can't share one yet. |
+| Needs our users' data to work? | **No.** Ranking is rule-based, and the AI summary only uses the renter's own comparison. |
 
-Slide 75 lists us as **Marketplace**, with **renters mid-search** as the hard side. We agree on the hard side, but not on the type. Our supply already exists (it's borrowed from StreetEasy), and the product works for user #1 alone. That makes us a single-player tool. Our cold start isn't an empty product. It's that:
+Class 10 listed us as a Marketplace (slide 75). We agree that **renters mid-search** are the hard side, but not on the type. Our "supply" already exists, borrowed from StreetEasy, and the product works for user #1 alone. That makes SettleWise a single-player utility, so our cold start problem isn't an empty product. It's that:
 
-- **Our users only need us for a few weeks.** A renter is "mid-search" for roughly 2–4 weeks, then signs a lease and leaves. We have to reach them inside that window.
-- **We have no distribution.** In GA4, 92% of users came in as Direct, and no UTM traffic was recorded before the Meta ad started on Nov 19. Our 17 signups came almost entirely from people we know, not from a channel we can repeat.
+- **Nobody knows about us.** We have no repeatable channel. Our signups so far came from people we know.
+- **Our users only need us for a few weeks.** A renter is mid-search for roughly 2 to 4 weeks, then signs a lease and leaves. We have to reach them inside that window. Right now that window is January moves and spring sublets.
 
-So in the decision table (slide 103) we're on the row **"Good product, no distribution"**.
+That puts us on the decision table row **"Good product, no distribution"** (slide 103).
 
-*If we ever let roommates compare inside one shared group, a Group/Invite cold start appears. That isn't on the backlog this month.*
+## 2. Hard side: renters mid-search for January, named
 
-## 2. Hard side: renters mid-search, named
-
-Our hard side is people actively choosing between 2+ NYC apartments **this month**. Everyone else follows them: friends, roommates, the parents who co-sign. These are the people we can name and message today.
+Our hard side is people actively choosing between 2+ NYC apartments **right now**. These are people we can name and message this week:
 
 | Who | Why them | Who reaches out |
 |---|---|---|
-| **Columbia classmates moving for the spring semester** (January leases and sublets). Each teammate (Izum, Jorim, Maria, Sami) adds 3+ classmates they know to the team doc by **Mon Nov 23**, first name and last initial only, because this repo is public. | Same campus, same deadline, and they talk to each other. That's an atomic network we can reach in person. | Whoever knows them |
-| **Our 5 usability testers (P1–P5).** P1 said she'd use it "if apartment hunting." P4 called it "a very good idea as a product." | They already know the product. If any are searching now, they're our fastest activations. | Original host (Maria P1, Izum P2–P3, Sami P4–P5) |
-| **Our 5 interviewees** (Jude, Zaynah, Jackson, Yung Yi, Sean) | They've already moved, so we ask each for **one friend who is searching right now**. | Original interviewer |
-| **People who posted this week in r/NYCapartments, r/AskNYC and r/columbia** asking which of 2–3 apartments to pick | They're mid-search and have literally written out a comparison by hand. We find them by searching "which apartment," "help me choose" and "deciding between." | Izum |
+| **4 people we know who are moving in January, one per teammate.** Each of us picks one friend or classmate who is choosing an apartment right now. We keep their names in our team doc, not in this public repo. | They're mid-search now, and they'll tell us honestly where the product gets confusing. | Izum, Jorim, Maria and Sami, one person each |
 
-We are **not** targeting "students" or "NYC renters" in general this week.
+We are **not** targeting "students" or "NYC renters" in general.
 
 ## 3. Two strategies (from the decision table)
 
 | | Strategy | Why it fits us |
 |---|---|---|
-| **Primary** | **Piggyback on existing networks** (Strategy 6) | Renters mid-search are already on StreetEasy, in Reddit apartment threads and in Columbia housing chats. Our Saving shortcut already lives on top of StreetEasy. We go where they're deciding and give value before linking. |
-| **Secondary** | **Event-driven launch** (Strategy 7) | Spring-semester housing is a real, time-bounded crunch for Columbia students before winter break. A single "Shortlist Night" packs 15–30 mid-search renters into one room, and we help each one add their listings with no bookmark confusion. It also fixes our activation killer: 5 of 5 testers struggled with the Saving shortcut alone. |
+| **Primary** | **Piggyback on existing networks** (Strategy 6) | Renters mid-search are already in Columbia housing and sublet groups and on r/columbia. We go where they already are, read each group's rules first, and give help before linking. |
+| **Secondary** | **Constrained launch** (Strategy 2) | Instead of spreading thin, we start with the people closest to us: one person each teammate knows who is apartment hunting. If it works there, we expand to their friends and our group chats. |
 
-Anti-patterns we're avoiding (slides 97–101):
+The decision table pairs Piggyback with an **event-driven launch**. We planned a "Shortlist Night" event, but the earliest realistic date is after winter break begins, so we couldn't report results this week. We swapped in a constrained launch, which we can do immediately. We may still run the event in January, when spring moves peak.
 
-- **No big-bang launch.** We do one campus and three communities, not "post everywhere."
-- **No discounts.** The product is free, so there's nothing to discount.
-- **No hard-side neglect.** The renter is the only side, so every backlog item serves them (see `backlog.md`).
+Anti-patterns we're avoiding (slides 97 to 101):
 
-## 4. This week: one concrete action per strategy
+- **No big-bang launch.** Four people we know and a few posts, not "post everywhere."
+- **No discounts.** The product is free.
+- **No hard-side neglect.** The renter is our only side, so every backlog item serves them (see `backlog.md`).
 
-### Piggyback: "Comparison replies" in apartment threads (owner: Izum)
+## 4. What we did, and what happened
 
-- **Action:** Between Fri Nov 20 and Thu Nov 26, find **10 posts** where someone is choosing between 2–3 specific NYC apartments. For each, put their listings into SettleWise and reply with a genuinely useful comparison **written in the comment itself**: net effective rent, what each listing leaves out, and questions to ask before signing. The value has to stand on its own without a click.
-- **Rules first:** read each subreddit's sidebar and self-promotion rules before the first reply, and write them in `demand_strategy.md`. Where links are banned, there's no link, just a one-line disclosure ("I'm a Columbia student building a comparison tool") and an offer to send theirs if they want it.
-- **Done when:** 10 replies posted, links logged in `demand_strategy.md`, with every link carrying `utm_source=reddit`.
+### Primary, piggyback: posts on Reddit
 
-### Event-driven: book and announce "Shortlist Night" (owner: picked by the team by **Mon Nov 23**; whole team at the event)
+- **Action:** We posted in Reddit communities where NYC renters ask for apartment help, offering to help people compare the apartments they're deciding between.
+- **Bar (set before we started):** 3 posts → 10 sessions → 1 signup
+- **What happened:** **3 posts** over two weeks. **Moderators removed 1** of them. Google Analytics shows **0 sessions from Reddit** (Nov 20 to Dec 4), so **0 signups** from this channel.
+- **What we learned:** A post that offers our tool reads as self-promotion, even when it's meant to help, and it can be taken down. People also had no reason to click.
+- **Next:** **Change the message.** Instead of starting our own posts, reply to people who are already asking "which apartment should I pick?", and write the comparison in the comment itself so it helps without a click. Read each community's rules first and only link where it's allowed.
 
-- **Action:** By Wed Nov 25, **book a room on campus** for one evening in the week of **Dec 7–11** (the exact date is set when the room is booked). Then post one invite in the Columbia channels each teammate is a member of, after checking whether each channel allows it. Personally invite the classmates named in section 2.
-- **The pitch:** "Moving for spring? Bring the 3 apartments you can't decide between. In 30 minutes you'll have them side by side, ranked by what matters to you."
-- **At the event:** we set up the Saving shortcut on each person's own laptop, which tests the setup fix live, and watch who reaches the comparison.
-- **Done when:** room booked, invite posted, **10 RSVPs** collected in a sign-up sheet.
+### Secondary, constrained launch: one person per teammate
 
-## 5. How we'll know it worked
+- **Action:** Each of our 4 teammates sent a personal DM to one person they know who is apartment hunting for January, asking them to try SettleWise on the 2 to 3 places they're deciding between and tell us where it gets confusing. We planned a message in a Columbia group chat too, but didn't send it.
+- **Bar (set before we started):** 5 touches → 3 replies → 2 signups → 1 activated
+- **What happened:** **4 DMs sent, 0 replies so far, 0 signups.**
+- **What we learned:** A cold "please try my project" message, even to someone we know, is easy to ignore in the last week of the semester.
+- **Next:** **Keep, with one change.** Send one short follow-up, and offer to do it with them (a 5-minute call or in person), since our usability tests showed people get stuck adding their first listing alone.
 
-| Measure | This week's bar (set before we start) | Source |
-|---|---|---|
-| Comparison replies posted | 10 | Links in `demand_strategy.md` |
-| Sessions from Reddit | 15 | GA4, `utm_source=reddit` |
-| New accounts | 5 | GA4 `sign_up` |
-| **Activated**: compared 2+ apartments | **3** | GA4 `comparison_viewed` |
-| Shortlist Night RSVPs | 10 | Sign-up sheet |
+## 5. Results
 
-These are our own targets to learn from, not benchmarks. We report actuals in next Friday's weekly update, including zeros.
+| Measure | Bar | Actual | Source |
+|---|---|---|---|
+| Touches (posts and messages sent) | 8 | **7** (4 DMs, 3 Reddit posts, 1 removed) | Our tally |
+| Replies to DMs | 3 | **0** | Our tally |
+| Sessions from Reddit or DMs | 10 | **0** | Google Analytics, by source (Nov 20 to Dec 4) |
+| New accounts | 3 | **0** | Google Analytics `sign_up`; `/api/metrics` still 18 |
+| **Activated:** compared 2+ apartments | **1** | **0** | Google Analytics `comparison_viewed` |
+
+**What this tells us:** we missed every bar. Our cold start problem is distribution, and asking people to come to us (an ad, a post, a DM) hasn't worked yet. The one thing that has gotten people to use the product is sitting with them: we ran **2 more user tests after Nov 28**. So next we bring the product to people: replies with the comparison written in them, and helping people in person, including a Shortlist Night in January when spring moves peak.
+
+These were our own targets to learn from, not benchmarks. We report actuals, including zeros.
