@@ -5,6 +5,5 @@
 3. [Part 3: Ranked backlog](backlog.md) and [RICE spreadsheet](backlog.csv)
 4. [Part 4: Updated demand strategy](../demand_strategy.md)
 
-Also included on this branch:
+Weekly update:
 - [Dec 4 weekly update](../weekly_update_2026-12-04.md)
-- [Homework 11: Business model, pricing study, and CAC/LTV](../hw11/business-model.md)
