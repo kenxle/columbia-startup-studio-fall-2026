@@ -58,11 +58,42 @@ Only: tracking broken (a test signup doesn't reach GA4), ad disapproved, or spen
 
 ## 9. Result
 
-Fill in after the end date.
+Read once, on Dec 1, 2026, after the end date. The campaign ran the full 7 days, **Thu Nov 19, 2:52 PM ET to Thu Nov 26, 2:52 PM ET**, and Meta shows it as Completed. It launched 6 days after the class deadline of Nov 13, because we set up tracking and the Meta Pixel first.
 
-- **Impressions:** ___ **Clicks:** ___ **Click rate:** ___%
-- **Signups:** ___ **Signup rate:** ___% (range: ___% to ___%)
-- **Spend:** $___ **Cost per signup:** $___
-- **Call:** PASS / FAIL / UNCLEAR
-- **Did we do what section 7 said?**
-- **Screenshot:** GA4 Traffic acquisition filtered to the campaign UTM.
+**Numbers**
+
+| | Result | Source |
+|---|---:|---|
+| Impressions | 79,036 | Meta Ads Manager |
+| Reach | 23,280 people (3.4 views each) | Meta Ads Manager |
+| Link clicks | 370 | Meta Ads Manager |
+| Click rate (link CTR) | 0.47% | Meta Ads Manager |
+| Spend | $99.80 of $100 ($0.27 per link click) | Meta Ads Manager |
+| Sessions from the campaign UTM | 284 (76 engaged, about 3 seconds on average) | Google Analytics, Session campaign = `jims_settlewise_nov2026` |
+| Clicked a signup button (`signup_started`) | 11 events | Google Analytics, same filter |
+| **Signups (`sign_up`)** | **1** | Google Analytics, same filter. `/api/metrics` went from 17 to 18 signups over the same period. |
+| Compared apartments (`comparison_viewed`) | 0 | Google Analytics, same filter |
+
+- **Signup rate:** 0.27% of link clicks (1 of 370). **Range:** 0.05% to 1.5% (95% interval).
+- **Cost per signup:** $99.80.
+
+**Call: FAIL.** Our bar was 8 or more signups at ~166 clicks, and a floor of 2% for "the page isn't working." We got more clicks than planned (370), which only raises the number of signups we'd need. Even the top of our range (1.5%) sits below the 2% floor.
+
+**What the numbers mean**
+
+- **The ad reached people, but few of them were looking for an apartment.** A 0.47% click rate is under the ~1% line in section 7. Under the Housing ad category we can't target renters, so the promise in the ad had to do the filtering, and it didn't filter enough.
+- **The biggest drop is on the landing page itself.** 284 sessions → 11 clicks on a signup button → 1 signup → 0 comparisons. Visitors stayed about 3 seconds, and 73% of sessions weren't engaged. Most visitors left before doing anything, so the homepage didn't show quickly enough what SettleWise does for them.
+- The one person who signed up didn't compare any apartments, which matches the add-listing problem from our usability tests.
+
+**Did we do what section 7 said?** Yes. We read the result once, after the end date, against the bar we set before launch. We didn't touch the ad during the test, no stop rule was triggered, and spend stayed under $100. Section 7 says: low click rate means the hook or audience is off, and clicks with no signups means the page is off. Both apply, and the card says to change one, not both. We're changing **the page**, because that's where the biggest drop is (284 visits to 11 signup clicks).
+
+**What we'll do next**
+
+- Don't spend more on ads until the page is fixed.
+- Rewrite the homepage's first screen so a visitor sees, within 3 seconds, their own apartments side by side and ranked. Then test it with 5 strangers before any new ad.
+- Email the one new signup to ask what made them sign up and why they didn't add listings.
+
+**Screenshots:** `hw9-ad-result-and-cold-start/ad-result-screenshots/`
+
+- Meta: campaign Completed, $100 lifetime budget, $99.80 spent, end date, impressions, link clicks, CTR
+- Google Analytics: Traffic acquisition by Session campaign, Nov 19–26, with sessions and `sign_up` events
