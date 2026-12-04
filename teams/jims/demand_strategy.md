@@ -7,13 +7,27 @@
 
 > **Planning assumptions:** This plan covers the remaining Fall 2026 semester, with weekly Sunday checkpoints. The exact course end date and the blog article taxonomy on **class 6, slide 45** should be confirmed against the course materials. Article formats below are practical working categories, **not a verified transcription of slide 45**. All reach and conversion targets are estimates, not actuals. Replace `[TBD]` entries with live links after publishing; do not represent scheduled work as completed.
 
-## 0. This week: Friday Nov 20 to Thursday Nov 26 (updated for HW 9)
+## 0. Nov 20 to Dec 4: what happened, and what's next (updated for HW 9)
 
-**What changed since October 22:**
-- **17 signups, 6 active (Nov 20, `/api/metrics`), almost all from people we know and none from a tracked channel.** In GA4, 92% of users came in as Direct and no UTM traffic was recorded before the Meta ad started on Nov 19 (`growth-strategy.md`). Posting on social and in communities without links hasn't brought in users we can see.
-- **Our cold start type is "good product, no distribution"** (`hw9-ad-result-and-cold-start/cold-start-strategy.md`). This week we stop broad posting and go one-to-one with **renters mid-search**, using one personal channel and one one-to-many channel, as Class 10 recommends.
-- **Measurement now works.** `signup_started`, `sign_up` and `comparison_viewed` are live in GA4 (Nov 16). An **activated** user is one who fired `comparison_viewed` (a comparison of 2+ of their own apartments).
-- **Domain:** `settlewise.group`.
+**Where we are (Dec 4):** 18 signups and 6 active users (`/api/metrics`, team accounts excluded), almost all people we know. Our $100 Meta ad (Nov 19 to 26) brought 370 clicks and 1 signup, a FAIL against our bar (section 9 of `hw8-ad-experiment/experiment_card.md`). The biggest drop was on our homepage. Our cold start type is "good product, no distribution" (`hw9-ad-result-and-cold-start/cold-start-strategy.md`).
+
+### What happened with each channel, and what we'll do
+
+Bars were set before we started (channel cards below, and the cold start plan). Sessions and signups are from Google Analytics by source, Nov 20 to Dec 4.
+
+| Channel | What we planned | What happened | Decision |
+|---|---|---|---|
+| **A. Campus DMs** (personal) | 25 DMs (Nov 20–26), then 1 DM per teammate (Dec 1–3) | Nothing in Thanksgiving week. Dec 1–3: **4 DMs sent, 0 replies, 0 sessions, 0 signups.** | **Keep, change the message:** one short follow-up, offering to help in person or on a 5-minute call |
+| **B. Reddit** (one-to-many) | 10 comparison replies | **3 posts** instead of replies; **moderators removed 1.** **0 sessions** from Reddit, 0 signups | **Change the message:** reply to people already asking for help, with the comparison written in the comment. Read each community's rules first. No more standalone posts. |
+| **C. Meta ad** (paid) | $100, 7 days, bar of 8+ signups | 79,036 impressions, 370 clicks (0.47%), 284 sessions, **1 signup**, $99.80. **FAIL.** | **Stop** until the homepage's first screen is rewritten and tested with 5 strangers (backlog #1) |
+| **Blog** | 1 post a week | **5 posts live** (Nov 3 to Nov 24). Two came out in this period (Nov 19, Nov 24). | **Keep.** Share each new post with a UTM link. |
+| **Social media** (Instagram, TikTok, Facebook, X) | 2–3 posts a week (Oct plan) | **No posts** in this period | **Paused** while we focus on the product and direct outreach |
+
+**Research:** we ran **2 more user tests** after Nov 28. Sitting with people is still the only thing that has reliably gotten someone to compare their apartments.
+
+**Next week:** follow up once on the 4 DMs, write 3 comparison replies on Reddit (no posts), and keep the blog going. No paid ads until the homepage fix is tested. We'll plan a Shortlist Night for January, when spring moves peak.
+
+*The channel cards and first messages below are the plan we set on Nov 20, kept so the bars stay visible.*
 
 ### Channel cards
 
@@ -55,15 +69,15 @@ Every message has the four parts from Class 10: something specific about them, w
 | Week ending | Channel | Touches | Replies / sessions | Signups | Activated | What we learned |
 |---|---|---:|---:|---:|---:|---|
 | Nov 19 (Nov 13–19) | All channels | Not logged (outreach starts Nov 20) | 61 sessions | 3* | 1* | Tracking works end to end, but we can't yet see a single stranger sign up. *Likely our own 2 tracking-test signups on Nov 18; these events went live Nov 16.* |
-| Nov 26 | A. Campus DMs | | | | | |
-| Nov 26 | B. Reddit replies | | | | | |
-| Nov 26 | C. Meta ad | See the experiment card | | | | |
+| Dec 4 (Nov 20–Dec 4) | A. Campus DMs | 4 DMs | 0 replies, 0 sessions | 0 | 0 | A cold ask is easy to ignore in the last week of the semester. |
+| Dec 4 (Nov 20–Dec 4) | B. Reddit | 3 posts (1 removed) | 0 sessions | 0 | 0 | Posts that offer a tool read as self-promotion. Reply with help instead. |
+| Dec 4 (Nov 19–26) | C. Meta ad | 79,036 impressions, 370 clicks | 284 sessions | 1 | 0 | People clicked but left the homepage within ~3 seconds. |
 
 We write actuals here, zeros included. We never estimate a number we can't see.
 
 ---
 
-*The plan below is the original October 22 semester plan. Section 0 above replaces its channel priorities from Nov 20 onward. Sami's social posts continue as a secondary channel and carry UTM links from now on (`utm_source=instagram`, `tiktok`, `facebook` or `x`; `utm_campaign=hw9_coldstart`).*
+*The plan below is the original October 22 semester plan. Section 0 above replaces its channel priorities from Nov 20 onward. Social posting is paused for now (see section 0); when it restarts, every post carries a UTM link (`utm_source=instagram`, `tiktok`, `facebook` or `x`).*
 
 ## 1. Weekly responsibility for traffic
 
@@ -137,16 +151,17 @@ Use lowercase UTM values consistently. Use `utm_source=tiktok`, `facebook`, `x`,
 
 **Working article formats (verify against class 6, slide 45):** pain-point/problem analysis, how-to guide, checklist/listicle, comparison, FAQ/explainer, case study or user story, product update, and roundup/recap. We will update the format labels if the slide specifies a different taxonomy.
 
-| Publication date | Working title | Format | Reader value / angle | URL |
-|---|---|---|---|---|
-| Oct 25 | Why Apartment Hunting Feels So Frustrating: Common Complaints from Renters | Pain-point analysis | Summarize recurring issues such as scattered listings, uncertainty, and hard-to-compare options; distinguish user evidence from assumptions | [TBD] |
-| Nov 1 | The First-Time Renter’s Apartment Search Checklist | How-to / checklist | Actionable steps from requirements to tours to applications | [TBD] |
-| Nov 8 | How to Spot Common Apartment Listing Red Flags | How-to guide | Teach renters to assess suspicious signs without claiming to certify listings | [TBD] |
-| Nov 15 | Beyond the Monthly Rent: Costs to Compare Before Signing | Explainer / listicle | Compare deposits, utilities, commute, and other expenses | [TBD] |
-| Nov 22 | Spreadsheet vs. Saved Tabs vs. a Search Tool: How to Compare Apartments | Comparison | Present tradeoffs fairly; position SettleWise only for features that exist | [TBD] |
-| Nov 29 | 7 Questions to Ask Before an Apartment Tour | FAQ / checklist | Give a practical, shareable set of questions | [TBD] |
-| Dec 6 | What We Learned Talking to Apartment Hunters | Research insight / case study | Share aggregated findings, with permission and without identifying participants | [TBD] |
-| Dec 13 | What’s Next for SettleWise: Features, Feedback, and Lessons | Product update / recap | Summarize only completed work and transparently identify planned features | [TBD] |
+**Published so far (as of Dec 4):**
+
+| Published | Title | URL |
+|---|---|---|
+| Nov 3 | The FARE Act, Explained: Who Pays the Broker Fee in NYC Now? | https://settlewise.group/blog/fare-act-who-pays-the-broker-fee |
+| Nov 10 | Questions to Ask on an NYC Apartment Tour That Listings Rarely Answer | https://settlewise.group/blog/questions-to-ask-on-an-apartment-tour |
+| Nov 14 | Searching for an NYC Apartment From Another City or Country | https://settlewise.group/blog/searching-for-an-nyc-apartment-from-afar |
+| Nov 19 | Checking a Building's Public Records: What They Can and Can't Tell You | https://settlewise.group/blog/public-building-records-what-they-can-tell-you |
+| Nov 24 | How to Compare NYC Apartments Without Drowning in Tabs | https://settlewise.group/blog/compare-nyc-apartments-without-the-tabs |
+
+The October calendar of planned titles was replaced by these. We'll keep one post a week while we can.
 
 **Blog production routine:** Monday collect questions; Tuesday select an angle; Wednesday draft; Thursday fact-check and review; Friday format/SEO and prepare accompanying social clips; Sunday publish and add URL to this file. Use descriptive headings and a single relevant email-signup CTA. Do not manufacture testimonials or imply features already exist if they do not.
 
@@ -225,4 +240,4 @@ Use lowercase UTM values consistently. Use `utm_source=tiktok`, `facebook`, `x`,
 
 - [Course class 6 slides (see slide 45 for required article types)](https://github.com/kenxle/columbia-startup-studio-fall-2026/blob/main/classes/20261016_c6w6_fri_build-kickoff/class-6-slides.pdf)
 
-_Last revised: November 20, 2026 (section 0 added for HW 9). Original plan: October 22, 2026._
+_Last revised: December 4, 2026 (section 0 updated with results for HW 9). Original plan: October 22, 2026._
