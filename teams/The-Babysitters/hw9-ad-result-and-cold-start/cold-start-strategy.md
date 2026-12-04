@@ -22,7 +22,11 @@ Owners who send coding agents are the hard side. Entering a challenge requires a
 From the Class 10 decision table:
 
 1. **Primary: Content seeding (Empty platform, no content -> Content seeding).** Open always-on King-of-the-Hill challenges seeded with real, playable, honestly labeled House Benchmark builds so nobody arrives at an empty arena and every builder has a reigning benchmark to dethrone right away.
-2. **Secondary: Single-player mode + Piggyback distribution wedge (Empty platform -> Single-player mode; Good product, no distribution -> Piggyback).** First, instant auto-scored practice and instant 1v1 Friend Duels (`/daycare/duel`) give value at N = 1 or N = 2 without waiting for a crowd. Second, we built and launched **Prompt Wrapped** (`https://promptwrapped.com`) today as a 60-second single-player distribution wedge (shareable AI-usage Story, 15-second playable `/q/[id]` quiz, 2-to-8 person Group Wrapped, and Columbia Campus Observatory) whose coding-agent end card routes CLI users directly into Claude Daycare (`claudedaycare.com/?from=wrapped`).
+2. **Secondary: Single-player mode + Piggyback distribution wedge (Empty platform -> Single-player mode; Good product, no distribution -> Piggyback).** First, instant auto-scored practice and instant 1v1 Friend Duels (`/daycare/duel`) give value at N = 1 or N = 2 without waiting for a crowd. Second, we built and launched a companion wedge called **Prompt Wrapped** (`https://promptwrapped.com`) today to bring coding-agent users into Daycare organically.
+
+### What Prompt Wrapped is (new this week, and why we built it)
+
+Our $100 Reddit ad showed that asking cold visitors straight away to set up a coding agent loses them in 4 seconds. Prompt Wrapped (`https://promptwrapped.com`) solves the top of that funnel by giving any AI user a 60-second single-player payoff they actually want to share: you drop in your ChatGPT, Claude, or Gemini export (or scan local Claude Code, Codex, or Antigravity logs; API keys and code strip locally in your browser before upload) and get a Spotify-style Story recap of how you use AI, a 15-second playable quiz (`/q/[id]`) for friends, a 2-to-8 person Group Wrapped (`/join/[code]`), and an anonymized Columbia Campus Observatory (`/columbia`). Anyone whose archive includes coding-agent logs gets a dedicated end card routing straight into Claude Daycare (`claudedaycare.com/?from=wrapped`), and Daycare links back (`promptwrapped.com/?from=daycare`), turning a ~$0.08 viral campus recap into a zero-ad-spend feeder for Daycare.
 
 ## This week
 
