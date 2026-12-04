@@ -12,7 +12,7 @@ Where these people are, specifically: **Columbia University Off-Campus Housing**
 
 ## 3. Two strategies
 
-- **Primary: Constrained launch.** We don't try all of NYC. We start in one place where Columbia students already offer sublets, the Columbia University Off-Campus Housing Facebook group, and get that small group working before we widen to other Columbia and Barnard groups.
+- **Primary: Constrained launch.** We don't try all of NYC. We start in two Columbia housing groups on Facebook, where Columbia students already offer sublets, and get them working before we widen to other Columbia and Barnard groups.
 - **Secondary: Wizard of Oz (concierge listing).** We don't ask people to fill in a form. Anyone who comments on our post or messages us gets their listing set up on Gable by us, by hand, from what they already wrote. The product feels alive with few listings, and the person talks to a student, not a form. Our no-results request (backlog #3) feeds the same idea on the renter side.
 
 ## 4. This week
@@ -22,7 +22,9 @@ Where these people are, specifically: **Columbia University Off-Campus Housing**
   > Columbia/Barnard students: if you're subletting your room for spring or summer, I'm building Gable with a few other Columbia students, a free sublet site just for our community. I'll set up your listing for you, takes 5 min. Comment or message me!
   > gable.fit/?utm_source=facebook&utm_medium=post&utm_campaign=fb_groups
 
-  **What happened:** posted Dec 3, results not in yet. We read it after 7 days (Dec 10): comments and messages on the post, and visits and accounts tagged `utm_campaign=fb_groups`.
+  Sam posted the same message the same night in a second group, **Columbia University Off-Campus Housing (NYC)**, run by the Amber student housing company (41.5K members, open to the public, including landlords and agents). Its link adds `utm_content=group2` so we can tell the two groups apart.
+
+  **What happened:** both posted Dec 3, results not in yet. We read them after 7 days (Dec 10): comments and messages on each post, and visits and accounts tagged `utm_campaign=fb_groups`, split by `utm_content`.
 - **Wizard of Oz:** for everyone who replies, we set up their listing on Gable by hand within 24 hours and send them the link. **What happened:** no replies yet (the post went up Dec 3).
 
 **Bar (set before results):** within 7 days, PASS if at least 3 people reply and at least 1 listing goes live on Gable; FAIL if no one replies. If it fails, we post again with a photo and try other Columbia and Barnard groups that allow posts.

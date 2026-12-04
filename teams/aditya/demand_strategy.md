@@ -6,7 +6,7 @@ How we get our first signups. Every link we post has a lowercase UTM so we can s
 
 ### Week of Dec 3 (update)
 
-- **What we did:** moved outreach to the Columbia University Off-Campus Housing Facebook group (98.6K members). Sam posted there on Dec 3 offering to set up listings for students who are subletting (see "Outreach" below and `hw9-ad-result-and-cold-start/cold-start-strategy.md`).
+- **What we did:** moved outreach to two Columbia housing groups on Facebook (98.6K and 41.5K members). Sam posted in both on Dec 3 offering to set up listings for students who are subletting (see "Outreach" below and `hw9-ad-result-and-cold-start/cold-start-strategy.md`).
 - **What worked (numbers):** too early; we read it on Dec 10.
 - **What we're changing:** no more paid ads until the sign-up path is fixed. Outreach now means posting where students already offer sublets and doing the listing work for them.
 
@@ -43,9 +43,9 @@ How we get our first signups. Every link we post has a lowercase UTM so we can s
 
   > Columbia/Barnard students: if you're subletting your room for spring or summer, I'm building Gable with a few other Columbia students, a free sublet site just for our community. I'll set up your listing for you, takes 5 min. Comment or message me!
 
-- **How many touches:** 1 post in 1 group (Dec 3). Next: other Columbia and Barnard groups that allow posts, and a repost with a photo if this one sinks.
+- **How many touches:** 2 posts in 2 groups on Dec 3: Columbia University Off-Campus Housing (98.6K members, run by CampusCribz) and Columbia University Off-Campus Housing (NYC) (41.5K members, run by Amber, open to the public). Both groups are run by housing companies, so either post may be removed. Next: a students-only Columbia or Barnard group, and a repost with a photo if these sink.
 - **Bar for success (set before we start):** within 7 days, at least 3 replies and at least 1 listing live on Gable. 0 replies is a fail.
-- **How we track it:** `https://www.gable.fit/?utm_source=facebook&utm_medium=post&utm_campaign=fb_groups`, read in Google Analytics and in Supabase by campaign tag, plus comments and messages on the post.
+- **How we track it:** `https://www.gable.fit/?utm_source=facebook&utm_medium=post&utm_campaign=fb_groups` (the second group's link adds `&utm_content=group2`), read in Google Analytics and in Supabase by campaign tag, plus comments and messages on each post.
 - **What happened:** posted Dec 3; we read the result on Dec 10. **Keep, change the message, or stop:** decide on Dec 10 against the bar above. We are doing the listing work for people because asking them to post on their own was too daunting and the Reddit ad got 0 signups.
 
 ## Traffic owners
