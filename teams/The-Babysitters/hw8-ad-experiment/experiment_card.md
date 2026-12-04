@@ -95,7 +95,7 @@ Google Analytics, Nov 17–27: 134 sessions from reddit / paid (campaign `hw9_ad
 - **Reddit Ads dashboard:** 7,285 impressions, 177 clicks, 2.43% click rate (177 / 7,285), $0.56 CPC ($100.00 / 177), $13.73 eCPM, $100.00 spent.
 - **Google Analytics by UTM (`reddit / paid`, campaign `hw9_ad_test`):** 134 sessions, 27 engaged sessions (20.15%), 4-second average engagement time, and 0 `sign_up` key events from any source.
 - **Signups and rate:** 0 traceable signups, 0% traceable signup rate (0 / 177), and 0 email-list signups in our database (checked Nov 30, read-only). Cost per traceable signup is undefined ($100.00 / 0).
-- **Accounts created during the run:** 2 accounts were created between Nov 18 and 25 (Nov 20 at 1:00 AM ET and Nov 25 at 4:00 AM ET), before source-link tracking shipped on Nov 30. Only the Nov 25 account is an outside user, and nothing ties it to the ad. Even crediting that account to Reddit gives 1 signup ($100.00 per signup, 0.56% of clicks), which is still a FAIL.
+- **Accounts created during the run:** 2 accounts were created between Nov 18 and 25 (Nov 20 at 1:00 AM ET and Nov 25 at 4:00 AM ET), before source-link tracking shipped on Nov 30. Only the Nov 25 account is an outside user, and nothing ties it to the ad. Even crediting the Nov 25 account gives 1 signup ($100.00 per signup, 0.56% of clicks), which is still a FAIL, and even breaking our rule to count both unknown accounts (2 / 134 = 1.5%, $50 per signup) would still be UNCLEAR, not PASS.
 - **Call:** **FAIL** against the Nov 19 bar in Section 6 (PASS at 5 or more signups, FAIL at 1 or fewer, UNCLEAR at 2 to 4), not a new bar.
 - **Did we do what Section 7 said?** Yes.
 
@@ -119,6 +119,6 @@ We are keeping paid ads off and recruiting our first 100 real users through unpa
 **Screenshots** (in `../hw9-ad-result-and-cold-start/ad-result-screenshots/`):
 
 - [reddit_ads_dashboard_final.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/reddit_ads_dashboard_final.png): Reddit Ads dashboard totals (Nov 17 to 27)
-- [ga_traffic_by_source_campaign.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/ga_traffic_by_source_campaign.png): Google Analytics sessions by source, medium, and campaign (Nov 17 to 27)
+- [ga_traffic_by_source_campaign.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/ga_traffic_by_source_campaign.png): Google Analytics sessions by source, medium, and campaign (Nov 17 to 27). Note: this Traffic Acquisition table does not include a `sign_up` key-event column; the 0 `sign_up` key events come from the Nov 30 GA reading above.
 - [reddit_ad_creative.png](../hw9-ad-result-and-cold-start/ad-result-screenshots/reddit_ad_creative.png): Reddit ad creative as shown during the run
 - [ga_realtime_tracking_check_2026-11-30.png](analytics/ga_realtime_tracking_check_2026-11-30.png): Nov 30 Google Analytics Realtime verification of a tagged signup (`campaign_source = internal_qa`). Note: a separate GA key-event export filtered specifically to `reddit / paid` campaign `hw9_ad_test` is pending export from Mitchell's GA property view.

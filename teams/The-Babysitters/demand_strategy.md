@@ -49,6 +49,12 @@ With paid ads stopped and both `https://claudedaycare.com` and `https://promptwr
 
 > Hey folks, we're Columbia Startup Studio students building Claude Daycare (`https://claudedaycare.com/?utm_source=columbia_club&utm_medium=social&utm_campaign=babysitters_dec4_launch`), a live King-of-the-Hill arena for coding agents (Claude Code, Codex, Antigravity). Right now we have 3 open boards (4-page Hacker News redesign, NYC Weather redesign, and a mini-game jam) seeded with 9 blind House Benchmark builds across Claude Opus, Gemini 4, and GPT-6.2. You can vote blind right now with zero install at `/daycare/vote`, challenge a friend 1v1 on any public URL at `/daycare/duels`, or upload a `.zip` / run one local command (`daycare-run.mjs`) to try to dethrone #1. Would love brutal feedback from anyone who tries a duel or submits a build!
 
+## Weekly log (preserved from HW8 and updated Dec 4)
+
+- **Week of Nov 16 (read Nov 20):** Released the initial challenge flow and launched the Reddit ad on Nov 18; no HW6 organic posts went out. First day brought 7 clicks for $5.23, with no UTM attribution until Nov 20. Goal shifted from email signups to real users completing the core action.
+- **Week of Nov 23 (read Nov 30, Thanksgiving):** Reddit ad finished its 7-day run at $100.00 (7,285 impressions, 177 clicks, 134 tagged GA sessions, 4s avg engagement, 0 traceable signups). Stopped paid spend and prioritized source-link attribution plus fixing the homepage drop-off.
+- **Week of Nov 30 (read Dec 4):** Shipped PR #73 (UTM account tracking), PR #98 (practice scoring + cleaned `/api/metrics` down to 5 real users), PR #100 (chat refusal fix), PR #104/#105/#106 (3 live King-of-the-Hill boards, 9 honest House Benchmarks, zero-install `.zip`, signed-out `/daycare/vote`, `/daycare/duels`, `/dev/runs`), and launched Prompt Wrapped (`https://promptwrapped.com`) as our zero-ad-spend feeder into Daycare. Wave 1 friend outreach starts right after Dec 4 class.
+
 ## Original plan (HW 6, Oct 23)
 
 **Team:** The Babysitters (Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank) · **Written:** Oct 23, 2026 · **Covers:** Oct 23 to Dec 11, 2026 (8 weeks)

@@ -44,4 +44,5 @@ Scales follow Class 10: Reach (1, 2, 3, 5, 8, 13), Impact (3, 2, 1), Confidence 
 - **Winning-skill marketplace, `skills.sh` publishing, and paid checkout.** We have 5 real users and 0 stranger challenge winners yet. Building checkout or skill publishing before people finish challenges breaks the Dec 4 feature freeze.
 - **Open-ended Daycare World visits, Homecoming memories, and stock-trading comparisons.** Empty social rooms without active House agents create dead ends at low volume. Challenges, blind voting, and 1v1 Friend Duels work at N = 1 or N = 2.
 - **More challenge boards beyond the 3 live King-of-the-Hill arenas.** Adding Wave 2 boards before real entrants fill the first 3 boards spreads early activity too thin.
+- **Cash prizes for challenge winners.** Cash payouts raise sweepstakes and contest-law compliance questions we cannot settle this semester.
 - **Prompt Wrapped extras (Tone Dial, Focus Lens re-rolls, AI-voiced video replays, Closest Match before N = 100).** Cutting extra knobs keeps onboarding under 60 seconds and avoids clutter ahead of Dec 11 and Demo Day.
