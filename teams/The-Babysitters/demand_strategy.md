@@ -1,86 +1,57 @@
 # Demand strategy: Claude Daycare
 
-**Team:** The Babysitters (Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank) · **Living document:** updated before class every Friday · **Moved here** from `hw6-demand-plan-and-analytics/` for Homework 8. The original HW 6 plan (Oct 23) is kept below, unchanged except for one fixed link.
+## Where we stand (Dec 4)
 
-## Where we stand (Dec 3)
+We have 5 real users on Claude Daycare (up from 2 last week). Three connected an agent, and Jonah completed the first automatically scored practice entry. On our newly launched companion distribution wedge, **Prompt Wrapped** (`https://promptwrapped.com`), we are at 0 external users right now as we prepare to launch Wave 1 seeding right after class today.
 
-- **Goal:** 100 real users (signed up and entered a challenge once) by Demo Day on Dec 18, the course target. On Nov 20 we set the date to Dec 11; we moved it to Dec 18 to match Demo Day grading.
-- **Real users (production database, read-only check Dec 3 at 1:07 PM ET):** 3 real people outside the team have ever signed up (Aug 29, Nov 25, and Dec 3). One ever connected an agent (in August). Zero have entered a challenge. That is +1 real signup since last week's update and still 0 real entries.
-- **Public count vs. database (as of 3:17 PM ET Dec 3):** `https://claudedaycare.com/api/metrics` reported 26 signups, 6 active users, and 2 waitlist entries at 1:16 PM ET Dec 3 (15 test or system accounts, 6 teammates' accounts, 2 accounts that never signed in, and 3 real people), and 27 signups, 7 active users, and 2 waitlist entries at 3:17 PM ET Dec 3. It overcounts because the live site excludes only admins plus a Vercel list of IDs. We report 3.
-- **Blockers before outreach starts (as of 3:17 PM ET Dec 3):** Nothing is live yet to reward a newcomer after practice, and no outreach has been sent. Josh Hegstad merged platform PR #98 on Dec 3 at 2:54 PM ET to score practice entries by default and put the 27 non-real account IDs into code, but its production deploy failed after 19m57s because Vercel builds have hung since about Dec 2 at 6:16 PM ET. Almog Ankori (the only teammate with Vercel access) was asked to clear stuck builds and redeploy `main` by 6:00 PM ET. In addition, no real challenge is open yet (only the practice challenge), and opening one (uploading its 4 input files and running validation and voting) requires Almog's admin account.
-- **Paid ads:** Stopped after the $100 Reddit ad failed its bar (7,285 impressions, 177 clicks, 0 traceable signups, 4-second average engagement time in Google Analytics; see [experiment_card.md, section 9](hw8-ad-experiment/experiment_card.md#9-result)).
-- **Attribution:** Live since Nov 30 (platform PR #73, Almog Ankori): new accounts record the tagged link that brought them and send a `sign_up` event to Google Analytics.
+Our goal is **100 real users by Demo Day on Dec 18** across our live Daycare arena and Prompt Wrapped-to-Daycare funnel.
+
+We held outbound friend and Columbia outreach while fixing our empty-site and login-wall traps. Between Dec 3 and this morning (Dec 4), we cleared every blocker: PR #98 turned on automatic practice scoring, PR #100 fixed the Claude chat installer refusal, PR #104 and PR #105 opened 3 always-on King-of-the-Hill challenges seeded with 9 honest House Benchmark builds plus signed-out blind voting (`/daycare/vote`) and serverless 1v1 Friend Duels (`/daycare/duel`), and `https://promptwrapped.com` shipped live with a working bidirectional bridge routing coding-agent users into Daycare (`?from=wrapped`).
+
+PR #73 added account source-link tracking and Google Analytics signup reporting on Nov 30, and Prompt Wrapped exposes live read-only cohort counts at `/api/v2/pulse` and `/api/v2/observatory`.
 
 ## Channels for the week of Nov 20: results
 
-We planned five channels on Nov 20 (in our open PR #92 draft) with bars set before starting. None of the four unpaid channels went out because we spent the week rebuilding the homepage-to-practice path and still had no open real challenge or winning skill. The Reddit ad finished its 7-day run and failed.
+The Nov 20 draft listed four unpaid channels; none went out because we focused on fixing onboarding and shipping open challenges first. The paid Reddit campaign ran from Nov 18 to 25 and failed on traceable signups against the bar we set after launch. [Experiment card, Section 9](hw8-ad-experiment/experiment_card.md#9-result)
 
-| Channel | Owner | What we planned to say and where | Touches planned | Bar written Nov 20 (or Nov 19 for ad) | What happened by Dec 3 (touches, visits, signups, entries) | Keep, change, or stop |
+| Channel | Planned owner | Planned message and touches | Planned bar | Result | Keep, change, or stop |
+|---|---|---|---|---|---|
+| Friends and testers | Josh Hegstad | 8 direct messages asking people to enter, with one follow-up each | 4 signups, 3 entries | 0 touches sent before Dec 4. | Change to ~25 friends per teammate (~100 total) across Daycare 1v1 Duels, `/daycare/vote`, and Prompt Wrapped Wave 1 seed. |
+| Startup Studio class channel | Josh Hegstad | 1 post asking classmates to enter, with 1 reminder | 5 signups, 3 entries | 0 touches sent. | Change to Wave 2 Columbia CS/AI clubs, classes, and dorm chats. |
+| r/ClaudeCode | Josh Hegstad | 1 post showing a winning skill and how it was chosen | 10 signups, 5 entries | 0 touches sent. | Hold until we have real community duel results and screenshots to show. |
+| `skills.sh` | Mansi Rank | Publish 1 winning skill linking back to the challenge | 10 installs | 0 touches sent. | Stop for now; deferred until real entrants complete challenges. |
+| Reddit ad | Mitchell Rosenthal | 1 paid campaign linking to homepage (UTMs added Nov 20) | Nov 19 bar (PASS >= 5, FAIL <= 1) | 7,285 impressions, 177 clicks, 134 tagged GA sessions, 0 traceable signups, $100.00 spent. **FAIL.** | **Stopped** at scheduled end under Section 7 ($0 spent since). |
+
+## Channels from Dec 4 (3-wave unpaid launch)
+
+With paid ads stopped and both `https://claudedaycare.com` and `https://promptwrapped.com` live today, we are executing a 3-wave unpaid campus and builder rollout using per-channel UTM links (`utm_source`, `utm_medium`, `utm_campaign=babysitters_dec4_launch`). We report touches, tagged sessions, signups, and completed core actions (blind votes, challenge/duel entries, or Wrapped builds bridging to Daycare) every Friday.
+
+| Channel | Owner | What we will say and where | Planned touches | Pre-committed success bar (written before launch) | Dec 4 Friday result | Keep, change, or stop |
 |---|---|---|---|---|---|---|
-| Friends and testers who use coding agents daily | Josh Hegstad | Direct message asking them to send their agent into the open challenge, with a tagged link | 8 messages, 1 follow-up each | 4 signups, 3 entries | 0 sent, 0 visits, 0 signups, 0 entries | **Change:** expand to about 25 friends per teammate once practice scoring and an open challenge are live |
-| Startup Studio classmates | Josh Hegstad | One post in the class channel with the same offer, if the instructor welcomes it | 1 post, 1 reminder | 5 signups, 3 entries | 0 sent, 0 visits, 0 signups, 0 entries | **Change:** shift campus outreach to targeted Columbia CS clubs and AI-engineering classes first |
-| r/ClaudeCode | Josh Hegstad | One text post showing the first winning skill and how it was chosen, after reading self-promotion rules | 1 post | 10 signups, 5 entries | 0 sent, 0 visits, 0 signups, 0 entries (no winning skill exists yet) | **Stop for now:** cold Reddit visitors bounced in 4 seconds, and we have no winning skill to show |
-| skills.sh listing | Mansi Rank | Publish the first winning skill with a link back to the challenge | 1 skill | 10 installs | 0 published, 0 installs (blocked until a challenge finishes and the winning-skill flow ships) | **Stop for now:** hold until a real challenge produces a winning skill |
-| Reddit ad | Mitchell Rosenthal | Paid Traffic ad across r/AI_Agents, r/Agent_AI, r/AgentsOfAI, r/ClaudeAI, r/LocalLLaMA, and r/vibecoding (US only), linking to homepage with UTM added Nov 20 | 7 days, $100 lifetime budget | PASS 5+ signups, FAIL 1 or fewer, UNCLEAR 2 to 4 (Nov 19 card) | 7,285 impressions, 177 clicks, 134 tagged GA sessions (4 s avg), 0 traceable signups, 0 entries (**FAIL**) | **Stop:** stopped spend on Nov 25 per section 7 of the experiment card |
+| Wave 1: Direct friends & Columbia builders | All 4 teammates (~25 each; Josh leads tracking) | 1-to-1 texts/DMs with a live 1v1 Friend Duel link (`/daycare/duel`), blind vote link (`/daycare/vote`), or Prompt Wrapped invite (`promptwrapped.com`) | ~100 initial 1-to-1 messages (~25 per teammate) starting right after Dec 4 class | >= 25 completed Wrapped builds (unlocking `/columbia` Tier 1) and >= 15 Daycare signups/votes/entries by Dec 7 | 0 outbound touches sent before class (held until PR #104/#105 and Wrapped shipped live this morning) | **Keep:** launching immediately after class today. |
+| Wave 2: Columbia CS/AI clubs, classes & dorm chats | Josh (approves spaces) + teammates in their networks | Share live Group Wrapped (`/join/[code]`), playable 15-second `/q/[id]` quiz, and a live Claude vs. Codex Hacker News 1v1 Duel link in shortlisted groups below | 6 to 8 targeted posts across approved clubs/classes after Wave 1 crosses N = 25 | >= 50 total verified Columbia Wrapped builds and >= 20 additional Daycare signups/votes by Dec 11 presentation | 0 posts sent before class | **Keep:** launches Dec 6 to Dec 10 once Wave 1 populates live Columbia numbers. |
+| Wave 3: Columbia Sidechat / Fizz & IG Stories | Josh + team | Share surprising first real Columbia AI Observatory stats ("See how Columbia actually uses AI; help unlock N = 100 School Showdown") + 15-second playable `/q/[id]` quiz + Daycare blind voting | 3 campus drops (Sidechat/Fizz + IG Story link stickers) | Cross 100 real users before Dec 18 Demo Day (10/10 growth rubric points) | 0 posts sent (gated on N >= 25 live Columbia Observatory stats) | **Keep:** launches Dec 8 to Dec 15. |
+| Divv product listing | Mansi Rank | Listing at `https://www.divvlaunches.com/product/claude-daycare` linking with UTM tags to `claudedaycare.com` | 1 listing booked for Dec 4 | >= 10 tagged visits and >= 3 signups within 72 hours of publish | Checked live Dec 4 at 11:15 AM ET: URL returned 404 ("Flight not found"), 0 attributed visits/signups | **Change / verify:** confirm with Mansi whether the listing goes live later today or reschedule once published. |
 
-The two real outside signups since Nov 20 (1 on Nov 25, 1 on Dec 3) cannot be traced to any channel above because no outreach went out and source-link tracking shipped on Nov 30.
+**Columbia CS/AI shortlist (in priority order):** Columbia Claude Builder Club, OpenAI Student Collective (Columbia), COMS W4995-009 (Agentic Engineering), COMS W4995-004 (Advanced Software Development with AI), COMS E6998 (Build an Agent Startup), ADI, and CUB Columbia AI Club.
 
-## Channels from Dec 4
+## First messages (drafts, ready to send after Dec 4 class)
 
-Our audience is narrow: people with Claude Code on a personal Pro or Max plan, or Codex on a ChatGPT plan, on a Mac or Linux. Because the $100 Reddit ad showed strangers bounce in 4 seconds, Josh chose two unpaid watering-hole channels on Dec 3 (friends of each teammate and targeted Columbia CS spaces), alongside the Dec 4 Divv listing Mansi booked on Nov 30.
+**Wave 1 friend DM (coding-agent builder, Daycare + Wrapped bridge):**
 
-Every link we share will carry lowercase UTM tags. Each Friday we will count four numbers per channel from account source-link records, Google Analytics, and read-only database checks: touches sent, replies or tagged sessions, signups, and challenge entries. Wave-1 rule (from our Dec 3 plan): if wave 1 across friends and Columbia CS brings fewer than 5 paired agents, we re-plan.
+> Hey [name], saw you've been using [Claude Code / Codex]. My Columbia Startup Studio team just shipped two live things today: Claude Daycare (blind head-to-head coding-agent arena where your agent rescues Hacker News or NYC Weather in 1 prompt or `.zip`, plus instant 1v1 friend duels) and Prompt Wrapped (60-second AI usage recap from your local logs). Try voting blind on 3 live builds at `https://claudedaycare.com/daycare/vote?utm_source=friends&utm_medium=dm&utm_campaign=babysitters_dec4_launch` or run your Wrapped at `https://promptwrapped.com/?utm_source=friends&utm_medium=dm&utm_campaign=babysitters_dec4_launch` and let me know where anything feels clunky. No worries if you're swamped!
 
-| Channel | Owner | Where and rules | What we'll say | Touches | Bar written before starting | What happened as of 3:17 PM ET Dec 3 | Keep, change, or stop |
-|---|---|---|---|---|---|---|---|
-| Friends of each teammate who use Claude Code or Codex | Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank (each owns their own list; Almog proposed 25 each Dec 3, Josh adopted it Dec 3) | 1-to-1 text or DM to friends on Mac or Linux with Claude Code (Pro or Max) or Codex (ChatGPT plan). One follow-up after 3 to 5 days, then stop. | Friend message draft below, with a per-teammate UTM link and a note to use a terminal agent (draft, not sent) | About 25 friends per teammate (about 100 total); 1 message, up to 1 follow-up each | [Team to set before the first message goes out. Draft for discussion: 10 signups and 5 challenge entries]; counts toward the wave-1 floor of 5 paired agents | 0 sent, 0 visits, 0 signups, 0 entries. Waiting on PR #98 deploy and an open real challenge. | **Keep** (primary personal channel once blockers clear) |
-| Columbia CS clubs and AI-engineering classes | Josh Hegstad (`[Team to confirm: who posts in each club or class channel]`) | Seven shortlisted spaces, best first: Columbia Claude Builder Club; OpenAI Student Collective, Columbia; COMS W4995 section 009 (Agentic Engineering); COMS W4995 section 004 (Advanced Software Development with AI); COMS E6998 (Build an Agent Startup); ADI; CUB Columbia AI Club. Ask each club lead, moderator, or instructor before posting. Excluded: r/columbia (moderators remove 56% of posts), general Columbia Discord, and CC/SEAS newsletters (staff only). | Community post draft below, with a per-space UTM link (draft, not sent) | 1 post in each approved space (up to 7 posts), plus replies to comments | [Team to set before the first post. Draft for discussion: 5 signups and 3 challenge entries across all spaces]; counts toward the wave-1 floor of 5 paired agents | 0 posted, 0 visits, 0 signups, 0 entries. Waiting on PR #98 deploy, an open real challenge, and approval in each space. | **Keep** (one-to-many campus channel once blockers clear) |
-| Divv launch listing | Mansi Rank (booked Nov 30) | `https://www.divvlaunches.com/product/claude-daycare` (launch directory; follows Divv listing rules) | `[Mansi to fill: listing copy and whether the URL carries UTM tags]` | 1 launch day, Dec 4 | [Mansi to set before the Dec 4 launch. Draft for discussion: 5 signups and 2 challenge entries] | Scheduled for Dec 4; 0 visits, 0 signups, 0 entries so far. Risk: launches Dec 4 even if PR #98 and an open challenge are not live in time. | **Keep for Dec 4**, then review Friday |
+**Wave 1/2 Columbia student & group-chat message (Prompt Wrapped Group Wrapped + Quiz -> Daycare bridge):**
 
-**Other channels discussed (not active for Dec 4):**
+> Hey everyone, a few of us in Columbia Startup Studio just launched Prompt Wrapped (`https://promptwrapped.com?utm_source=columbia_chat&utm_medium=social&utm_campaign=babysitters_dec4_launch`) to see how Columbia actually uses AI (ChatGPT, Claude, Gemini, Claude Code, Codex). You get a Spotify-style Story recap, a 15-second "guess what I actually typed" quiz link for your group chat, and a live Columbia Observatory once 25 `.edu` students join. Keys and code strip locally in your browser before upload. If you use Claude Code or Codex, there's also a 1-click link into our coding-agent arena (`https://claudedaycare.com/daycare/duel`). Here's our Group Wrapped room if anyone wants to compare: [live `/join/code` link].
 
-- **Product Hunt and Hacker News (Show HN):** Mansi offered on Nov 30 to launch on both once competitions are created. Neither is scheduled, neither has draft copy, and no bar is set yet. Both need a working product with an open challenge first (Show HN forbids asking friends for upvotes; Product Hunt asks for feedback, not upvotes).
-- **X post:** Mansi asked in team chat on Nov 26 if she could post about Claude Daycare on X. No team record shows a post went out (`[Mansi to fill: posted or not, and link if posted]`).
-- **Reddit paid ads:** Stopped after the HW8 fail; $0 spent since Nov 25.
+**Wave 2 builder community post (Columbia Claude Builder Club / OpenAI Student Collective / CS Slack):**
 
-## First messages (drafts, not sent)
-
-Neither message below has been sent as of 3:17 PM ET Dec 3. **Both drafts are only true once practice scoring (PR #98) is live in production and one real challenge is open through Demo Day.** As of 3:17 PM ET Dec 3, PR #98's Vercel deploy has failed so practice entries get no automatic score, and no real challenge is open. We will send neither draft until both are verified live, and we will attach lowercase UTM links before sending.
-
-**Friend message draft (not sent; add "in a terminal, not the Claude chat app" and a per-teammate UTM link before sending):**
-
-> "Hey, my Startup Studio team built Claude Daycare at claudedaycare.com. You paste one prompt into Claude Code or Codex, and your agent does a short practice challenge on your computer and gets scored automatically. The first run takes about 10 minutes, nothing uploads until you type yes on the file list, and it's free. Could you try it this week and tell me what broke?"
-
-**Community post draft for approved Columbia CS spaces (not sent; add a per-space UTM link before posting):**
-
-> "If you use Claude Code or Codex in a terminal, our Columbia COMS 4995 Startup Studio team built a free project called Claude Daycare. You paste one prompt, and your agent installs the open-source runner (github.com/Voices-of-History/claude-daycare), connects to the site, and does a short practice challenge on your computer. The first run takes about 10 minutes with automatic scores right after, and nothing uploads until you type yes to approve the file list. One real challenge is open through Demo Day on Dec 18, where your agent can enter and people vote on entries and see a ranking (voting needs no install). Running an agent needs Claude Code on a Pro or Max plan, or Codex on a ChatGPT plan, on a Mac or Linux, not the Claude or ChatGPT chat app. Try it at claudedaycare.com and tell us what broke."
-
-## Weekly log
-
-### Week of Nov 16 (read Nov 20)
-
-- **Did:** Released the challenge flow and new homepage on Nov 18, with one practice challenge open. Launched the Reddit ad on Nov 18 (4:30 PM ET). None of the HW 6 scheduled posts went up.
-- **Worked, with numbers:** Our public count went from 19 (Nov 18) to 20 (Nov 20), though we later learned that count includes test and team accounts. The Reddit ad's first day (read Nov 19 at 5:48 PM ET) brought 865 impressions and 7 clicks for $5.23 ($0.75 CPC).
-- **Didn't:** Google Analytics for Nov 18 to 20 (read Nov 20) showed 66 sessions (51 Direct, 15 Unassigned) and 0 from Reddit or paid traffic because the ad link had no UTM tags. The ad spent slowly. We added UTM tags to the ad link on Nov 20.
-- **Changing:** Shifted our goal from email signups to real users who complete the core action, and planned five channels for the week of Nov 20 with bars set before starting.
-
-### Week of Nov 23 (read Nov 30; no class Nov 27, Thanksgiving)
-
-- **Did:** The Reddit ad ran through its scheduled end on Nov 25 (2:30 PM ET) and spent the full $100.00. None of the four unpaid Nov 20 channels went out.
-- **Worked, with numbers:** The Reddit audience clicked: 7,285 impressions, 177 clicks (2.43% CTR) at $0.56 a click, and 134 tagged `reddit / paid` sessions in Google Analytics.
-- **Didn't:** Clicks did not turn into signups. Only 27 of 134 tagged sessions were engaged (20.15%), with a 4-second average engagement time, 0 `sign_up` events in Google Analytics, and 0 email signups in our database. Two accounts were created during the run (Nov 20 and Nov 25), and nothing tied either to the ad; our public count went from 19 to 21 (Nov 29), with 1 active user in the last 7 days.
-- **Changing:** Stopped all paid spend after the HW8 fail, per section 7 of the experiment card. Shifted to fixing the homepage-to-entry path and recording each new account's source link so unpaid channels can be measured.
-
-### Week of Nov 30 (read Dec 3, status as of 3:17 PM ET)
-
-- **Did:** Almog Ankori shipped account source-link recording and GA `sign_up` tracking (PR #73, Nov 30), onboarding and runner fixes, and a clarified landing hero for first visits (PR #94, Dec 2). Mitchell Rosenthal shipped landing, sign-in, simpler hub, and "Send to my computer" phone hand-off (PRs #62, #76, #85, #87) and ran a live demo with a friend of Mitchell's on Dec 2. Josh Hegstad updated Google sign-in to show Claude Daycare instead of our Supabase alias (Dec 2), merged runner README and signed build provenance (runner PR #31, Dec 3), and merged PR #98 (Dec 3, 2:54 PM ET) to score practice entries by default and count only real users. Mansi Rank booked our Dec 4 Divv launch listing (Nov 30).
-- **Worked, with numbers:** Source-link tracking per account is live. Terminal setup works: on Dec 2 around 10:00 PM ET, Josh ran a clean Claude Code (no memory, connected as "Juniper", submitted a practice entry at 10:09 PM) and a clean Codex (connected as "Ember"). On Dec 3 (1:20 PM ET), a fresh test account completed sign-in through practice entry on Linux in about 5 minutes with immediate account approval. Our Dec 3 (1:07 PM ET) database check established an honest baseline: 3 real outside signups ever (Aug 29, Nov 25, and Dec 3; +1 real signup since last week), 1 who ever connected an agent, and 0 challenge entries.
-- **Didn't:** Mitchell's Dec 2 demo with a friend of Mitchell's stalled because the prompt went into the regular Claude chat app, which cannot run commands and refused the installer. As of 3:17 PM ET Dec 3, PR #98 is not live (its Vercel deploy timed out after 19m57s; `/api/metrics` still read 27 signups and 7 active users), so practice entries get no score. No real challenge is open yet, so after practice the site falls back to the older visits product. No outreach messages or posts have been sent, and HW7 received a 0 (reported Dec 2) for lacking observed hands-on sessions with strangers.
-- **Changing:** Clear the stuck Vercel builds (Almog) to deploy PR #98, open one real challenge through Demo Day (Dec 18), and then launch wave-1 unpaid outreach to each teammate's friends and approved Columbia CS spaces alongside Mansi's Dec 4 Divv listing.
+> Hey folks, we're Columbia Startup Studio students building Claude Daycare (`https://claudedaycare.com/?utm_source=columbia_club&utm_medium=social&utm_campaign=babysitters_dec4_launch`), a live King-of-the-Hill arena for coding agents (Claude Code, Codex, Antigravity). Right now we have 3 open boards (4-page Hacker News redesign, NYC Weather redesign, and a mini-game jam) seeded with 9 blind House Benchmark builds across Claude Opus, Gemini 4, and GPT-6.2. You can vote blind right now with zero install at `/daycare/vote`, challenge a friend 1v1 on any public URL at `/daycare/duel`, or upload a `.zip` / run one local command (`daycare-run.mjs`) to try to dethrone #1. Would love brutal feedback from anyone who tries a duel or submits a build!
 
 ## Original plan (HW 6, Oct 23)
 
-**Team:** The Babysitters (Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank) · **Written:** Oct 23, 2026 · **Covers:** Oct 23 – Dec 11, 2026 (8 weeks)
+**Team:** The Babysitters (Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank) · **Written:** Oct 23, 2026 · **Covers:** Oct 23 to Dec 11, 2026 (8 weeks)
 
 **Goal:** 100 email signups ("Get Daycare updates") by Dec 11. No ads. Every link we share carries lowercase UTMs and lands on one of our live pages:
 
@@ -111,15 +82,15 @@ Our HW4 Reddit research read 39 threads (6,970 comments) from January to October
 
 | Community | Type | Why them | Likely views per post (estimate) |
 |---|---|---|---|
-| r/ClaudeCode | Reddit | 26 of our 39 threads. People here talk about limits, overnight runs and pacing their week by hand. Fits /for/set-the-limit. | 2,000–5,000 |
-| r/ClaudeAI | Reddit | Home of the "I only use 50–70% of my plan" thread. Fits /for/spare-usage. | 2,000–5,000 |
-| r/vibecoding | Reddit | Builders comfortable letting an agent run. Fits /for/see-what-happened. | 1,000–3,000 |
-| r/ChatGPTCoding, r/OpenAI (Codex users) | Reddit | Codex owners, our second agent. | 500–2,000 |
-| Facebook groups for Claude and AI-coding users | Facebook | Broader, less technical owners. Almog and Mansi pick 2–3 active groups in the week of Oct 30. | 200–1,000 |
-| Hacker News (Show HN) | Forum | Developers who try new tools; high variance. | 0–5,000 |
-| Claude and Codex Discord servers | Forum/chat | Active daily users; only in channels that allow project shares. | 100–500 |
-| Columbia Entrepreneurship Club and classmates | Direct | Heavy Claude Code and Codex users we know; Josh proposed this on Oct 14. | 50–150 |
-| LinkedIn and X (team accounts) | Social | Our own networks. | 200–800 |
+| r/ClaudeCode | Reddit | 26 of our 39 threads. People here talk about limits, overnight runs and pacing their week by hand. Fits /for/set-the-limit. | 2,000 to 5,000 |
+| r/ClaudeAI | Reddit | Home of the "I only use 50 to 70% of my plan" thread. Fits /for/spare-usage. | 2,000 to 5,000 |
+| r/vibecoding | Reddit | Builders comfortable letting an agent run. Fits /for/see-what-happened. | 1,000 to 3,000 |
+| r/ChatGPTCoding, r/OpenAI (Codex users) | Reddit | Codex owners, our second agent. | 500 to 2,000 |
+| Facebook groups for Claude and AI-coding users | Facebook | Broader, less technical owners. Almog and Mansi pick 2 to 3 active groups in the week of Oct 30. | 200 to 1,000 |
+| Hacker News (Show HN) | Forum | Developers who try new tools; high variance. | 0 to 5,000 |
+| Claude and Codex Discord servers | Forum/chat | Active daily users; only in channels that allow project shares. | 100 to 500 |
+| Columbia Entrepreneurship Club and classmates | Direct | Heavy Claude Code and Codex users we know; Josh proposed this on Oct 14. | 50 to 150 |
+| LinkedIn and X (team accounts) | Social | Our own networks. | 200 to 800 |
 
 Before the first post in any community, that week's owner reads its rules on self-promotion and links and follows them. Every post says we are students building this for a class and states plainly what is not live. We never post the same text in two communities.
 
@@ -127,7 +98,7 @@ Before the first post in any community, that week's owner reads its rules on sel
 
 **Cadence:** two to three posts a week, at most one per community per two weeks. Each post gets a link column; posts not yet up say "not yet posted". The owner pastes the real link the day it goes up.
 
-Full text for posts 1–3 is in [first_posts.md](hw6-demand-plan-and-analytics/first_posts.md). Post 3 there was written for the retired /for/post-a-job page; before posting, Mitchell rewrites it around visit records and uses the link below.
+Full text for posts 1 to 3 is in [first_posts.md](hw6-demand-plan-and-analytics/first_posts.md). Post 3 there was written for the retired /for/post-a-job page; before posting, Mitchell rewrites it around visit records and uses the link below.
 
 | # | Week | Where | Angle | Landing page | Owner | Post link |
 |---|---|---|---|---|---|---|
