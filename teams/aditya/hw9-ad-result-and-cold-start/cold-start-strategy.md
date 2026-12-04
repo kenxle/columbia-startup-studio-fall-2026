@@ -6,18 +6,25 @@
 
 ## 2. Hard side
 
-**Supply: Columbia and Barnard students who have a place to sublet.** We learned that asking them to post a listing on their own is daunting: it is a lot of work, and they don't know us. So we stopped asking strangers to post and started talking to specific people one at a time.
+**Supply: Columbia and Barnard students who have a place to sublet.** We learned that asking them to post a listing on their own is daunting: it is a lot of work, and they don't know us. So we stopped asking strangers to post and offer to do the work for them.
 
-Specific people we are messaging: [Michelle: the Columbia Facebook groups you are reaching out in, for example the names of 2 or 3 groups, and how many people from them you have messaged or plan to message.]
+Where these people are, specifically: **Columbia University Off-Campus Housing** on Facebook (98.6K members, 18 new posts on Dec 3 and 594 in the last month). Most posts are students offering their own room. For example, on Dec 3 a student posted a furnished room in West Harlem, mid-January to August, in a 5-person apartment, and asked people to message her on Instagram. That is exactly the person we want listing on Gable: she already wrote the listing, she just posted it somewhere that is gone from the feed within a day.
 
 ## 3. Two strategies
 
-- **Primary: Wizard of Oz, made personal.** Instead of asking people to post a listing, we message them one by one and do the hard part ourselves: we ask what they need or what they have, and we match people by hand. The product feels alive even with few listings, and the person talks to a human, not a form. Our no-results request (backlog #3) feeds this: it collects what people are looking for so we know who to match.
-- **Secondary: Constrained launch.** We don't try all of NYC. We start in a few Columbia Facebook groups, where students already look for and offer sublets, and get that small group working before we widen.
+- **Primary: Constrained launch.** We don't try all of NYC. We start in one place where Columbia students already offer sublets, the Columbia University Off-Campus Housing Facebook group, and get that small group working before we widen to other Columbia and Barnard groups.
+- **Secondary: Wizard of Oz (concierge listing).** We don't ask people to fill in a form. Anyone who comments on our post or messages us gets their listing set up on Gable by us, by hand, from what they already wrote. The product feels alive with few listings, and the person talks to a student, not a form. Our no-results request (backlog #3) feeds the same idea on the renter side.
 
 ## 4. This week
 
-- **Wizard of Oz (personal messages):** we message individual people in the Columbia Facebook groups, tell them we are students building Gable, and offer to help them find or post a place. **What happened:** [Michelle: number of messages sent, number of replies, number of people who made an account or posted a place. If it is zero, write 0 and what people said.]
-- **Constrained launch (Facebook groups):** we reach out in different Columbia groups. **What happened:** [Michelle: which groups, what you posted or said, how many people responded.]
+- **Constrained launch:** Sam joined Columbia University Off-Campus Housing and posted there on **Dec 3** (the group has no posting rules, and is run by the CampusCribz housing network, so the post may be removed). The post:
 
-**What we are changing:** the first plan was to get people to post their own listing. It did not work, so the next step is messaging people directly and personalizing it, instead of asking people to do the work themselves.
+  > Columbia/Barnard students: if you're subletting your room for spring or summer, I'm building Gable with a few other Columbia students, a free sublet site just for our community. I'll set up your listing for you, takes 5 min. Comment or message me!
+  > gable.fit/?utm_source=facebook&utm_medium=post&utm_campaign=fb_groups
+
+  **What happened:** posted Dec 3, results not in yet. We read it after 7 days (Dec 10): comments and messages on the post, and visits and accounts tagged `utm_campaign=fb_groups`.
+- **Wizard of Oz:** for everyone who replies, we set up their listing on Gable by hand within 24 hours and send them the link. **What happened:** no replies yet (the post went up Dec 3).
+
+**Bar (set before results):** within 7 days, PASS if at least 3 people reply and at least 1 listing goes live on Gable; FAIL if no one replies. If it fails, we post again with a photo and try other Columbia and Barnard groups that allow posts.
+
+**What we are changing:** the first plan was to get people to post their own listing. It did not work, so now we go where students already post their sublets and offer to do the listing for them.

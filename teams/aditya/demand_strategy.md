@@ -4,6 +4,12 @@ How we get our first signups. Every link we post has a lowercase UTM so we can s
 
 ## This week (update before class every Friday)
 
+### Week of Dec 3 (update)
+
+- **What we did:** moved outreach to the Columbia University Off-Campus Housing Facebook group (98.6K members). Sam posted there on Dec 3 offering to set up listings for students who are subletting (see "Outreach" below and `hw9-ad-result-and-cold-start/cold-start-strategy.md`).
+- **What worked (numbers):** too early; we read it on Dec 10.
+- **What we're changing:** no more paid ads until the sign-up path is fixed. Outreach now means posting where students already offer sublets and doing the listing work for them.
+
 ### Week of Nov 20 (update)
 
 - **What we did:** published our first paid ad on Reddit and ran it for 7 days. Added campaign tracking so every new account saves which link brought it. Turned off email confirmation so signups are not capped at 2 an hour. Michelle built chat (group and individual), clearer picture buttons and a more intuitive UI.
@@ -14,7 +20,7 @@ How we get our first signups. Every link we post has a lowercase UTM so we can s
 ### Week of Nov 13 to Nov 19
 
 - **What we did:** Michelle engaged on Reddit (liked some posts). We finished the automatic welcome email, so everyone who joins the waitlist now gets an email right away. We wrote the experiment card for our first paid ad (below).
-- **What worked (numbers):** nothing measurable yet. We have 0 signups from our posts. [Add the Google Analytics visits by `utm_source` if any.]
+- **What worked (numbers):** nothing measurable yet. We have 0 signups from our posts.
 - **What didn't:** we have no signups yet, including from the three Reddit posts from Oct 23. Also, the old landing pages (`/verified`, `/summer`, `/together`) now redirect to the homepage, so the links in the posts below land on the homepage, not the page each post was written for.
 - **What we're changing:** we're switching from data scraping to outreach, asking students directly to post their sublet on Gable and to join the waitlist. We're sending paid traffic to the homepage, which has one clear email signup.
 
@@ -29,15 +35,18 @@ How we get our first signups. Every link we post has a lowercase UTM so we can s
 - **Link:** `https://www.gable.fit/?utm_source=reddit&utm_medium=paid&utm_campaign=aditya_adtest_nov2026`
 - **Result:** FAIL. 68 clicks, 0 signups, $81.27 spent (Nov 22 to Nov 28 on the dashboard). See section 9 of the card. Ad is off.
 
-## Outreach: Facebook groups and personal messages (new)
+## Outreach: Columbia Facebook groups (new)
 
-- **Channel:** different Columbia Facebook groups, plus personal (one-to-one) messages to people.
-- **Who owns it:** [Michelle: who is sending the messages, for example Sam for Facebook and Michelle for direct messages.]
-- **What we say and where:** in Columbia Facebook groups, and by direct message to students looking for or offering a sublet: we are Columbia students building Gable, and we can help you find a place or post yours.
-- **How many touches:** [Michelle: how many messages and groups this week.]
-- **Bar for success (set before we start):** [Michelle: for example, 10 replies and 3 accounts from 30 messages.]
-- **How we track it:** a UTM on every link, for example `utm_source=facebook&utm_medium=dm&utm_campaign=list_your_room`.
-- **What happened:** [Michelle: numbers from Google Analytics or Supabase by UTM.] **Keep, change the message, or stop:** we are keeping this and making it more personal, because asking people to post a listing on their own was too daunting and the Reddit ad got 0 signups.
+- **Channel:** posts in Columbia Facebook housing groups. We start with one: Columbia University Off-Campus Housing (98.6K members, about 600 posts a month).
+- **Who owns it:** Sam Hearst.
+- **What we say and where:** we are Columbia students building Gable, a free sublet site for the Columbia community, and we will set up your listing for you. First post, Dec 3:
+
+  > Columbia/Barnard students: if you're subletting your room for spring or summer, I'm building Gable with a few other Columbia students, a free sublet site just for our community. I'll set up your listing for you, takes 5 min. Comment or message me!
+
+- **How many touches:** 1 post in 1 group (Dec 3). Next: other Columbia and Barnard groups that allow posts, and a repost with a photo if this one sinks.
+- **Bar for success (set before we start):** within 7 days, at least 3 replies and at least 1 listing live on Gable. 0 replies is a fail.
+- **How we track it:** `https://www.gable.fit/?utm_source=facebook&utm_medium=post&utm_campaign=fb_groups`, read in Google Analytics and in Supabase by campaign tag, plus comments and messages on the post.
+- **What happened:** posted Dec 3; we read the result on Dec 10. **Keep, change the message, or stop:** decide on Dec 10 against the bar above. We are doing the listing work for people because asking them to post on their own was too daunting and the Reddit ad got 0 signups.
 
 ## Traffic owners
 
