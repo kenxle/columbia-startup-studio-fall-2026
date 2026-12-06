@@ -7,7 +7,7 @@ How we get our first signups. Every link we post has a lowercase UTM so we can s
 ### Week of Dec 3 (update)
 
 - **What we did:** moved outreach to two Columbia housing groups on Facebook (98.6K and 41.5K members). Sam posted in both on Dec 3 offering to set up listings for students who are subletting (see "Outreach" below and `hw9-ad-result-and-cold-start/cold-start-strategy.md`).
-- **What worked (numbers):** too early; we read it on Dec 10.
+- **What worked (numbers):** Facebook posts: too early; we read them on Dec 10. Overall, Gable had **54 signed-up users** as of Dec 4, and they came from in-person outreach, not from the ad (0 signups). Asking people face to face is what works so far, so we keep doing it alongside the posts.
 - **What we're changing:** no more paid ads until the sign-up path is fixed. Outreach now means posting where students already offer sublets and doing the listing work for them.
 
 ### Week of Nov 20 (update)

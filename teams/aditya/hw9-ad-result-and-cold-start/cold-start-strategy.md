@@ -2,7 +2,7 @@
 
 ## 1. Cold start type
 
-**Marketplace.** Gable needs people who list a sublet and people who look for one. Searchers leave if the search shows nothing, and listers don't post if no one is looking. Every tester in our 3 usability sessions said there were not enough listings, and our Reddit ad got 68 clicks and 0 accounts. It is very hard to get customers in the first place, so this is where we are stuck.
+**Marketplace.** Gable needs people who list a sublet and people who look for one. Searchers leave if the search shows nothing, and listers don't post if no one is looking. Every tester in our 3 usability sessions said there were not enough listings, and our Reddit ad got 68 clicks and 0 accounts. It is very hard to get customers in the first place, so this is where we are stuck. In-person outreach has worked better: as of Dec 4 we have 54 signed-up users, from asking people face to face. So people will join when someone they meet asks them; what is missing is listings for them to find.
 
 ## 2. Hard side
 

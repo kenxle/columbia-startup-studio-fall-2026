@@ -18,7 +18,7 @@ Campaign tag: `utm_source=reddit`, `utm_medium=paid`, `utm_campaign=aditya_adtes
 | Signups | **0** |
 | Cost per signup | Not defined (0 signups) |
 
-Reddit totals are for Nov 22 to Nov 28.
+Reddit totals are for Nov 22 to Nov 28, so the ad ran 7 days (planned Nov 20 to Nov 27).
 
 **How we counted signups.** Two accounts carry our campaign tag. Both are our own test accounts, made on Nov 20, so we exclude them, as the card says. No one else with the tag made an account.
 
