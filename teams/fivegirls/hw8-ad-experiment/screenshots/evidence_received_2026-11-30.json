@@ -1,0 +1,163 @@
+{
+  "receivedDatePacific": "2026-11-30",
+  "captureTimestamp": null,
+  "source": "Original user-attached PNG screenshots; copied without image changes",
+  "campaignName": "App Promotion Campaign 2026-11-22 19:10:01 PST",
+  "campaignId": "2641341364389663105",
+  "adAccountSlug": "k2fk4ietr71n",
+  "campaignIdSource": "Visible URL path in both Edit Campaign screenshots",
+  "files": [
+    {
+      "file": "reddit_campaign_settings_received_2026-11-30.png",
+      "originalFilename": "codex-clipboard-54665b85-3014-4882-b590-6e3779651ea4.png",
+      "sha256": "0a0395a3190eda8582703abe64681fee1760d774065f8b923341e0eac1c82e9c",
+      "width": 2274,
+      "height": 1966,
+      "bytes": 484532,
+      "scope": "Edit Campaign: budget, dates, objective, destination and campaign ID"
+    },
+    {
+      "file": "reddit_campaign_targeting_received_2026-11-30.png",
+      "originalFilename": "codex-clipboard-548eba8f-78fa-424a-bfa4-a03f0f1ed7bb.png",
+      "sha256": "466a7398842ba5cd14343b7621384f9ea46a2769c036e9ed319423ff03c59808",
+      "width": 2274,
+      "height": 1966,
+      "bytes": 467226,
+      "scope": "Edit Campaign: device requirements, community inputs and asset counts"
+    },
+    {
+      "file": "reddit_audience_personas_received_2026-11-30.png",
+      "originalFilename": "codex-clipboard-463ce0c1-13d0-4945-bcd4-81ed83f28488.png",
+      "sha256": "7b26f818fa548ac8dabb88a43561dcc03aff71f4fab1a0c676f3922815405445",
+      "width": 2274,
+      "height": 1966,
+      "bytes": 748454,
+      "scope": "Insights Beta: inferred personas and segment CTR; no visible report date range"
+    },
+    {
+      "file": "reddit_audience_communities_nov16-22_received_2026-11-30.png",
+      "originalFilename": "codex-clipboard-b02e16f0-02fe-469b-bbb9-4dba1c33e1c8.png",
+      "sha256": "98f42d3eba348673ce664b27af1271ad034b389ec9539faaed5126ac7cf2905b",
+      "width": 2274,
+      "height": 1966,
+      "bytes": 470152,
+      "scope": "Audience: community-associated reach for November16\u201322,2026"
+    }
+  ],
+  "visibleSettings": {
+    "budgetUsd": 100,
+    "budgetType": "Lifetime Budget Goal",
+    "scheduledStart": "2026-11-22T20:00:00-08:00",
+    "scheduledEnd": "2026-11-28T20:30:00-08:00",
+    "optimizationGoal": "App install",
+    "conversionPixelId": "a2_k2fk4ietr71n",
+    "locations": [
+      "United States"
+    ],
+    "minimumTargetedIosVersion": "14",
+    "excludeExistingUsers": true,
+    "headlines": 3,
+    "mediaAssets": 1,
+    "thumbnails": 3,
+    "callsToAction": [
+      "Sign Up",
+      "Install"
+    ]
+  },
+  "personas": {
+    "reportDateRange": null,
+    "sourceLabel": "Top Audience Personas BETA, View: Highest Reach",
+    "resultsMetricDefinition": null,
+    "rows": [
+      {
+        "label": "Gig Workers & Budget-Conscious Consumers",
+        "audienceSharePercent": 47,
+        "ctrPercent": 0.551,
+        "displayedCprUsd": 0,
+        "displayedTotalResults": 0
+      },
+      {
+        "label": "Urban Explorers & Local Locals",
+        "audienceSharePercent": 36,
+        "ctrPercent": 1.135,
+        "displayedCprUsd": 0,
+        "displayedTotalResults": 0
+      },
+      {
+        "label": "Homeowners & Nesting Enthusiasts",
+        "audienceSharePercent": 18,
+        "ctrPercent": 0.351,
+        "displayedCprUsd": 0,
+        "displayedTotalResults": 0
+      }
+    ]
+  },
+  "communityAudience": {
+    "reportStartDate": "2026-11-16",
+    "reportEndDate": "2026-11-22",
+    "reportTimeZone": null,
+    "metric": "Reach",
+    "sourceLabel": "Communities most associated with the audience served in this campaign",
+    "completeReport": false,
+    "rows": [
+      {
+        "community": "r/Brooklyn",
+        "reach": 18,
+        "audienceSharePercent": 8.96
+      },
+      {
+        "community": "r/NYCapartments",
+        "reach": 15,
+        "audienceSharePercent": 7.46
+      },
+      {
+        "community": "r/movingtoNYC",
+        "reach": 12,
+        "audienceSharePercent": 5.97
+      },
+      {
+        "community": "r/nyc",
+        "reach": 11,
+        "audienceSharePercent": 5.47
+      },
+      {
+        "community": "r/RunNYC",
+        "reach": 9,
+        "audienceSharePercent": 4.48
+      },
+      {
+        "community": "r/williamsburg",
+        "reach": 7,
+        "audienceSharePercent": 3.48
+      },
+      {
+        "community": "r/astoria",
+        "reach": 4,
+        "audienceSharePercent": 1.99
+      },
+      {
+        "community": "r/Bushwick",
+        "reach": 4,
+        "audienceSharePercent": 1.99
+      },
+      {
+        "community": "r/parkslope",
+        "reach": 4,
+        "audienceSharePercent": 1.99
+      },
+      {
+        "community": "r/bronx",
+        "reach": 3,
+        "audienceSharePercent": 1.49
+      }
+    ]
+  },
+  "limits": [
+    "Edit Campaign views do not establish active status or saved changes.",
+    "No screenshot shows overall impressions, clicks, spend, installs or signup totals.",
+    "Community report ends on launch day and does not cover the full November22\u201328 campaign.",
+    "Inferred personas and associated communities do not establish individual occupations, residence or exact ad placements.",
+    "Displayed zero segment results and zero CPR are not evidence of zero actual signups, zero actual installs or free acquisition.",
+    "The screenshots do not establish prelaunch tracking, a prelaunch hypothesis/bar or a prelaunch commit."
+  ]
+}
