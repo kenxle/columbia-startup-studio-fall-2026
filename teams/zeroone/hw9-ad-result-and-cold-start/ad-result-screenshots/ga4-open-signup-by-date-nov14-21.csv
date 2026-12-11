@@ -1,0 +1,18 @@
+# ----------------------------------------
+# Traffic acquisition: Session campaign
+# Account: CallIt
+# Property: callit
+# ----------------------------------------
+# 
+# All Users
+# Start date: 20261114
+# End date: 20261121
+Session campaign,Date,Sessions,Engaged sessions,Engagement rate,Average engagement time per session,Events per session,Event count,Key events,Session key event rate,Total revenue
+paid_redesign_nov2026,20261114,42,9,0.21428571428571427,2.4523809523809526,4.071428571428571,2,1,0.023809523809523808,0
+paid_redesign_nov2026,20261115,36,5,0.1388888888888889,0,3.638888888888889,0,0,0,0
+paid_redesign_nov2026,20261117,32,2,0.0625,0,3.53125,0,0,0,0
+paid_redesign_nov2026,20261118,27,4,0.14814814814814814,0,3.4444444444444446,0,0,0,0
+paid_redesign_nov2026,20261119,21,2,0.09523809523809523,0,3.5238095238095237,0,0,0,0
+paid_redesign_nov2026,20261116,19,4,0.21052631578947367,0,3.6842105263157894,0,0,0,0
+paid_redesign_nov2026,20261120,19,1,0.05263157894736842,0,3.4210526315789473,0,0,0,0
+paid_redesign_nov2026,20261121,5,1,0.2,0,4.4,0,0,0,0
