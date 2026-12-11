@@ -1,4 +1,46 @@
-# Demand strategy: Claude Daycare (HW6)
+# Demand strategy: Claude Daycare
+
+**Team:** The Babysitters (Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank) · **Living document:** updated before class every Friday · **Moved here** from `hw6-demand-plan-and-analytics/` for Homework 8. The original HW 6 plan (Oct 23) is kept below, unchanged except for one fixed link.
+
+## Where we stand
+
+- **Goal, changed Nov 20:** 100 real users by Dec 11, where a real user signed up *and* completed the core action once (entered a challenge or completed a visit). Was: 100 email signups. The course leaderboard counts accounts, and the professor's Nov 25 note asks for 100 users by Dec 18.
+- **Public count** (https://claudedaycare.com/api/metrics): 19 signups on Nov 18, 20 on Nov 20, 21 on Nov 29, with 1 active user in the last 7 days on Nov 29.
+- **What we lead with now:** the live challenge and the skill the winning entry becomes, not spare usage.
+- **Ads:** HW 6 said no ads. We ran one Reddit ad for the course's ad test (below).
+
+## The Reddit ad
+
+| | |
+|---|---|
+| Owner | Mitchell Rosenthal |
+| Card | [hw8-ad-experiment/experiment_card.md](hw8-ad-experiment/experiment_card.md) |
+| Ran | Nov 18, 4:30 PM – Nov 25, 2:30 PM ET, $100 lifetime budget, all spent (no card committed before launch) |
+| Audience | r/AI_Agents, r/Agent_AI, r/AgentsOfAI, r/ClaudeAI, r/LocalLLaMA, r/vibecoding; US only |
+| Landing page | Homepage |
+| UTM | Added Nov 20: `utm_source=reddit&utm_medium=paid&utm_campaign=hw9_ad_test`. Earlier visits arrived untagged |
+| First day (Nov 19) | 865 impressions, 7 clicks, CTR 0.81%, CPC $0.75, $5.23 spent |
+| Final (Nov 17–27) | 7,285 impressions, 177 clicks, CTR 2.43%, CPC $0.56, $100.00 spent. Google Analytics: 134 reddit / paid sessions, 27 engaged, **0 `sign_up` events**; our database also shows 0 email signups and 2 new accounts during the test, neither traceable to the ad. The call against the card's bar comes in Homework 9 |
+
+## Weekly log
+
+### Week of Nov 16 (read Nov 20)
+
+- **Did:** released the challenge flow and the new homepage on Nov 18; launched the Reddit ad on Nov 18. None of the HW 6 posts went up.
+- **Worked, with numbers:** signups went from 19 (Nov 18) to 20 (Nov 20). The ad's first day brought 7 clicks for $5.23.
+- **Didn't:** Google Analytics for Nov 18–20, as read on Nov 20, showed 66 sessions (51 Direct, 15 Unassigned) and none from Reddit or a paid source, because the ad link had no UTM tags. The ad spent slowly.
+- **Changing:** goal moved to real users; next week's channels were planned with a bar set first (Homework 9).
+
+Channels for the week of Nov 20, each with an owner and a bar set first, are in Homework 9 (Part 4), with their results.
+
+### Week of Nov 23 (read Nov 30; no class Nov 27, Thanksgiving)
+
+- **Did:** the Reddit ad ran to its scheduled end on Nov 25 and spent the full $100.
+- **Worked, with numbers:** the audience clicks. 177 clicks from 7,285 impressions (2.43%) at $0.56 a click, and 134 tagged sessions in Google Analytics.
+- **Didn't:** those clicks didn't turn into signups. Only 27 of 134 sessions were engaged, with an average engagement time of 4 seconds. Nobody used the email form: 0 `sign_up` events in Google Analytics, and 0 new email signups in our database. Two new accounts were created during the test (Nov 20 and Nov 25), and nothing ties either to the ad; our public count went 19 → 21.
+- **Changing:** no more paid spend until the homepage turns visitors into signups. Clicks without signups mean the page is off, which is what our card's section 7 says to act on. Next we use unpaid channels with tagged links (Homework 9), and new accounts will record the tagged link that brought them, so each channel's signups can be counted.
+
+## Original plan (HW 6, Oct 23)
 
 **Team:** The Babysitters (Mitchell Rosenthal, Almog Ankori, Josh Hegstad, Mansi Rank) · **Written:** Oct 23, 2026 · **Covers:** Oct 23 – Dec 11, 2026 (8 weeks)
 
@@ -10,7 +52,7 @@
 - Usage controls: https://claudedaycare.com/for/set-the-limit
 - Thank-you (signup confirmed): https://claudedaycare.com/thanks
 
-## 1. Responsible for traffic, by week
+### 1. Responsible for traffic, by week
 
 The people named for a week post that week's social posts, reply to every comment within a day, and send the Friday numbers to the team.
 
@@ -25,7 +67,7 @@ The people named for a week post that week's social posts, reply to every commen
 | Dec 4 | Mitchell Rosenthal, Mansi Rank | Discord and forum posts; blog post 4 |
 | Dec 11 | Josh Hegstad | Final round, results write-up |
 
-## 2. Top communities
+### 2. Top communities
 
 Our HW4 Reddit research read 39 threads (6,970 comments) from January to October 2026. That research picks the subreddits. "Likely views per post" is our own estimate for a text post from a new account, not a measured number; we replace it with real views once posts are up.
 
@@ -43,11 +85,11 @@ Our HW4 Reddit research read 39 threads (6,970 comments) from January to October
 
 Before the first post in any community, that week's owner reads its rules on self-promotion and links and follows them. Every post says we are students building this for a class and states plainly what is not live. We never post the same text in two communities.
 
-## 3. Social posting schedule
+### 3. Social posting schedule
 
 **Cadence:** two to three posts a week, at most one per community per two weeks. Each post gets a link column; posts not yet up say "not yet posted". The owner pastes the real link the day it goes up.
 
-Full text for posts 1–3 is in [first_posts.md](first_posts.md). Post 3 there was written for the retired /for/post-a-job page; before posting, Mitchell rewrites it around visit records and uses the link below.
+Full text for posts 1–3 is in [first_posts.md](hw6-demand-plan-and-analytics/first_posts.md). Post 3 there was written for the retired /for/post-a-job page; before posting, Mitchell rewrites it around visit records and uses the link below.
 
 | # | Week | Where | Angle | Landing page | Owner | Post link |
 |---|---|---|---|---|---|---|
@@ -64,7 +106,7 @@ Full text for posts 1–3 is in [first_posts.md](first_posts.md). Post 3 there w
 | 11 | Dec 4 | Facebook group (second) | Blog post 4 share | /for/spare-usage | Mansi Rank | not yet posted |
 | 12 | Dec 11 | r/ClaudeAI | Results: what 8 weeks of testing taught us | / | Josh Hegstad | not yet posted |
 
-## 4. Blog posting schedule
+### 4. Blog posting schedule
 
 **Plan:** five posts for the rest of the semester, one every week or two, on the team's Medium or Substack (Almog picks the venue in the week of Oct 30). Each post ends with one UTM link to the most relevant page.
 
@@ -76,7 +118,7 @@ Full text for posts 1–3 is in [first_posts.md](first_posts.md). Post 3 there w
 | Dec 4 | Opinion | Don't trust your agent's summary: read the record | /for/see-what-happened | Mitchell Rosenthal |
 | Dec 11 | Case study | One agent's visit, turn by turn (with sample data labeled) | /for/see-what-happened | Josh Hegstad |
 
-## 5. Email strategy
+### 5. Email strategy
 
 Signups are the email interest list collected by "Get Daycare updates". We email only people who signed up, and every email has an unsubscribe link.
 
@@ -89,7 +131,7 @@ Signups are the email interest list collected by "Get Daycare updates". We email
   - When visits open: invite in signup order, earliest first. After a person's first visit, send their day report link and a short "what did you think" email; if they have not started a visit within 14 days, send one reminder, then stop.
   - No reply or open after three emails: move to newsletter only.
 
-## 6. Back-of-napkin math for 100 signups
+### 6. Back-of-napkin math for 100 signups
 
 At a 1% signup rate, 100 signups needs about 10,000 visitors over 8 weeks, or about 1,250 a week. Rates below are assumptions (1% or less), not measured results.
 
@@ -106,7 +148,7 @@ At a 1% signup rate, 100 signups needs about 10,000 visitors over 8 weeks, or ab
 
 Reddit carries about half the plan. If the first three posts bring fewer than 300 visitors in their first week, we add a second Reddit round earlier and lean harder on the blog and Hacker News.
 
-## 7. Analytics
+### 7. Analytics
 
 - **Tag:** Google Analytics property **G-FHERCC17DW** loads on every page: /, /for/spare-usage, /for/see-what-happened, /for/set-the-limit and /thanks.
 - **Key event:** `sign_up` fires on /thanks and is marked as a key event in GA. Signups per page are read from the landing page that led to /thanks.
