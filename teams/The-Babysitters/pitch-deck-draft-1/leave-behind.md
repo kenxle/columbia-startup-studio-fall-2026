@@ -109,14 +109,14 @@ Organic waves included DivvLaunches (Dec 5, divvlaunches.com/product/claude-dayc
 
 We target paid AI coding and pro-chat subscribers. Recap Starter is free for 250 chats (first 100 hosted builds get 1,500 chats free). Live one-time passes on /upgrade are $10 Full Archive (2,000 chats), $20 Deep Archive (6,000 chats), and $30 Group 4-Pack.
 
-An earlier $5/$12 Stripe payment verified live checkout. Daycare proposes $5 for 5 credits ($3.555 contribution, 71.1% margin). Variable COGS are $0.06-$0.14 per Recap and $0.02-$0.20 per Daycare run. Fixed hosting ($32/mo) breaks even at 10 whole $5 packs/mo (or 4 $10 Recap passes/mo).
+An earlier $5/$12 Stripe payment verified live checkout. Daycare proposes $5 for 5 credits ($3.555 contribution, 71.1% margin). Variable COGS are about $1+ per Recap report (we run the best models on purpose) and $0.02-$0.20 per Daycare run. Fixed hosting ($32/mo) breaks even at 10 whole $5 packs/mo (or 4 $10 Recap passes/mo).
 
-### HW11 modeled LTV : CAC
+### Acquisition so far
 
-| Channel | CAC | LTV : CAC |
+| Channel | Spent | Signups |
 | --- | --- | --- |
-| Paid Reddit | $368-$2,500 | 0.01x-0.06x |
-| Organic Recap | $2.67-$6.67 | 3.24x-8.09x |
+| Paid Reddit ads | $100 | 0 |
+| Organic (LinkedIn, Ed, campus) | $0 | 32 |
 
 - <https://mychatrecap.com/upgrade>
 

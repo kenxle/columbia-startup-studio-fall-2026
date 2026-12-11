@@ -27,13 +27,13 @@ We bundle Daycare credits in $5 packs because Stripe's fixed $0.30 fee takes 8.9
 
 ### Three lenses
 
-- **Cost.** We budget **$0.02 to $0.20 per Daycare submission** in the model (individual 2-leg automated AI judge runs can reach $0.22, shown in sensitivity below). Chat Recap full builds measured **$0.06 to $0.14 per build** across Dec 4 runs. Fixed hosting floor is **$32/mo combined** ($21/mo Daycare + $11/mo Chat Recap; **$57/mo** once Daycare upgrades to Supabase Pro at +$25/mo).
+- **Cost.** We budget **$0.02 to $0.20 per Daycare submission** in the model (individual 2-leg automated AI judge runs can reach $0.22, shown in sensitivity below). Chat Recap full builds measured $0.06 to $0.14 per build on Dec 4, but the pipeline now runs the best models on every report by choice, so we budget **about $1+ per report**. Fixed hosting floor is **$32/mo combined** ($21/mo Daycare + $11/mo Chat Recap; **$57/mo** once Daycare upgrades to Supabase Pro at +$25/mo).
 - **Value.** A verified head-to-head comparison saves a builder an estimated 30 to 60 minutes of manual prompt/UI testing. At a $20/hr student benchmark, that is $10 to $20 of time saved per task. Paid willingness-to-pay interviews are still needed to validate whether builders buy credits at $5 or archive passes at $10 to $20.
 - **Competitors:** Free open directories (`skills.sh`, `github.com/anthropics/skills`) cost `$0` for static files with zero live benchmark verification; `PromptBase` charges `$1.99 to $9.99` per prompt (median `$3.99 to $5.99`, or `$19/mo` Select); `stats.fm Plus` charges `~$13.99` one-time for deep personal analytics.
 
 ### Your price
 
-On Daycare, we propose **$5 for a 5-credit Pro Pack** ($1/credit), paired with Chat Recap's live **$10 Full Archive / $20 Deep Archive / $30 Group 4-Pack** one-time passes. At the class Stripe rate (`2.9% + $0.30`), a $5 Daycare pack incurs `$0.445` in fees. With automated judging modeled at `$0.20/credit` (`$1.00/pack`), each pack contributes **$3.555 (71.1% gross margin)** before fixed hosting (`$3.455` / `69.1%` at `$0.22/credit`; `$4.455` / `89.1%` for lightweight checks at `$0.02/credit`). On Chat Recap's live `$10 Full Archive Pass`, Stripe fees (`$0.59`) plus `$0.14` upper-end build COGS leave **$9.27 contribution (92.7% gross margin)**.
+On Daycare, we propose **$5 for a 5-credit Pro Pack** ($1/credit), paired with Chat Recap's live **$10 Full Archive / $20 Deep Archive / $30 Group 4-Pack** one-time passes. At the class Stripe rate (`2.9% + $0.30`), a $5 Daycare pack incurs `$0.445` in fees. With automated judging modeled at `$0.20/credit` (`$1.00/pack`), each pack contributes **$3.555 (71.1% gross margin)** before fixed hosting (`$3.455` / `69.1%` at `$0.22/credit`; `$4.455` / `89.1%` for lightweight checks at `$0.02/credit`). On Chat Recap's live `$10 Full Archive Pass`, Stripe fees (`$0.59`) plus about `$1.00` build COGS leave **$8.41 contribution (84.1% gross margin)**.
 
 ---
 
@@ -46,7 +46,7 @@ On Daycare, we propose **$5 for a 5-credit Pro Pack** ($1/credit), paired with C
 | Challenger agent build compute | **$0.00 / submission** | Owners run their own Claude Code, Codex, or Antigravity plan locally or upload `.zip`. |
 | Daycare automated check pipeline | **$0.01 to $0.04 / run** | Hard-capped at `$0.15/run` with `$0` heuristic fallback. |
 | Daycare blind judging | **$0.00 (crowd)** / **$0.08 to $0.22 (2-leg AI judge)** | Human votes at `/daycare/vote` cost `$0`. Automated 2-leg swapped AB/BA headless browser judging (`1440px` + `390px`) costs `~$0.08 to $0.22` at API rates. |
-| Chat Recap full build | **$0.06 to $0.14 / build** | Measured Dec 4 across 6 real-scale runs (`$0.143` frontier average; `$0.0577` on 1,080-chat fast path). |
+| Chat Recap full build | **~$1+ / report** | Dec 4 measurement was `$0.06` to `$0.14` across 6 runs; the pipeline now uses the best models on every report by choice, budgeted at about `$1` per user. |
 | Stripe Payment Links fee | **2.9% + $0.30 / transaction** | `$0.329` (32.9%) on `$1` vs. `$0.445` (8.9%) on `$5` vs. `$0.59` (5.9%) on `$10`. |
 | Fixed infrastructure (current) | **$32/mo combined** | Daycare `$21/mo` (`$20` Vercel Pro + `$0` Supabase Free + `~$1` domain) + Chat Recap `$11/mo` (`$10` Supabase compute + `~$1` domain). |
 | Fixed infrastructure (scaled) | **$57/mo combined** | Adding `$25/mo` for Daycare Supabase Pro brings Daycare to `$46/mo`; Chat Recap stays at `$11/mo`. |
@@ -79,8 +79,8 @@ At 100 monthly active users, fixed hosting is `$32 / 100 = $0.32/MAU` today (`$0
 1. **Observed paid Reddit test (Nov 18 to 25):** Spent `$100` for `7,285` impressions, `177` clicks (`2.43%` CTR, `$0.56` CPC), `134` GA sessions, `4` seconds average engagement, and **0 traceable signups**. Observed paid CAC is undefined; spend stopped Nov 25.
    - Crediting 1 untraced Nov 25 outside signup at Class 11's 4% free-to-paid conversion benchmark: `$100 / 0.04 = $2,500` paying-customer CAC.
    - Using Class 9's 3.8% SaaS click-to-signup benchmark at `$0.56` CPC: `$0.56 / 0.038 = $14.74` signup CAC -> `$14.74 / 0.04 = $368.42` paying-customer CAC.
-2. **Organic Chat Recap to Daycare (modeled):** Direct campus, Ed Discussion, and LinkedIn outreach has `$0` cash ad spend (today's jump from 5 to 32 verified signups cost `$0` in ads). Assuming `$0.08` variable API cost per Chat Recap build:
-   - If 100 students run Chat Recap (`$8` API cost) and 30 actively use Daycare (`$0.27` per active prospect): at 10% purchase conversion (3 buyers), modeled paying-customer CAC = **`$2.67`**; at 4% conversion, modeled CAC = **`$6.67`**.
+2. **Organic Chat Recap to Daycare (modeled):** Direct campus, Ed Discussion, and LinkedIn outreach has `$0` cash ad spend (today's jump from 5 to 32 verified signups cost `$0` in ads). Assuming about `$1` variable API cost per Chat Recap report:
+   - If 100 students run Chat Recap (`$100` API cost) and 30 actively use Daycare (`$8.10`): at 10% purchase conversion (3 buyers), modeled paying-customer CAC = **`$36.03`**; at 4% conversion (1.2 buyers), modeled CAC = **`$90.08`**.
 
 ### LTV, gross margin, and break-even
 
@@ -89,7 +89,7 @@ For the proposed `$5` Daycare Pro Pack (5 credits) with conservative `$0.20/cred
 - **Conservative one-off buyer (2 packs lifetime):** `2 * $3.555 = $7.11` gross contribution (`$6.47` net after `$0.32/MAU` hosting for 2 months).
 - **Repeat-builder scenario (1 pack/month, 15% monthly churn, 6.67-month expected lifetime):**
   - Net monthly contribution after `$0.32/MAU` hosting = `$3.235/mo` -> **LTV = `$3.235 / 0.15 = $21.57`** (`$32.35` at 10% churn; `$12.94` at 25% churn).
-- **Fixed hosting break-even:** At `$32/mo` combined hosting, `$32 / $3.555 = 9.001` packs -> **10 whole `$5` Daycare packs/month** (or just **4 whole `$10` Chat Recap Full Archive Passes/month** at `$9.27` contribution each). At `$57/mo` scaled hosting: **17 whole `$5` packs/month** (or **7 `$10` Recap passes/month**).
+- **Fixed hosting break-even:** At `$32/mo` combined hosting, `$32 / $3.555 = 9.001` packs -> **10 whole `$5` Daycare packs/month** (or just **4 whole `$10` Chat Recap Full Archive Passes/month** at `$8.41` contribution each). At `$57/mo` scaled hosting: **17 whole `$5` packs/month** (or **7 `$10` Recap passes/month**).
 
 ### Payback and LTV:CAC comparison
 
@@ -98,8 +98,10 @@ For the proposed `$5` Daycare Pro Pack (5 credits) with conservative `$0.20/cred
 | Paid Reddit (observed, 0 signups) | Undefined | Undefined | Undefined | Spend stopped |
 | Paid Reddit (if Nov 25 signup = ad, 4% conv.) | $2,500.00 | 772.8 months | 0.01:1 | Unviable |
 | Paid Reddit (3.8% SaaS click-to-signup, 4% conv.) | $368.42 | 113.9 months | 0.06:1 | Unviable |
-| Organic Chat Recap to Daycare (modeled, 4% conv.) | $6.67 | 2.1 months | 3.24:1 | Above 3:1 target |
-| Organic Chat Recap to Daycare (modeled, 10% conv.) | $2.67 | 0.8 months | 8.09:1 | Above 3:1 target |
+| Organic Chat Recap to Daycare (modeled, 4% conv.) | $90.08 | 27.8 months | 0.24:1 | Below 3:1 target |
+| Organic Chat Recap to Daycare (modeled, 10% conv.) | $36.03 | 11.1 months | 0.60:1 | Below 3:1 target |
+
+At about `$1` per Recap report, a `$5` Daycare pack alone does not pay back the Recap builds it takes to find a buyer. Recap's own `$10` to `$30` passes (`$8.41` contribution on the `$10` pass) have to carry the economics, and we have not yet measured how many people buy them.
 
 ## Price test (next step)
 
