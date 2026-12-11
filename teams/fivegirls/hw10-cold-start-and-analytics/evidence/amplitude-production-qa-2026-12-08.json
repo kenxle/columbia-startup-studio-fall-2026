@@ -1,0 +1,87 @@
+{
+  "capturedAt": "2026-12-08T19:52:49.057Z",
+  "release": "20261208-amplitude-7c7d0dcc9c84-r2",
+  "reviewedWorkerSHA256": "7c7d0dcc9c84b111d992cd45929fe0b0404fb143dcb8e815d23801762c772a35",
+  "mode": "read_only_real_production_guest_check",
+  "viewport": "390x844",
+  "privacyHTTP": 200,
+  "finderHTTP": 200,
+  "privacyCheckboxVisible": true,
+  "privacyCheckboxDefault": "unchecked",
+  "spaFindToPrivacy": true,
+  "spaPrivacyToFinderViaBrowserBack": true,
+  "spaSameDocument": true,
+  "privacyControlAbsentOnFinder": true,
+  "guestHudsonCardOpened": true,
+  "accountSignInPerformed": false,
+  "contributionsOrBackendWrites": false,
+  "amplitudeRequests": 0,
+  "analyticsNetworkBlocked": true,
+  "blockedAnalyticsRequests": [
+    {
+      "phase": "privacy",
+      "host": "www.googletagmanager.com",
+      "path": "/gtag/js",
+      "method": "GET"
+    },
+    {
+      "phase": "guest_finder",
+      "host": "www.googletagmanager.com",
+      "path": "/gtag/js",
+      "method": "GET"
+    }
+  ],
+  "guestAnalyticsState": {
+    "amplitude": {
+      "optedIn": false,
+      "eligible": false,
+      "queued": 0,
+      "sending": false
+    },
+    "randomIdStored": false,
+    "choice": null
+  },
+  "hydrationErrors": [],
+  "countApi": {
+    "status": 200,
+    "contractKeys": [
+      "user_count",
+      "signup_users",
+      "completion_rate",
+      "ios_user_count",
+      "web_user_count",
+      "source",
+      "definition",
+      "reportingIdentity",
+      "dateRange",
+      "reportingTimeZone",
+      "asOf",
+      "approximate",
+      "dataDelayPossible",
+      "includesPartialToday"
+    ],
+    "response": {
+      "user_count": 94,
+      "signup_users": 119,
+      "completion_rate": 0.7899159663865546,
+      "ios_user_count": 87,
+      "web_user_count": 7,
+      "source": "google_analytics",
+      "definition": "closed_sign_up_then_restroom_open",
+      "reportingIdentity": "BLENDED",
+      "dateRange": {
+        "startDate": "2026-10-10",
+        "endDate": "2026-12-08"
+      },
+      "reportingTimeZone": "Etc/GMT+4",
+      "asOf": "2026-12-08T19:52:49.053Z",
+      "approximate": true,
+      "dataDelayPossible": true,
+      "includesPartialToday": true
+    }
+  },
+  "screenshots": [
+    "privacy-choice-mobile.png",
+    "guest-hudson-card-mobile.png"
+  ]
+}

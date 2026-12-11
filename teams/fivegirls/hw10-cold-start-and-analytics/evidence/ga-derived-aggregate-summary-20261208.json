@@ -1,0 +1,493 @@
+{
+  "schema": "hw10.derived-aggregate-summary.v1",
+  "rawEvidenceFile": "ga-aggregate-request-response-20261208.json",
+  "rawEvidenceSHA256": "de01383ddf80267d4467571b7b3ce4c1dc91423a43e92b7ed8b42c7b28481a05",
+  "retrievalCompletedAt": "2026-12-08T19:36:28.078450+00:00",
+  "property": "559243633",
+  "reportingIdentityBefore": "BLENDED",
+  "reportingIdentityAfter": "BLENDED",
+  "reportingTimeZone": "Etc/GMT+4",
+  "reportingTimeZoneMeaning": "Fixed UTC-04:00, one hour ahead of New York EST on December 8.",
+  "funnelDefinition": "Closed ordered sign_up -> restroom_open -> directions_open; intervening events allowed; no explicit within-step time limit; users enter at signup within the selected window.",
+  "funnels": [
+    {
+      "label": "funnel_ios_dec1_dec7_completed_week",
+      "capturedAt": "2026-12-08T19:36:26.699Z",
+      "httpStatus": 200,
+      "dateRanges": [
+        {
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-07"
+        }
+      ],
+      "dimensionFilter": {
+        "filter": {
+          "fieldName": "platform",
+          "stringFilter": {
+            "matchType": "EXACT",
+            "value": "iOS",
+            "caseSensitive": true
+          }
+        }
+      },
+      "includesPartialToday": false,
+      "steps": [
+        {
+          "name": "1. Created an account",
+          "users": 40,
+          "cumulativeRateFromFirstStep": 1.0,
+          "conversionToNextStep": 0.7,
+          "dropoffToNextStep": 12,
+          "dropoffRateToNextStep": 0.3
+        },
+        {
+          "name": "2. Opened a restroom card",
+          "users": 28,
+          "cumulativeRateFromFirstStep": 0.7,
+          "conversionToNextStep": 0.5357142857142857,
+          "dropoffToNextStep": 13,
+          "dropoffRateToNextStep": 0.4642857142857143
+        },
+        {
+          "name": "3. Opened directions",
+          "users": 15,
+          "cumulativeRateFromFirstStep": 0.375,
+          "conversionToNextStep": null,
+          "dropoffToNextStep": null,
+          "dropoffRateToNextStep": null
+        }
+      ],
+      "overallCompletion": 0.375,
+      "tableMetadata": {},
+      "visualizationMetadata": {},
+      "quotaPreservedInRawResponse": true
+    },
+    {
+      "label": "funnel_ios_oct10_dec8",
+      "capturedAt": "2026-12-08T19:36:26.296Z",
+      "httpStatus": 200,
+      "dateRanges": [
+        {
+          "startDate": "2026-10-10",
+          "endDate": "2026-12-08"
+        }
+      ],
+      "dimensionFilter": {
+        "filter": {
+          "fieldName": "platform",
+          "stringFilter": {
+            "matchType": "EXACT",
+            "value": "iOS",
+            "caseSensitive": true
+          }
+        }
+      },
+      "includesPartialToday": true,
+      "steps": [
+        {
+          "name": "1. Created an account",
+          "users": 111,
+          "cumulativeRateFromFirstStep": 1.0,
+          "conversionToNextStep": 0.7837837837837838,
+          "dropoffToNextStep": 24,
+          "dropoffRateToNextStep": 0.21621621621621623
+        },
+        {
+          "name": "2. Opened a restroom card",
+          "users": 87,
+          "cumulativeRateFromFirstStep": 0.7837837837837838,
+          "conversionToNextStep": 0.25287356321839083,
+          "dropoffToNextStep": 65,
+          "dropoffRateToNextStep": 0.7471264367816092
+        },
+        {
+          "name": "3. Opened directions",
+          "users": 22,
+          "cumulativeRateFromFirstStep": 0.1981981981981982,
+          "conversionToNextStep": null,
+          "dropoffToNextStep": null,
+          "dropoffRateToNextStep": null
+        }
+      ],
+      "overallCompletion": 0.1981981981981982,
+      "tableMetadata": {},
+      "visualizationMetadata": {},
+      "quotaPreservedInRawResponse": true
+    },
+    {
+      "label": "funnel_all_platforms_oct10_dec8",
+      "capturedAt": "2026-12-08T19:36:25.804Z",
+      "httpStatus": 200,
+      "dateRanges": [
+        {
+          "startDate": "2026-10-10",
+          "endDate": "2026-12-08"
+        }
+      ],
+      "dimensionFilter": null,
+      "includesPartialToday": true,
+      "steps": [
+        {
+          "name": "1. Created an account",
+          "users": 119,
+          "cumulativeRateFromFirstStep": 1.0,
+          "conversionToNextStep": 0.7899159663865546,
+          "dropoffToNextStep": 25,
+          "dropoffRateToNextStep": 0.21008403361344538
+        },
+        {
+          "name": "2. Opened a restroom card",
+          "users": 94,
+          "cumulativeRateFromFirstStep": 0.7899159663865546,
+          "conversionToNextStep": 0.23404255319148937,
+          "dropoffToNextStep": 72,
+          "dropoffRateToNextStep": 0.7659574468085106
+        },
+        {
+          "name": "3. Opened directions",
+          "users": 22,
+          "cumulativeRateFromFirstStep": 0.18487394957983194,
+          "conversionToNextStep": null,
+          "dropoffToNextStep": null,
+          "dropoffRateToNextStep": null
+        }
+      ],
+      "overallCompletion": 0.18487394957983194,
+      "tableMetadata": {},
+      "visualizationMetadata": {},
+      "quotaPreservedInRawResponse": true
+    }
+  ],
+  "eventTotals": [
+    {
+      "eventName": "user_engagement",
+      "platform": "iOS",
+      "eventCount": 1754,
+      "totalUsers": 142
+    },
+    {
+      "eventName": "screen_view",
+      "platform": "iOS",
+      "eventCount": 1352,
+      "totalUsers": 141
+    },
+    {
+      "eventName": "page_view",
+      "platform": "web",
+      "eventCount": 622,
+      "totalUsers": 451
+    },
+    {
+      "eventName": "session_start",
+      "platform": "web",
+      "eventCount": 528,
+      "totalUsers": 451
+    },
+    {
+      "eventName": "restroom_open",
+      "platform": "iOS",
+      "eventCount": 496,
+      "totalUsers": 106
+    },
+    {
+      "eventName": "first_visit",
+      "platform": "web",
+      "eventCount": 480,
+      "totalUsers": 451
+    },
+    {
+      "eventName": "session_start",
+      "platform": "iOS",
+      "eventCount": 206,
+      "totalUsers": 136
+    },
+    {
+      "eventName": "restroom_expand",
+      "platform": "iOS",
+      "eventCount": 188,
+      "totalUsers": 66
+    },
+    {
+      "eventName": "user_engagement",
+      "platform": "web",
+      "eventCount": 187,
+      "totalUsers": 116
+    },
+    {
+      "eventName": "map_cluster_open",
+      "platform": "iOS",
+      "eventCount": 179,
+      "totalUsers": 54
+    },
+    {
+      "eventName": "first_open",
+      "platform": "iOS",
+      "eventCount": 132,
+      "totalUsers": 131
+    },
+    {
+      "eventName": "sign_up",
+      "platform": "iOS",
+      "eventCount": 111,
+      "totalUsers": 111
+    },
+    {
+      "eventName": "detail_section_open",
+      "platform": "iOS",
+      "eventCount": 108,
+      "totalUsers": 30
+    },
+    {
+      "eventName": "restroom_collapse",
+      "platform": "iOS",
+      "eventCount": 99,
+      "totalUsers": 42
+    },
+    {
+      "eventName": "restroom_open",
+      "platform": "web",
+      "eventCount": 89,
+      "totalUsers": 8
+    },
+    {
+      "eventName": "locate_request",
+      "platform": "iOS",
+      "eventCount": 76,
+      "totalUsers": 42
+    },
+    {
+      "eventName": "locate_result",
+      "platform": "iOS",
+      "eventCount": 75,
+      "totalUsers": 41
+    },
+    {
+      "eventName": "browse_mode_change",
+      "platform": "iOS",
+      "eventCount": 44,
+      "totalUsers": 21
+    },
+    {
+      "eventName": "directions_open",
+      "platform": "iOS",
+      "eventCount": 37,
+      "totalUsers": 25
+    },
+    {
+      "eventName": "detail_section_close",
+      "platform": "iOS",
+      "eventCount": 34,
+      "totalUsers": 11
+    },
+    {
+      "eventName": "search_submit",
+      "platform": "iOS",
+      "eventCount": 34,
+      "totalUsers": 15
+    },
+    {
+      "eventName": "filter_toggle",
+      "platform": "iOS",
+      "eventCount": 32,
+      "totalUsers": 10
+    },
+    {
+      "eventName": "form_open",
+      "platform": "iOS",
+      "eventCount": 25,
+      "totalUsers": 11
+    },
+    {
+      "eventName": "rating_submit",
+      "platform": "iOS",
+      "eventCount": 24,
+      "totalUsers": 15
+    },
+    {
+      "eventName": "auth_start",
+      "platform": "iOS",
+      "eventCount": 20,
+      "totalUsers": 10
+    },
+    {
+      "eventName": "filters_apply",
+      "platform": "iOS",
+      "eventCount": 16,
+      "totalUsers": 11
+    },
+    {
+      "eventName": "sign_up",
+      "platform": "web",
+      "eventCount": 16,
+      "totalUsers": 8
+    },
+    {
+      "eventName": "form_cancel",
+      "platform": "iOS",
+      "eventCount": 12,
+      "totalUsers": 7
+    },
+    {
+      "eventName": "sign_out",
+      "platform": "iOS",
+      "eventCount": 12,
+      "totalUsers": 10
+    },
+    {
+      "eventName": "auth_error",
+      "platform": "iOS",
+      "eventCount": 11,
+      "totalUsers": 3
+    },
+    {
+      "eventName": "place_save",
+      "platform": "iOS",
+      "eventCount": 8,
+      "totalUsers": 6
+    },
+    {
+      "eventName": "venue_select",
+      "platform": "iOS",
+      "eventCount": 8,
+      "totalUsers": 5
+    },
+    {
+      "eventName": "code_feedback_used",
+      "platform": "iOS",
+      "eventCount": 6,
+      "totalUsers": 5
+    },
+    {
+      "eventName": "os_update",
+      "platform": "iOS",
+      "eventCount": 6,
+      "totalUsers": 5
+    },
+    {
+      "eventName": "restroom_request_submit",
+      "platform": "iOS",
+      "eventCount": 5,
+      "totalUsers": 4
+    },
+    {
+      "eventName": "filters_clear",
+      "platform": "iOS",
+      "eventCount": 4,
+      "totalUsers": 3
+    },
+    {
+      "eventName": "generate_lead",
+      "platform": "web",
+      "eventCount": 4,
+      "totalUsers": 4
+    },
+    {
+      "eventName": "login",
+      "platform": "iOS",
+      "eventCount": 4,
+      "totalUsers": 3
+    },
+    {
+      "eventName": "amenity_problem_submit",
+      "platform": "iOS",
+      "eventCount": 1,
+      "totalUsers": 1
+    },
+    {
+      "eventName": "auth_cancel",
+      "platform": "iOS",
+      "eventCount": 1,
+      "totalUsers": 1
+    },
+    {
+      "eventName": "rating_remove",
+      "platform": "iOS",
+      "eventCount": 1,
+      "totalUsers": 1
+    }
+  ],
+  "directionsDailyCounts": [
+    {
+      "propertyLocalDate": "20261106",
+      "platform": "iOS",
+      "eventCount": 1,
+      "dailyTotalUsers": 1
+    },
+    {
+      "propertyLocalDate": "20261111",
+      "platform": "iOS",
+      "eventCount": 3,
+      "dailyTotalUsers": 1
+    },
+    {
+      "propertyLocalDate": "20261112",
+      "platform": "iOS",
+      "eventCount": 4,
+      "dailyTotalUsers": 3
+    },
+    {
+      "propertyLocalDate": "20261113",
+      "platform": "iOS",
+      "eventCount": 1,
+      "dailyTotalUsers": 1
+    },
+    {
+      "propertyLocalDate": "20261118",
+      "platform": "iOS",
+      "eventCount": 2,
+      "dailyTotalUsers": 1
+    },
+    {
+      "propertyLocalDate": "20261120",
+      "platform": "iOS",
+      "eventCount": 1,
+      "dailyTotalUsers": 1
+    },
+    {
+      "propertyLocalDate": "20261128",
+      "platform": "iOS",
+      "eventCount": 1,
+      "dailyTotalUsers": 1
+    },
+    {
+      "propertyLocalDate": "20261129",
+      "platform": "iOS",
+      "eventCount": 3,
+      "dailyTotalUsers": 2
+    },
+    {
+      "propertyLocalDate": "20261201",
+      "platform": "iOS",
+      "eventCount": 1,
+      "dailyTotalUsers": 1
+    },
+    {
+      "propertyLocalDate": "20261202",
+      "platform": "iOS",
+      "eventCount": 17,
+      "dailyTotalUsers": 12
+    },
+    {
+      "propertyLocalDate": "20261204",
+      "platform": "iOS",
+      "eventCount": 1,
+      "dailyTotalUsers": 1
+    },
+    {
+      "propertyLocalDate": "20261207",
+      "platform": "iOS",
+      "eventCount": 2,
+      "dailyTotalUsers": 2
+    }
+  ],
+  "limitations": [
+    "Processed GA data with BLENDED reporting identity, not verified people or exact Firebase account inventory.",
+    "Team/test exclusions not established.",
+    "No sampling or thresholding indicator returned in the metadata; complete metadata retained without assuming perfect collection.",
+    "Daily unique users must not be summed as period-unique users.",
+    "directions_open means accepted Apple Maps handoff in native source, not arrival or physical restroom use.",
+    "Earlier inspected active web finder assets lack directions_open coverage; use explicit iOS-only primary funnel.",
+    "API report evidence does not replace native GA or Amplitude screenshots.",
+    "Completed-week funnel includes signup and ordered subsequent steps inside December 1-7, not all returning users."
+  ]
+}

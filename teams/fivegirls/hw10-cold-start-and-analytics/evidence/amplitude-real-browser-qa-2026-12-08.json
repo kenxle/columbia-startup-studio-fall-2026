@@ -1,0 +1,58 @@
+{
+  "testDate": "2026-12-08",
+  "startedAt": "2026-12-08T20:16:37.218396+00:00",
+  "actor": "User-authorized existing-account browser check",
+  "existingAccountVerified": true,
+  "accountEnabled": true,
+  "googleProviderLinked": true,
+  "accountIdentifiersRetained": false,
+  "amplitudeOriginalChoice": false,
+  "amplitudeTemporaryChoice": true,
+  "qaURL": "https://nyc.imfinethanku.me/find/?analytics_qa=1",
+  "signupRequested": false,
+  "eventReceiptVerified": true,
+  "originalChoiceRestored": true,
+  "cardActionAt": "2026-12-08T20:17:52.764155+00:00",
+  "cardLabel": "100% Playground",
+  "action": "Deliberate UI card opening",
+  "physicalVisitClaimed": false,
+  "directionsOpened": false,
+  "eventReceiptSource": "Native Amplitude onboarding Live Events Received and event properties",
+  "eventTimestamp": "2026-12-08T20:17:52.576Z",
+  "qaPropertyVerified": true,
+  "qaProperty": {
+    "is_qa": true,
+    "page_path": "/find/",
+    "integration_version": "web-amplitude-20261208.1"
+  },
+  "choiceRestoredAt": "2026-12-08T20:22:15.120167+00:00",
+  "chartURL": "https://app.amplitude.com/analytics/columbia-561336/chart/j5crthi2",
+  "chartTitle": "Restroom Ready - HW10 tracking check (QA)",
+  "chartType": "Native Amplitude Segmentation (Legacy), KPI view",
+  "chartSaved": true,
+  "chartAccess": "Private user space; no public sharing enabled",
+  "chartDateRange": {
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "reportingTimeZone": "UTC"
+  },
+  "chartMetric": "Overall Uniques",
+  "chartFilter": {
+    "event_type": "restroom_open",
+    "event_properties.is_qa": true
+  },
+  "observedUniqueQABrowsers": 1,
+  "observedIngestionEvents": 1,
+  "newSignupCreated": false,
+  "countedAsGrowth": false,
+  "screenshot": {
+    "file": "../screenshots/amplitude-event-segmentation-qa-2026-12-08.png",
+    "capturedAt": "2026-12-08T20:26:28.685353+00:00",
+    "sha256": "cc54e71221156689ee5da965f3237499d18fcae22b9da3d5ffd92e7dcb5875f7",
+    "dimensionsPx": [
+      2140,
+      1420
+    ],
+    "method": "Native macOS region capture of embedded browser chart; excludes account header and chat. No image editing."
+  }
+}
