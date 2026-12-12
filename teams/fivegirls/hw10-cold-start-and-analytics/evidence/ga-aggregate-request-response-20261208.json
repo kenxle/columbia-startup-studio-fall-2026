@@ -1,0 +1,2449 @@
+{
+  "schema": "hw10.aggregate-ga-evidence.v1",
+  "retrievalStartedAt": "2026-12-08T19:36:20.384749+00:00",
+  "retrievalCompletedAt": "2026-12-08T19:36:28.078450+00:00",
+  "property": "559243633",
+  "credentialHandling": "Existing server-side service account; analytics.readonly; credentials and access tokens never exported.",
+  "scope": "Read-only aggregate reports; no individual user identifiers, tracking events, configuration or remote files written.",
+  "recoveryNote": "Fresh retrieval directly into canonical /private/tmp package after earlier Desktop files became dataless. Every record preserves its actual new capture timestamp. Earlier Desktop metadata was not modified.",
+  "exitCode": 0,
+  "records": [
+    {
+      "label": "property",
+      "startedAt": "2026-12-08T19:36:22.311Z",
+      "capturedAt": "2026-12-08T19:36:22.513Z",
+      "request": {
+        "method": "GET",
+        "url": "https://analyticsadmin.googleapis.com/v1beta/properties/559243633"
+      },
+      "httpStatus": 200,
+      "response": {
+        "name": "properties/559243633",
+        "parent": "accounts/370637629",
+        "createTime": "2026-10-15T23:54:23.159Z",
+        "updateTime": "2026-10-15T23:54:23.159Z",
+        "displayName": "nye-restroom",
+        "timeZone": "Etc/GMT+4",
+        "currencyCode": "USD",
+        "serviceLevel": "GOOGLE_ANALYTICS_STANDARD",
+        "account": "accounts/370637629",
+        "propertyType": "PROPERTY_TYPE_ORDINARY"
+      }
+    },
+    {
+      "label": "reporting_identity_before",
+      "startedAt": "2026-12-08T19:36:22.514Z",
+      "capturedAt": "2026-12-08T19:36:22.742Z",
+      "request": {
+        "method": "GET",
+        "url": "https://analyticsadmin.googleapis.com/v1alpha/properties/559243633/reportingIdentitySettings"
+      },
+      "httpStatus": 200,
+      "response": {
+        "name": "properties/559243633/reportingIdentitySettings",
+        "reportingIdentity": "BLENDED"
+      }
+    },
+    {
+      "label": "events_by_platform_oct10_dec8",
+      "startedAt": "2026-12-08T19:36:22.742Z",
+      "capturedAt": "2026-12-08T19:36:23.201Z",
+      "request": {
+        "method": "POST",
+        "url": "https://analyticsdata.googleapis.com/v1beta/properties/559243633:runReport",
+        "body": {
+          "dateRanges": [
+            {
+              "startDate": "2026-10-10",
+              "endDate": "2026-12-08"
+            }
+          ],
+          "dimensions": [
+            {
+              "name": "eventName"
+            },
+            {
+              "name": "platform"
+            }
+          ],
+          "metrics": [
+            {
+              "name": "eventCount"
+            },
+            {
+              "name": "totalUsers"
+            }
+          ],
+          "limit": "1000",
+          "orderBys": [
+            {
+              "metric": {
+                "metricName": "eventCount"
+              },
+              "desc": true
+            }
+          ],
+          "returnPropertyQuota": true
+        }
+      },
+      "httpStatus": 200,
+      "response": {
+        "dimensionHeaders": [
+          {
+            "name": "eventName"
+          },
+          {
+            "name": "platform"
+          }
+        ],
+        "metricHeaders": [
+          {
+            "name": "eventCount",
+            "type": "TYPE_INTEGER"
+          },
+          {
+            "name": "totalUsers",
+            "type": "TYPE_INTEGER"
+          }
+        ],
+        "rows": [
+          {
+            "dimensionValues": [
+              {
+                "value": "user_engagement"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1754"
+              },
+              {
+                "value": "142"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "screen_view"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1352"
+              },
+              {
+                "value": "141"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "page_view"
+              },
+              {
+                "value": "web"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "622"
+              },
+              {
+                "value": "451"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "session_start"
+              },
+              {
+                "value": "web"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "528"
+              },
+              {
+                "value": "451"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "restroom_open"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "496"
+              },
+              {
+                "value": "106"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "first_visit"
+              },
+              {
+                "value": "web"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "480"
+              },
+              {
+                "value": "451"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "session_start"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "206"
+              },
+              {
+                "value": "136"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "restroom_expand"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "188"
+              },
+              {
+                "value": "66"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "user_engagement"
+              },
+              {
+                "value": "web"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "187"
+              },
+              {
+                "value": "116"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "map_cluster_open"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "179"
+              },
+              {
+                "value": "54"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "first_open"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "132"
+              },
+              {
+                "value": "131"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "sign_up"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "111"
+              },
+              {
+                "value": "111"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "detail_section_open"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "108"
+              },
+              {
+                "value": "30"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "restroom_collapse"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "99"
+              },
+              {
+                "value": "42"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "restroom_open"
+              },
+              {
+                "value": "web"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "89"
+              },
+              {
+                "value": "8"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "locate_request"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "76"
+              },
+              {
+                "value": "42"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "locate_result"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "75"
+              },
+              {
+                "value": "41"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "browse_mode_change"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "44"
+              },
+              {
+                "value": "21"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "directions_open"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "37"
+              },
+              {
+                "value": "25"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "detail_section_close"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "34"
+              },
+              {
+                "value": "11"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "search_submit"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "34"
+              },
+              {
+                "value": "15"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "filter_toggle"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "32"
+              },
+              {
+                "value": "10"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "form_open"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "25"
+              },
+              {
+                "value": "11"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "rating_submit"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "24"
+              },
+              {
+                "value": "15"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "auth_start"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "20"
+              },
+              {
+                "value": "10"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "filters_apply"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "16"
+              },
+              {
+                "value": "11"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "sign_up"
+              },
+              {
+                "value": "web"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "16"
+              },
+              {
+                "value": "8"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "form_cancel"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "12"
+              },
+              {
+                "value": "7"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "sign_out"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "12"
+              },
+              {
+                "value": "10"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "auth_error"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "11"
+              },
+              {
+                "value": "3"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "place_save"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "8"
+              },
+              {
+                "value": "6"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "venue_select"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "8"
+              },
+              {
+                "value": "5"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "code_feedback_used"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "6"
+              },
+              {
+                "value": "5"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "os_update"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "6"
+              },
+              {
+                "value": "5"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "restroom_request_submit"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "5"
+              },
+              {
+                "value": "4"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "filters_clear"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "4"
+              },
+              {
+                "value": "3"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "generate_lead"
+              },
+              {
+                "value": "web"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "4"
+              },
+              {
+                "value": "4"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "login"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "4"
+              },
+              {
+                "value": "3"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "amenity_problem_submit"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "auth_cancel"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "rating_remove"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "rowCount": 41,
+        "metadata": {
+          "currencyCode": "USD",
+          "timeZone": "Etc/GMT+4"
+        },
+        "propertyQuota": {
+          "tokensPerDay": {
+            "consumed": 1,
+            "remaining": 199994
+          },
+          "tokensPerHour": {
+            "consumed": 1,
+            "remaining": 39994
+          },
+          "concurrentRequests": {
+            "consumed": 0,
+            "remaining": 10
+          },
+          "serverErrorsPerProjectPerHour": {
+            "consumed": 0,
+            "remaining": 10
+          },
+          "potentiallyThresholdedRequestsPerHour": {
+            "consumed": 0,
+            "remaining": 120
+          },
+          "tokensPerProjectPerHour": {
+            "consumed": 1,
+            "remaining": 13994
+          }
+        },
+        "kind": "analyticsData#runReport"
+      }
+    },
+    {
+      "label": "directions_by_date_platform_oct10_dec8",
+      "startedAt": "2026-12-08T19:36:23.201Z",
+      "capturedAt": "2026-12-08T19:36:23.637Z",
+      "request": {
+        "method": "POST",
+        "url": "https://analyticsdata.googleapis.com/v1beta/properties/559243633:runReport",
+        "body": {
+          "dateRanges": [
+            {
+              "startDate": "2026-10-10",
+              "endDate": "2026-12-08"
+            }
+          ],
+          "dimensions": [
+            {
+              "name": "date"
+            },
+            {
+              "name": "platform"
+            }
+          ],
+          "metrics": [
+            {
+              "name": "eventCount"
+            },
+            {
+              "name": "totalUsers"
+            }
+          ],
+          "dimensionFilter": {
+            "filter": {
+              "fieldName": "eventName",
+              "stringFilter": {
+                "matchType": "EXACT",
+                "value": "directions_open",
+                "caseSensitive": true
+              }
+            }
+          },
+          "orderBys": [
+            {
+              "dimension": {
+                "dimensionName": "date"
+              }
+            }
+          ],
+          "limit": "200",
+          "returnPropertyQuota": true
+        }
+      },
+      "httpStatus": 200,
+      "response": {
+        "dimensionHeaders": [
+          {
+            "name": "date"
+          },
+          {
+            "name": "platform"
+          }
+        ],
+        "metricHeaders": [
+          {
+            "name": "eventCount",
+            "type": "TYPE_INTEGER"
+          },
+          {
+            "name": "totalUsers",
+            "type": "TYPE_INTEGER"
+          }
+        ],
+        "rows": [
+          {
+            "dimensionValues": [
+              {
+                "value": "20261106"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261111"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "3"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261112"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "4"
+              },
+              {
+                "value": "3"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261113"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261118"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "2"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261120"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261128"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261129"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "3"
+              },
+              {
+                "value": "2"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261201"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261202"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "17"
+              },
+              {
+                "value": "12"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261204"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "1"
+              },
+              {
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "20261207"
+              },
+              {
+                "value": "iOS"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "2"
+              },
+              {
+                "value": "2"
+              }
+            ]
+          }
+        ],
+        "rowCount": 12,
+        "metadata": {
+          "currencyCode": "USD",
+          "timeZone": "Etc/GMT+4"
+        },
+        "propertyQuota": {
+          "tokensPerDay": {
+            "consumed": 1,
+            "remaining": 199993
+          },
+          "tokensPerHour": {
+            "consumed": 1,
+            "remaining": 39993
+          },
+          "concurrentRequests": {
+            "consumed": 0,
+            "remaining": 10
+          },
+          "serverErrorsPerProjectPerHour": {
+            "consumed": 0,
+            "remaining": 10
+          },
+          "potentiallyThresholdedRequestsPerHour": {
+            "consumed": 0,
+            "remaining": 120
+          },
+          "tokensPerProjectPerHour": {
+            "consumed": 1,
+            "remaining": 13993
+          }
+        },
+        "kind": "analyticsData#runReport"
+      }
+    },
+    {
+      "label": "funnel_all_platforms_oct10_dec8",
+      "startedAt": "2026-12-08T19:36:23.638Z",
+      "capturedAt": "2026-12-08T19:36:25.804Z",
+      "request": {
+        "method": "POST",
+        "url": "https://analyticsdata.googleapis.com/v1alpha/properties/559243633:runFunnelReport",
+        "body": {
+          "dateRanges": [
+            {
+              "startDate": "2026-10-10",
+              "endDate": "2026-12-08"
+            }
+          ],
+          "funnel": {
+            "isOpenFunnel": false,
+            "steps": [
+              {
+                "name": "Created an account",
+                "filterExpression": {
+                  "funnelEventFilter": {
+                    "eventName": "sign_up"
+                  }
+                }
+              },
+              {
+                "name": "Opened a restroom card",
+                "isDirectlyFollowedBy": false,
+                "filterExpression": {
+                  "funnelEventFilter": {
+                    "eventName": "restroom_open"
+                  }
+                }
+              },
+              {
+                "name": "Opened directions",
+                "isDirectlyFollowedBy": false,
+                "filterExpression": {
+                  "funnelEventFilter": {
+                    "eventName": "directions_open"
+                  }
+                }
+              }
+            ]
+          },
+          "funnelBreakdown": {
+            "breakdownDimension": {
+              "name": "platform"
+            },
+            "limit": "5"
+          },
+          "funnelVisualizationType": "STANDARD_FUNNEL",
+          "limit": "100",
+          "returnPropertyQuota": true
+        }
+      },
+      "httpStatus": 200,
+      "response": {
+        "funnelTable": {
+          "dimensionHeaders": [
+            {
+              "name": "funnelStepName"
+            },
+            {
+              "name": "platform"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepCompletionRate",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonments",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonmentRate",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepCompletionRate",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonments",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonmentRate",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "rows": [
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                },
+                {
+                  "value": "RESERVED_TOTAL"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "119"
+                },
+                {
+                  "value": "0.78991596638655459"
+                },
+                {
+                  "value": "25"
+                },
+                {
+                  "value": "0.21008403361344538"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                },
+                {
+                  "value": "iOS"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "111"
+                },
+                {
+                  "value": "0.78378378378378377"
+                },
+                {
+                  "value": "24"
+                },
+                {
+                  "value": "0.21621621621621623"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                },
+                {
+                  "value": "web"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "8"
+                },
+                {
+                  "value": "0.875"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "0.125"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                },
+                {
+                  "value": "RESERVED_TOTAL"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "94"
+                },
+                {
+                  "value": "0.23404255319148937"
+                },
+                {
+                  "value": "72"
+                },
+                {
+                  "value": "0.76595744680851063"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                },
+                {
+                  "value": "iOS"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "87"
+                },
+                {
+                  "value": "0.25287356321839083"
+                },
+                {
+                  "value": "65"
+                },
+                {
+                  "value": "0.74712643678160917"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                },
+                {
+                  "value": "web"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "7"
+                },
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "7"
+                },
+                {
+                  "value": "1"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "3. Opened directions"
+                },
+                {
+                  "value": "RESERVED_TOTAL"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "22"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "3. Opened directions"
+                },
+                {
+                  "value": "iOS"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "22"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "metadata": {}
+        },
+        "funnelVisualization": {
+          "dimensionHeaders": [
+            {
+              "name": "funnelStepName"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "rows": [
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "119"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "94"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "3. Opened directions"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "22"
+                }
+              ]
+            }
+          ],
+          "metadata": {}
+        },
+        "propertyQuota": {
+          "tokensPerDay": {
+            "consumed": 1,
+            "remaining": 199898
+          },
+          "tokensPerHour": {
+            "consumed": 1,
+            "remaining": 39899
+          },
+          "concurrentRequests": {
+            "remaining": 10
+          },
+          "serverErrorsPerProjectPerHour": {
+            "remaining": 10
+          },
+          "potentiallyThresholdedRequestsPerHour": {
+            "remaining": 120
+          },
+          "tokensPerProjectPerHour": {
+            "consumed": 1,
+            "remaining": 13899
+          }
+        },
+        "kind": "analyticsData#runFunnelReport"
+      }
+    },
+    {
+      "label": "funnel_ios_oct10_dec8",
+      "startedAt": "2026-12-08T19:36:25.804Z",
+      "capturedAt": "2026-12-08T19:36:26.296Z",
+      "request": {
+        "method": "POST",
+        "url": "https://analyticsdata.googleapis.com/v1alpha/properties/559243633:runFunnelReport",
+        "body": {
+          "dateRanges": [
+            {
+              "startDate": "2026-10-10",
+              "endDate": "2026-12-08"
+            }
+          ],
+          "funnel": {
+            "isOpenFunnel": false,
+            "steps": [
+              {
+                "name": "Created an account",
+                "filterExpression": {
+                  "funnelEventFilter": {
+                    "eventName": "sign_up"
+                  }
+                }
+              },
+              {
+                "name": "Opened a restroom card",
+                "isDirectlyFollowedBy": false,
+                "filterExpression": {
+                  "funnelEventFilter": {
+                    "eventName": "restroom_open"
+                  }
+                }
+              },
+              {
+                "name": "Opened directions",
+                "isDirectlyFollowedBy": false,
+                "filterExpression": {
+                  "funnelEventFilter": {
+                    "eventName": "directions_open"
+                  }
+                }
+              }
+            ]
+          },
+          "funnelBreakdown": {
+            "breakdownDimension": {
+              "name": "platform"
+            },
+            "limit": "5"
+          },
+          "funnelVisualizationType": "STANDARD_FUNNEL",
+          "limit": "100",
+          "returnPropertyQuota": true,
+          "dimensionFilter": {
+            "filter": {
+              "fieldName": "platform",
+              "stringFilter": {
+                "matchType": "EXACT",
+                "value": "iOS",
+                "caseSensitive": true
+              }
+            }
+          }
+        }
+      },
+      "httpStatus": 200,
+      "response": {
+        "funnelTable": {
+          "dimensionHeaders": [
+            {
+              "name": "funnelStepName"
+            },
+            {
+              "name": "platform"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepCompletionRate",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonments",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonmentRate",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepCompletionRate",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonments",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonmentRate",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "rows": [
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                },
+                {
+                  "value": "RESERVED_TOTAL"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "111"
+                },
+                {
+                  "value": "0.78378378378378377"
+                },
+                {
+                  "value": "24"
+                },
+                {
+                  "value": "0.21621621621621623"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                },
+                {
+                  "value": "iOS"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "111"
+                },
+                {
+                  "value": "0.78378378378378377"
+                },
+                {
+                  "value": "24"
+                },
+                {
+                  "value": "0.21621621621621623"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                },
+                {
+                  "value": "RESERVED_TOTAL"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "87"
+                },
+                {
+                  "value": "0.25287356321839083"
+                },
+                {
+                  "value": "65"
+                },
+                {
+                  "value": "0.74712643678160917"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                },
+                {
+                  "value": "iOS"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "87"
+                },
+                {
+                  "value": "0.25287356321839083"
+                },
+                {
+                  "value": "65"
+                },
+                {
+                  "value": "0.74712643678160917"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "3. Opened directions"
+                },
+                {
+                  "value": "RESERVED_TOTAL"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "22"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "3. Opened directions"
+                },
+                {
+                  "value": "iOS"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "22"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "metadata": {}
+        },
+        "funnelVisualization": {
+          "dimensionHeaders": [
+            {
+              "name": "funnelStepName"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "rows": [
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "111"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "87"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "3. Opened directions"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "22"
+                }
+              ]
+            }
+          ],
+          "metadata": {}
+        },
+        "propertyQuota": {
+          "tokensPerDay": {
+            "consumed": 1,
+            "remaining": 199893
+          },
+          "tokensPerHour": {
+            "consumed": 1,
+            "remaining": 39894
+          },
+          "concurrentRequests": {
+            "remaining": 10
+          },
+          "serverErrorsPerProjectPerHour": {
+            "remaining": 10
+          },
+          "potentiallyThresholdedRequestsPerHour": {
+            "remaining": 120
+          },
+          "tokensPerProjectPerHour": {
+            "consumed": 1,
+            "remaining": 13894
+          }
+        },
+        "kind": "analyticsData#runFunnelReport"
+      }
+    },
+    {
+      "label": "funnel_ios_dec1_dec7_completed_week",
+      "startedAt": "2026-12-08T19:36:26.296Z",
+      "capturedAt": "2026-12-08T19:36:26.699Z",
+      "request": {
+        "method": "POST",
+        "url": "https://analyticsdata.googleapis.com/v1alpha/properties/559243633:runFunnelReport",
+        "body": {
+          "dateRanges": [
+            {
+              "startDate": "2026-12-01",
+              "endDate": "2026-12-07"
+            }
+          ],
+          "funnel": {
+            "isOpenFunnel": false,
+            "steps": [
+              {
+                "name": "Created an account",
+                "filterExpression": {
+                  "funnelEventFilter": {
+                    "eventName": "sign_up"
+                  }
+                }
+              },
+              {
+                "name": "Opened a restroom card",
+                "isDirectlyFollowedBy": false,
+                "filterExpression": {
+                  "funnelEventFilter": {
+                    "eventName": "restroom_open"
+                  }
+                }
+              },
+              {
+                "name": "Opened directions",
+                "isDirectlyFollowedBy": false,
+                "filterExpression": {
+                  "funnelEventFilter": {
+                    "eventName": "directions_open"
+                  }
+                }
+              }
+            ]
+          },
+          "funnelBreakdown": {
+            "breakdownDimension": {
+              "name": "platform"
+            },
+            "limit": "5"
+          },
+          "funnelVisualizationType": "STANDARD_FUNNEL",
+          "limit": "100",
+          "returnPropertyQuota": true,
+          "dimensionFilter": {
+            "filter": {
+              "fieldName": "platform",
+              "stringFilter": {
+                "matchType": "EXACT",
+                "value": "iOS",
+                "caseSensitive": true
+              }
+            }
+          }
+        }
+      },
+      "httpStatus": 200,
+      "response": {
+        "funnelTable": {
+          "dimensionHeaders": [
+            {
+              "name": "funnelStepName"
+            },
+            {
+              "name": "platform"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepCompletionRate",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonments",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonmentRate",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepCompletionRate",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonments",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "funnelStepAbandonmentRate",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "rows": [
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                },
+                {
+                  "value": "RESERVED_TOTAL"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "40"
+                },
+                {
+                  "value": "0.7"
+                },
+                {
+                  "value": "12"
+                },
+                {
+                  "value": "0.3"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                },
+                {
+                  "value": "iOS"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "40"
+                },
+                {
+                  "value": "0.7"
+                },
+                {
+                  "value": "12"
+                },
+                {
+                  "value": "0.3"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                },
+                {
+                  "value": "RESERVED_TOTAL"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "28"
+                },
+                {
+                  "value": "0.5357142857142857"
+                },
+                {
+                  "value": "13"
+                },
+                {
+                  "value": "0.4642857142857143"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                },
+                {
+                  "value": "iOS"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "28"
+                },
+                {
+                  "value": "0.5357142857142857"
+                },
+                {
+                  "value": "13"
+                },
+                {
+                  "value": "0.4642857142857143"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "3. Opened directions"
+                },
+                {
+                  "value": "RESERVED_TOTAL"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "15"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "3. Opened directions"
+                },
+                {
+                  "value": "iOS"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "15"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "metadata": {}
+        },
+        "funnelVisualization": {
+          "dimensionHeaders": [
+            {
+              "name": "funnelStepName"
+            }
+          ],
+          "metricHeaders": [
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            },
+            {
+              "name": "activeUsers",
+              "type": "TYPE_INTEGER"
+            }
+          ],
+          "rows": [
+            {
+              "dimensionValues": [
+                {
+                  "value": "1. Created an account"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "40"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "2. Opened a restroom card"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "28"
+                }
+              ]
+            },
+            {
+              "dimensionValues": [
+                {
+                  "value": "3. Opened directions"
+                }
+              ],
+              "metricValues": [
+                {
+                  "value": "15"
+                }
+              ]
+            }
+          ],
+          "metadata": {}
+        },
+        "propertyQuota": {
+          "tokensPerDay": {
+            "consumed": 1,
+            "remaining": 199892
+          },
+          "tokensPerHour": {
+            "consumed": 1,
+            "remaining": 39893
+          },
+          "concurrentRequests": {
+            "remaining": 10
+          },
+          "serverErrorsPerProjectPerHour": {
+            "remaining": 10
+          },
+          "potentiallyThresholdedRequestsPerHour": {
+            "remaining": 120
+          },
+          "tokensPerProjectPerHour": {
+            "consumed": 1,
+            "remaining": 13893
+          }
+        },
+        "kind": "analyticsData#runFunnelReport"
+      }
+    },
+    {
+      "label": "user_acquisition_channels_oct10_dec8",
+      "startedAt": "2026-12-08T19:36:26.699Z",
+      "capturedAt": "2026-12-08T19:36:27.916Z",
+      "request": {
+        "method": "POST",
+        "url": "https://analyticsdata.googleapis.com/v1beta/properties/559243633:runReport",
+        "body": {
+          "dateRanges": [
+            {
+              "startDate": "2026-10-10",
+              "endDate": "2026-12-08"
+            }
+          ],
+          "dimensions": [
+            {
+              "name": "firstUserDefaultChannelGroup"
+            }
+          ],
+          "metrics": [
+            {
+              "name": "totalUsers"
+            },
+            {
+              "name": "newUsers"
+            }
+          ],
+          "orderBys": [
+            {
+              "metric": {
+                "metricName": "totalUsers"
+              },
+              "desc": true
+            }
+          ],
+          "limit": "100",
+          "returnPropertyQuota": true
+        }
+      },
+      "httpStatus": 200,
+      "response": {
+        "dimensionHeaders": [
+          {
+            "name": "firstUserDefaultChannelGroup"
+          }
+        ],
+        "metricHeaders": [
+          {
+            "name": "totalUsers",
+            "type": "TYPE_INTEGER"
+          },
+          {
+            "name": "newUsers",
+            "type": "TYPE_INTEGER"
+          }
+        ],
+        "rows": [
+          {
+            "dimensionValues": [
+              {
+                "value": "Direct"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "577"
+              },
+              {
+                "value": "587"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "Organic Social"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "13"
+              },
+              {
+                "value": "13"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "Unassigned"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "5"
+              },
+              {
+                "value": "5"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "Organic Search"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "3"
+              },
+              {
+                "value": "3"
+              }
+            ]
+          },
+          {
+            "dimensionValues": [
+              {
+                "value": "Referral"
+              }
+            ],
+            "metricValues": [
+              {
+                "value": "3"
+              },
+              {
+                "value": "3"
+              }
+            ]
+          }
+        ],
+        "rowCount": 5,
+        "metadata": {
+          "currencyCode": "USD",
+          "timeZone": "Etc/GMT+4"
+        },
+        "propertyQuota": {
+          "tokensPerDay": {
+            "consumed": 2,
+            "remaining": 199898
+          },
+          "tokensPerHour": {
+            "consumed": 2,
+            "remaining": 39898
+          },
+          "concurrentRequests": {
+            "consumed": 0,
+            "remaining": 10
+          },
+          "serverErrorsPerProjectPerHour": {
+            "consumed": 0,
+            "remaining": 10
+          },
+          "potentiallyThresholdedRequestsPerHour": {
+            "consumed": 0,
+            "remaining": 120
+          },
+          "tokensPerProjectPerHour": {
+            "consumed": 2,
+            "remaining": 13898
+          }
+        },
+        "kind": "analyticsData#runReport"
+      }
+    },
+    {
+      "label": "reporting_identity_after",
+      "startedAt": "2026-12-08T19:36:27.916Z",
+      "capturedAt": "2026-12-08T19:36:28.150Z",
+      "request": {
+        "method": "GET",
+        "url": "https://analyticsadmin.googleapis.com/v1alpha/properties/559243633/reportingIdentitySettings"
+      },
+      "httpStatus": 200,
+      "response": {
+        "name": "properties/559243633/reportingIdentitySettings",
+        "reportingIdentity": "BLENDED"
+      }
+    }
+  ]
+}

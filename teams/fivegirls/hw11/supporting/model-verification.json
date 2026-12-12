@@ -1,0 +1,32 @@
+{
+  "engine": "@oai/artifact-tool",
+  "nativeExcelInteractiveTest": false,
+  "zipIntegrity": "passed",
+  "sheetNames": [
+    "Dashboard",
+    "Assumptions",
+    "MonthlyPlan",
+    "UnitEconomics",
+    "Evidence",
+    "Checks"
+  ],
+  "nativeEditableCharts": 2,
+  "exportedChartColors": {
+    "xl/drawings/charts/chart1.xml": {
+      "blue": true,
+      "secondary": true
+    },
+    "xl/drawings/charts/chart2.xml": {
+      "blue": true,
+      "secondary": true
+    }
+  },
+  "cachedFormulaErrors": [],
+  "savedCase": "Base",
+  "caseFlipsAndIndependentMonthlyReconciliation": "passed all three cases",
+  "laterPeriodZeroInventoryAndMissingInputTests": "passed and restored",
+  "reimportedRecalculationAndCaseFlip": "passed",
+  "visualReview": "All six tabs and nine rendered ranges visually reviewed; specific low-precision and header contrast issues corrected.",
+  "workbookSha256": "a3c6ff82dc4c2120df08fe9eadaa9132f679fd51bdbae21d2b31885d6104545b",
+  "workbookBytes": 82671
+}

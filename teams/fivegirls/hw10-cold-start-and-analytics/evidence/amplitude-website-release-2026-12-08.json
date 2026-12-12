@@ -1,0 +1,38 @@
+{
+  "deployedAt": "2026-12-08T19:51:24.301219+00:00",
+  "workerSHA256": "7c7d0dcc9c84b111d992cd45929fe0b0404fb143dcb8e815d23801762c772a35",
+  "websiteOnly": true,
+  "apiOrDatabaseChanges": false,
+  "status": "deployed_public_assets_verified",
+  "rollbackPerformed": false,
+  "service": "active",
+  "checks": [
+    {
+      "path": "/find/",
+      "status": 200,
+      "newChunkReferences": true
+    },
+    {
+      "path": "/privacy/",
+      "status": 200,
+      "expectedChunks": [
+        "/_next/static/chunks/app/layout-77ca8ebe9296bf53.js"
+      ],
+      "newChunkReferences": true
+    },
+    {
+      "path": "/_next/static/chunks/604-27c757aa7676719b.js",
+      "status": 200,
+      "sha256": "27c757aa7676719b34db05f68f6043fb9fed7543d916298fd8bf28ccdc94cc43"
+    },
+    {
+      "path": "/_next/static/chunks/app/layout-77ca8ebe9296bf53.js",
+      "status": 200,
+      "sha256": "77ca8ebe9296bf533e0f7340e15c747297803bf61ac1a02e656365d4997a4d33"
+    }
+  ],
+  "publicOrigin": "https://nyc.imfinethanku.me",
+  "liveAmplitudeDeliveryVerified": true,
+  "note": "Native Amplitude Live Events Received and event properties confirmed a real card opening at 20:17:52.576 UTC with is_qa true. Saved native Segmentation chart shows 1 overall unique QA browser on December 8. Original optional choice restored to off.",
+  "liveDeliveryEvidence": "amplitude-real-browser-qa-2026-12-08.json"
+}
