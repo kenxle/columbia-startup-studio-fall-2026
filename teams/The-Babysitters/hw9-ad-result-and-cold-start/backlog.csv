@@ -1,0 +1,7 @@
+rank,item,reach,impact,confidence,effort,score
+1,Execute Wave 1 friend seed and Wave 2 Columbia group-chat launch (Daycare + Prompt Wrapped),13,3,0.80,2,=C2*D2*E2/F2
+2,Verify Resend DNS records in Namecheap so live .zip export reminder emails deliver,13,1,1.00,1,=C3*D3*E3/F3
+3,Complete HW7 usability revision (1+ stranger hands-on session on live flow + synthesis PR),8,2,0.80,2,=C4*D4*E4/F4
+4,Track Wrapped-to-Daycare bridge conversion (?from=wrapped) and publish Mansi's Divv listing,8,1,0.80,2,=C5*D5*E5/F5
+5,Add Windows/WSL host path parity for coding-agent local transcript scanning,5,2,0.80,3,=C6*D6*E6/F6
+6,Review runner multi-agent onboarding and memory isolation (runner PRs #30 and #32),5,2,0.50,3,=C7*D7*E7/F7
