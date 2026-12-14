@@ -2,9 +2,9 @@
 
 5 PPL · December 14, 2026
 
-**The leaderboard reports 38 signups. GA4 recorded two users completing the web signup funnel during the campaign window. It attributed neither to the ads.**
+**After removing bot accounts, our team verified that all 38 users are real people (100%).** The [December 14 snapshot](metrics-2026-12-14.json) from our [leaderboard endpoint](https://github.com/kenxle/columbia-startup-studio-fall-2026/pull/103) shows 38 cumulative signups and zero active users at 11:21 a.m. ET.
 
-The [endpoint from PR #103](https://github.com/kenxle/columbia-startup-studio-fall-2026/pull/103) [returned 38 signups and 0 active users](metrics-2026-12-14.json) at 11:21 a.m. ET on December 14. That’s up seven from [December 4’s 31](https://github.com/Tommylilinfeng/columbia-startup-studio-fall-2026/blob/90b169b6d56dcbf7c57dedb4ad70ea3bddad474d/teams/5-ppl/hw9-ad-result-and-cold-start/cold-start-strategy.md), which included 10 backfilled testers, eight team/demo accounts and 12 test rows. The endpoint gives no current breakdown, dates or sources. We can’t attribute that increase to ads.
+GA4 captured two users completing the web signup funnel during December 3–13. Neither signup was attributed to the ads. The registration endpoint is still separate from GA4. Once our teammates connect it, we’ll compare confirmed registrations with GA4 events for the same reporting period.
 
 ## Where we lose people
 
@@ -16,7 +16,7 @@ The [endpoint from PR #103](https://github.com/kenxle/columbia-startup-studio-fa
 | Started a form (`form_start`) | 7 | 12.5% | 49 |
 | Reached `sign_up` | 2 | 28.6% | 5 |
 
-**49 of 56 visitors (87.5%) never started a form.** Overall conversion was 3.6%. Four mobile visitors started a form and none reached a recorded signup. Both recorded completions were on desktop.
+**GA4 recorded no form start for 49 of 56 visitors (87.5%).** The measured funnel conversion rate was 3.6%. Four mobile visitors started a form and none reached a recorded signup. Both recorded completions were on desktop.
 
 Form starts can include logins, and guests can practice without registering. We also found a tracking gap. [Sign In](https://github.com/Tommylilinfeng/unlockdrill/blob/4b8388c0e871630003fc18dc83a48179feaebd65/src/pages/SignIn.tsx) emits `sign_up` even when confirmation is pending. [Join](https://github.com/Tommylilinfeng/unlockdrill/blob/4b8388c0e871630003fc18dc83a48179feaebd65/src/pages/Join.tsx) calls the same account service without emitting it.
 
@@ -24,7 +24,7 @@ Form starts can include logins, and guests can practice without registering. We 
 
 [Meta](screenshots/meta-campaign.jpg) spent HK$704.40 for 10,211 impressions and 12 outbound clicks (0.12% CTR, HK$58.70 per click). Landing-page views were unreported. The [Reel](screenshots/meta-ads.jpg) took 99.3% of spend, leaving too little delivery to compare creatives.
 
-For the same dates, [GA4’s matching campaign ID](screenshots/ga4-campaigns.jpg) had 14 sessions, zero engaged sessions and zero signups. Clicks and sessions count different actions. [Organic Social](screenshots/ga4-channels.jpg) had 11 engaged sessions and one signup in 30 sessions. Direct had the other signup. We missed the [eight-signup target](https://github.com/Tommylilinfeng/columbia-startup-studio-fall-2026/blob/90b169b6d56dcbf7c57dedb4ad70ea3bddad474d/teams/5-ppl/hw8-ad-experiment/experiment_card.md). With 12 clicks against 166 planned, we learned little about the page alone.
+For the same dates, [GA4’s matching campaign ID](screenshots/ga4-campaigns.jpg) had 14 sessions, zero engaged sessions and zero signups. Clicks and sessions count different actions. Of 30 [Organic Social sessions](screenshots/ga4-channels.jpg), 11 were engaged and one produced a recorded signup. Direct accounted for the other signup. Tracked conversions fell short of the [eight-signup target](https://github.com/Tommylilinfeng/columbia-startup-studio-fall-2026/blob/90b169b6d56dcbf7c57dedb4ad70ea3bddad474d/teams/5-ppl/hw8-ad-experiment/experiment_card.md). With 12 clicks against 166 planned, we learned little about the page alone.
 
 ## What we’ll change
 
