@@ -1,0 +1,65 @@
+{
+  "receivedDatePacific": "2026-11-30",
+  "captureTimestamp": null,
+  "file": "ga_reports_snapshot_nov02-29_received_2026-11-30.png",
+  "originalFilename": "codex-clipboard-bc32e97a-7c5b-4e08-ad71-eb7922f7404c.png",
+  "sha256": "87eeb711900987ec04f9159019d84fb4d3564f916d3515306ee3c368090d117e",
+  "width": 2934,
+  "height": 1910,
+  "propertyName": "nye-restroom",
+  "report": "Reports snapshot",
+  "comparison": "All Users",
+  "dateRange": {
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-29"
+  },
+  "reportTimezoneVisible": false,
+  "headlineMetrics": {
+    "activeUsers": 109,
+    "newGaUsers": 99,
+    "averageEngagementDisplay": "1m36s",
+    "eventCountDisplay": "3.6K",
+    "eventCountIsRounded": true
+  },
+  "visibleScreenExamples": [
+    {
+      "screen": "NativeRootView",
+      "views": 489,
+      "activeUsers": 81,
+      "eventCountDisplay": "1.7K",
+      "bounceRatePercent": 15.8
+    },
+    {
+      "screen": "PlaceDetailSheet",
+      "views": 337,
+      "activeUsers": 66,
+      "eventCountDisplay": "1.1K",
+      "bounceRatePercent": 7.6
+    },
+    {
+      "screen": "NativeAccountView",
+      "views": 78,
+      "activeUsers": 38,
+      "eventCountDisplay": "183",
+      "bounceRatePercent": 9.3
+    },
+    {
+      "screen": "Find a restroom in NYC (title truncated)",
+      "views": 30,
+      "activeUsers": 12,
+      "eventCountDisplay": "169",
+      "bounceRatePercent": 27.8
+    }
+  ],
+  "realtimeActiveUsersReportedByUser": 0,
+  "realtimeCounterVisibleInImage": false,
+  "proves": "Historical collected native/web screen activity for the visible date range",
+  "doesNotProve": [
+    "A fresh test visit or signup",
+    "A sign_up event or key-event setting",
+    "Reddit campaign attribution or UTMs",
+    "99 newly registered accounts",
+    "66 users completing an ordered signup-to-card-open funnel"
+  ],
+  "analyticsTestProofStatus": "Still pending a contemporaneous actual test event screenshot"
+}
