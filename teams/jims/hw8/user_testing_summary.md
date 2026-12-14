@@ -6,13 +6,15 @@
 
 **Aha moment we tested for:** the user realizes SettleWise compares the apartments *they already found*, side by side, based on *their* priorities.
 
-| ID | Host | Sources reviewed |
-|----|------|------------------|
-| P1 | Maria | Session notes, Zoom transcript, screen recording |
-| P2 | Izum | Session notes |
-| P3 | Izum | Session notes |
-| P4 | Sami | Script notes (Test_User_3), session video + Drive transcript, screen recording |
-| P5 | Sami | Observer notes (second note set in the same doc) |
+| ID | Host | Stranger? | Sources reviewed |
+|----|------|-----------|------------------|
+| P1 | Maria | No | Session notes, Zoom transcript, screen recording |
+| P2 | Izum | No | Session notes |
+| P3 | Izum | No | Session notes |
+| P4 | Sami | No | Script notes (Test_User_3), session video + Drive transcript, screen recording |
+| P5 | Sami | No | Observer notes (second note set in the same doc) |
+
+> **None of the 5 participants were strangers.** All were people the hosts already knew. This likely made them more patient and more willing to accept help than a real first-time user would be, so treat the completion rates as optimistic (see Next round of testing).
 
 > P5's notes sit in the same doc as P4's but describe different behavior (e.g. used the URL instead of the button), so they're treated as a separate session with notes only.
 
