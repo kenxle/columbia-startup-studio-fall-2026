@@ -1,0 +1,7 @@
+Rank,Item,Reach,Impact,Confidence,Effort,RICE=Reach*Impact*Confidence/Effort
+1,"Sign-up path and search box first on the first page",13,3,80%,2,15.6
+2,"One clear commute line on each listing card",8,1,80%,2,3.2
+3,"We'll look for it request when a search finds nothing",8,2,80%,5,2.56
+4,"Real supply: first 10 real listings from our network",13,3,80%,13,2.4
+5,"Re-test Messages and sign-up with real people",3,2,100%,3,2.0
+6,"Sign in with Google",5,1,50%,8,0.31
