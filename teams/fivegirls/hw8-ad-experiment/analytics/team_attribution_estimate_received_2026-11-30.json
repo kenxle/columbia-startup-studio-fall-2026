@@ -1,0 +1,44 @@
+{
+  "reportedDatePacific": "2026-11-30",
+  "source": "Zheli Chen statement in this conversation",
+  "statementVerbatim": "the only online reachout durint that period is the reddit ads. we removed all other previous reachout methods so that we believe all 8 signup come from reddit",
+  "analysisDateRange": {
+    "startDate": "2026-11-22",
+    "endDate": "2026-11-28"
+  },
+  "outreachContext": "The team reports Reddit Ads was its only active online outreach channel during this period and other outreach methods had been discontinued.",
+  "observedGA": {
+    "signUpEvents": 8,
+    "signupUsers": 8,
+    "firstUserSourceMedium": "(direct) / (none)"
+  },
+  "observedReddit": {
+    "impressions": 7607,
+    "clicks": 40,
+    "spendUsd": 100
+  },
+  "attributionMethod": "Team estimate: assume all eight signup users recorded during the campaign dates came from the only active online outreach channel.",
+  "estimatedRedditSignupUsers": 8,
+  "estimatedClickToSignupRatePercent": 20.0,
+  "estimatedCostPerSignupUsd": 12.5,
+  "verifiedCampaignAttribution": false,
+  "hypothesisMinimumRatePercent": 10,
+  "rateHypothesisMetUnderAssumption": true,
+  "passAtOrAboveSignupUsers": 10,
+  "failAtOrBelowSignupUsers": 5,
+  "unclearSignupRange": [
+    6,
+    9
+  ],
+  "decisionUnderAssumption": "UNCLEAR",
+  "limits": [
+    "GA does not identify the eight users as Reddit-acquired.",
+    "Only-active-outreach context is team-reported, not independently audited.",
+    "The GA report uses calendar dates; an exact match to the scheduled campaign hours is not established.",
+    "The estimate does not rule out untracked organic discovery or delayed referrals."
+  ],
+  "evidence": {
+    "gaReport": "ga_sign_up_verified_2026-11-30.json",
+    "redditReport": "../screenshots/performance_evidence_received_2026-11-30.json"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "receivedDatePacific": "2026-11-30",
+  "captureTimestamp": null,
+  "source": "Original user-attached Reddit Ads Dashboard screenshots",
+  "files": [
+    {
+      "file": "reddit_campaign_delivery_nov22-28_received_2026-11-30.png",
+      "originalFilename": "codex-clipboard-4b3aa86a-a8fb-4d43-87be-c9af3a652463.png",
+      "sha256": "fe47814a09a4fbd552cb88db34e2b3e5de0cbfc52c21b8064276ec872a581a91",
+      "width": 2274,
+      "height": 1966,
+      "bytes": 587627,
+      "scope": "Dashboard totals, selected row status and separate unselected row"
+    },
+    {
+      "file": "reddit_campaign_delivery_trend_nov22-28_received_2026-11-30.png",
+      "originalFilename": "codex-clipboard-10373230-67fa-421c-8995-29f849546e6d.png",
+      "sha256": "c25f4e8a6aa76d934e8b09073b340987391da047414bd9a5d806797ff836016b",
+      "width": 2846,
+      "height": 1966,
+      "bytes": 625833,
+      "scope": "Matching totals and dated trend chart, without numeric daily values"
+    }
+  ],
+  "contextCampaignName": "App Promotion Campaign 2026-11-22 19:10:01 PST",
+  "contextCampaignId": "2641341364389663105",
+  "selectedCampaignIdVisible": false,
+  "selectedCampaignId": "2641341364389663105",
+  "identityStatus": "Confirmed by Zheli on November30: the checked row with7,607impressions is the November22 campaign. The full row name/ID is not visible in the screenshot.",
+  "reportStartDate": "2026-11-22",
+  "reportEndDate": "2026-11-28",
+  "reportTimeZone": null,
+  "attributionWindow": null,
+  "scope": "Selected campaign cumulative report-period totals, not daily totals",
+  "totals": {
+    "spendUsd": 100.0,
+    "impressions": 7607,
+    "clicks": 40,
+    "ctrPercent": 0.526,
+    "cpcUsd": 2.5,
+    "ecpmUsd": 13.15,
+    "attributedInstalls": null,
+    "attributedSignups": null,
+    "signupRate": null,
+    "costPerInstallUsd": null,
+    "costPerSignupUsd": null
+  },
+  "selectedRow": {
+    "status": "Not delivering",
+    "statusDetailVisiblePrefix": "No active ad groups,",
+    "toggleOn": true,
+    "iosMeasurement": "Enabled"
+  },
+  "excludedOtherRow": {
+    "selected": false,
+    "impressions": 660,
+    "status": "Active / Learning"
+  },
+  "trendChart": {
+    "dateLabels": [
+      "11/22",
+      "11/23",
+      "11/24",
+      "11/25",
+      "11/26",
+      "11/27",
+      "11/28"
+    ],
+    "numericDailyValuesAvailable": false
+  },
+  "limits": [
+    "Exact campaign identity relies on owner confirmation together with prior ID-labelled settings screenshots.",
+    "No attributed install or signup count is visible. Unknown values are not zero.",
+    "Reporting timezone and attribution settings are not visible.",
+    "Trend chart does not expose numeric daily metrics. Do not distribute cumulative totals across daily rows.",
+    "The other campaign\u2019s660impressions are excluded from the selected campaign totals.",
+    "Current Not delivering status is not a historical Active status screenshot.",
+    "No original prelaunch threshold or commit is established by these screenshots."
+  ],
+  "identityConfirmationSource": "User reply: Yes, it is the November22 campaign",
+  "displayedTotals": {
+    "spendUsd": 100.0,
+    "impressions": 7607,
+    "clicks": 40,
+    "ctrPercent": 0.526,
+    "cpcUsd": 2.5,
+    "ecpmUsd": 13.15,
+    "attributedInstalls": null,
+    "attributedSignups": null
+  }
+}

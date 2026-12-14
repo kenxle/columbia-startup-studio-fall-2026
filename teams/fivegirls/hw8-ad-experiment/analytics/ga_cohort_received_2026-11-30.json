@@ -1,0 +1,41 @@
+{
+  "receivedDatePacific": "2026-11-30",
+  "captureTimestamp": null,
+  "file": "ga_cohort_nov22-28_received_2026-11-30.png",
+  "originalFilename": "codex-clipboard-7e5247d5-03a1-4aac-8fe8-ff6bd7a3d092.png",
+  "sha256": "825f01a5abc1bd4e85a846afb7cbfacfcd73d433d3bd7e651abdc9f2dadfcfbc",
+  "width": 2934,
+  "height": 1910,
+  "propertyName": "nye-restroom",
+  "report": "Generate leads overview",
+  "reportDateRange": {
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-29"
+  },
+  "cohort": {
+    "startDate": "2026-11-22",
+    "endDate": "2026-11-28",
+    "week": 0,
+    "users": 9,
+    "displayedRetentionPercent": 100,
+    "basedOn": "device data only"
+  },
+  "visibleAcquisitionSummary": {
+    "scope": "Full November 2\u201329 report, not the nine-user cohort",
+    "directNewUsers": 98,
+    "organicSocialNewUsers": 1
+  },
+  "redditAttributionEstablished": false,
+  "campaignAttributedSignups": null,
+  "doesNotProve": [
+    "Nine Reddit-acquired users or installs",
+    "Nine registered accounts",
+    "Nine signup-to-card-open completions",
+    "A test sign_up event with campaign source",
+    "100 percent retention after a later week"
+  ],
+  "sourceDocumentation": [
+    "https://support.google.com/analytics/answer/9670133",
+    "https://support.google.com/analytics/answer/13410671"
+  ]
+}

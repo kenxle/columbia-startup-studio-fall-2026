@@ -1,0 +1,40 @@
+{
+  "capturedAt": "2026-11-30T19:22:23.756Z",
+  "property": "nye-restroom",
+  "propertyId": "559243633",
+  "report": "Events: Event name",
+  "dateRange": {
+    "startDate": "2026-11-22",
+    "endDate": "2026-11-28"
+  },
+  "eventName": "sign_up",
+  "eventCount": 8,
+  "totalUsers": 8,
+  "secondaryDimension": "First user source / medium",
+  "sourceMedium": "(direct) / (none)",
+  "scope": "All Users; event-name search sign_up",
+  "reportTimezoneVisible": false,
+  "redditAttributionEstablished": false,
+  "controlledTest": false,
+  "prelaunchProof": false,
+  "file": "ga_signup_source_nov22-28_captured_2026-11-30.jpg",
+  "url": "https://analytics.google.com/analytics/web/#/a370637629p559243633/reports/explorer?params=_u..nav%3Dmaui%26_u.comparisonOption%3Ddisabled%26_u.date00%3D20261122%26_u.date01%3D20261128%26_r.explorerCard..filterTerm%3Dsign_up%26_r.explorerCard..startRow%3D0%26_r.explorerCard..seldim%3D%5B%22eventName%22,%22firstUserSourceMedium%22%5D&ruid=top-events,business-objectives,examine-user-behavior&collectionId=business-objectives&r=top-events",
+  "capturedAtPacific": "2026-11-30T11:22:23.756000-08:00",
+  "files": [
+    {
+      "file": "ga_sign_up_nov22-28_captured_2026-11-30.jpg",
+      "capturedAt": "2026-11-30T19:20:42.291Z",
+      "sha256": "ef29fe6d70cd8f3b6d1f0b38a9503c05439977b73c7d1318bfa7a8baa1e3c3b2",
+      "bytes": 58217,
+      "scope": "Event-name search sign_up, before adding secondary source dimension"
+    },
+    {
+      "file": "ga_signup_source_nov22-28_captured_2026-11-30.jpg",
+      "capturedAt": "2026-11-30T19:22:23.756Z",
+      "sha256": "ab2bc11cf1de374fc0d8575c23a381efa25fec77114071340314863126c4f85b",
+      "bytes": 51044,
+      "scope": "Event-name search sign_up, first user source / medium breakdown"
+    }
+  ],
+  "findings": "GA collected 8 sign_up events from 8 users for November 22\u201328. All displayed first-user sources are direct / none. This does not establish Reddit conversions or a controlled pre-launch test."
+}
