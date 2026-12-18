@@ -18,7 +18,7 @@ Taken Fri Dec 18, 2026 at 12:18 PM ET from our public endpoint, https://gable.fi
 - The endpoint reads our Supabase database live (`public_metrics()`), with no caching and nothing typed in by hand. Source: `src/app/api/metrics/route.ts` and `supabase/search_events.sql` in sam-hearst/gable.
 - A real user is an account that signed up and ran at least one search (the core action: describe a sublet and get matches).
 - **Caveat:** the totals still include some team test accounts. We have not separated them out.
-- The pitch decks were written when the count was 102 active users and 115 signups. The live endpoint moved to 103 and 116 by this snapshot.
+- Both decks show 103 active users, and the leave-behind also shows 116 signups. These match this snapshot.
 
 ## Context from Google Analytics (not part of the user count)
 
