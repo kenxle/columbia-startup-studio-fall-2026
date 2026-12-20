@@ -1,0 +1,2 @@
+new browser + repeat open: 1 event
+blocked storage: 0 extra events
